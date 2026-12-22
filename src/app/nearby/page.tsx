@@ -1,26 +1,16 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
 import Link from 'next/link';
 import { NearbyClinics } from '@/components/features/NearbyClinics';
 import { JsonLd } from '@/components/features/JsonLd';
-import { breadcrumbJsonLd, faqJsonLd, SITE_URL } from '@/lib/seo';
+import { breadcrumbJsonLd, faqJsonLd } from '@/lib/seo';
 
 const title = '現在地から近い日本語対応病院';
 const description =
     'いまいる場所から近い、海外の日本語対応病院・クリニックを探します。「近くの病院」「現在地 病院」で探している旅行者向けです。位置情報は距離計算だけに使い、サーバーには送りません。';
 
-export const metadata: Metadata = {
-    title,
-    description,
-    alternates: { canonical: '/nearby' },
-    openGraph: {
-        title: `${title} | にほんごドクター.com`,
-        description,
-        url: `${SITE_URL}/nearby`,
-        locale: 'ja_JP',
-        type: 'website',
-    },
-};
+export const metadata: Metadata = pageMetadata('/nearby', title, description);
 
 const faqs = [
     {
@@ -49,7 +39,7 @@ export default function NearbyPage() {
             <JsonLd data={faqJsonLd(faqs)} />
             <h1 className="text-3xl font-bold mb-3">現在地から近い日本語対応病院</h1>
             <p className="text-muted-foreground mb-4 leading-relaxed">
-                現在地を使うと近い順に、都市名を入力するとその街と近隣の都市に分けて表示します。位置情報はブラウザ内で距離の計算にだけ使います。
+                現在地を使うと近い順に、都市名を入力するとその街と近隣の都市に分けて表示します。現在地はこのタブに一時保存され、消去できます。施設の座標が不明な場合は都市の中心までの直線距離を表示します。実際の移動距離は地図でご確認ください。
             </p>
             <p className="text-sm text-slate-600 mb-8">
                 都市名が分かっている場合は

@@ -5,7 +5,7 @@ import { MapPin, Phone, CreditCard, Info, Map } from 'lucide-react';
 import { themeTopBorder } from '@/lib/utils';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { COUNTRY_MAP, COUNTRY_JA_MAP, SPECIALTY_MAP, CITY_MAP } from '@/lib/constants';
-import { getCityDisplayName, getClinicHref } from '@/lib/slugs';
+import { displayClinicName, getCityDisplayName, getClinicHref } from '@/lib/slugs';
 import { ClinicServiceHours } from '@/components/features/OpenStatusDot';
 import Link from 'next/link';
 
@@ -44,38 +44,19 @@ export function ClinicCard({ clinic, colorTheme, isHighlighted }: ClinicCardProp
         return s;
     };
 
-    const parseName = (name: string) => {
-        const match = name.match(/^(.*?)[\uff08\(](.*?)[\uff09\)]$/);
-        if (match) {
-            return { en: match[1].trim(), ja: match[2].trim() };
-        }
-        return { en: name, ja: name };
-    };
-
     const normalizeInlineText = (value?: string | null) =>
         value ? value.replace(/\s*\n+\s*/g, ' ').replace(/\s{2,}/g, ' ').trim() : '';
 
     const normalizeMultilineMeta = (value?: string | null) =>
         value ? value.replace(/\s*\n+\s*/g, ' / ').replace(/\s{2,}/g, ' ').trim() : '';
 
-    let primaryName = '';
-    let secondaryName: string | null = null;
-
-    if (language === 'ja') {
-        const parsed = parseName(clinic.nameJa);
-        primaryName = normalizeInlineText(parsed.ja);
-        if (parsed.ja === clinic.nameJa) primaryName = normalizeInlineText(clinic.nameJa);
-        if (parsed.en !== parsed.ja) secondaryName = normalizeInlineText(parsed.en);
-        else if (clinic.nameEn && clinic.nameEn !== clinic.nameJa) secondaryName = normalizeInlineText(clinic.nameEn);
-    } else {
-        const parsed = parseName(clinic.nameJa);
-        primaryName = normalizeInlineText(clinic.nameEn || parsed.en);
-        if ((!clinic.nameEn || clinic.nameEn === clinic.nameJa) && parsed.en !== parsed.ja) {
-            primaryName = normalizeInlineText(parsed.en);
-        }
-        if (parsed.ja !== parsed.en) secondaryName = normalizeInlineText(parsed.ja);
-        else if (clinic.nameJa !== primaryName) secondaryName = normalizeInlineText(clinic.nameJa);
-    }
+    const jaName = displayClinicName(clinic);
+    const rawEn = normalizeInlineText(clinic.nameEn);
+    const enName = rawEn === normalizeInlineText(clinic.nameJa) && jaName !== rawEn
+        ? rawEn.replace(/[（(].*[）)]$/, '').trim() : rawEn;
+    const primaryName = language === 'ja' ? jaName : enName || jaName;
+    const alternative = language === 'ja' ? enName : jaName;
+    const secondaryName = alternative && alternative !== primaryName && !primaryName.includes(alternative) ? alternative : null;
 
     const getJapaneseSupportSummary = (details?: string) => {
         if (!details) return null;
@@ -149,7 +130,7 @@ export function ClinicCard({ clinic, colorTheme, isHighlighted }: ClinicCardProp
                 <div className="w-full">
                     <div className="flex flex-wrap items-center gap-2 mb-3">
                         <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-primary/10 text-primary">
-                            {translateCountry(clinic.country)} / {translateCity(clinic.city)}
+                            {translateCountry(clinic.addressCountry || clinic.country)} / {clinic.addressCity || translateCity(clinic.city)}
                         </span>
 
                         {clinic.cashlessAvailable && (
@@ -160,11 +141,11 @@ export function ClinicCard({ clinic, colorTheme, isHighlighted }: ClinicCardProp
                         )}
                     </div>
 
-                    <div className="flex justify-between items-start gap-2">
-                        <div className="min-w-0">
+                    <div className="flex flex-wrap justify-between items-start gap-2">
+                        <div className="min-w-0 flex-1 basis-40">
                             <h3 className="flex items-start gap-2 font-bold text-lg leading-tight transition-colors group-hover:text-primary">
                                 <Link href={getClinicHref(clinic)} className="min-w-0 hover:underline">
-                                    <span className="break-keep">{primaryName}</span>
+                                    <span className="break-words [overflow-wrap:anywhere]">{primaryName}</span>
                                 </Link>
                             </h3>
                             {secondaryName && (
@@ -172,7 +153,7 @@ export function ClinicCard({ clinic, colorTheme, isHighlighted }: ClinicCardProp
                             )}
                             {(clinic.hoursVerifiedAt || clinic.lastReviewedAt) && (
                                 <p className="mt-1 text-[11px] text-muted-foreground">
-                                    {t('最終確認', 'Last checked')}: {clinic.hoursVerifiedAt || clinic.lastReviewedAt}
+                                    {clinic.hoursVerifiedAt ? t('診療時間の確認', 'Hours checked') : t('掲載情報の確認', 'Details checked')}: {clinic.hoursVerifiedAt || clinic.lastReviewedAt}
                                 </p>
                             )}
                         </div>
@@ -183,7 +164,7 @@ export function ClinicCard({ clinic, colorTheme, isHighlighted }: ClinicCardProp
                         )}
                         {clinic.supportLevel === 'support' && (
                             <span className="shrink-0 bg-blue-100 text-blue-700 text-[10px] px-2 py-1 rounded-full font-bold border border-blue-200">
-                                {t('通訳・受付サポート', 'Interpreter or reception support')}
+                                {t('日本語サポート', 'Japanese-language support')}
                             </span>
                         )}
                         {clinic.supportLevel === 'none' && (
@@ -250,28 +231,9 @@ export function ClinicCard({ clinic, colorTheme, isHighlighted }: ClinicCardProp
                     </p>
                 )}
 
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{
-                        __html: JSON.stringify({
-                            "@context": "https://schema.org",
-                            "@type": "MedicalClinic",
-                            "name": primaryName,
-                            "alternateName": secondaryName,
-                            "address": clinic.address,
-                            "telephone": clinic.phone,
-                            ...(clinic.website ? { "url": clinic.website } : {}),
-                            "publicAccess": true,
-                            "isAccessibleForFree": false,
-                            "availableService": {
-                                "@type": "MedicalProcedure",
-                                "name": "Medical Consultation"
-                            }
-                        })
-                    }}
-                />
             </div>
 
+            {clinic.contactNeedsReview && <p className="mt-2 text-xs text-amber-900">{t('連絡先は再確認中です。まず施設名をご確認ください。', 'Contact under review. Confirm the clinic name first.')}</p>}
             <div className="mt-auto flex gap-2 pt-3">
                 {clinic.phone && (
                     <a

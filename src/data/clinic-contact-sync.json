@@ -8,30 +8,6 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "5": {
-      "website": "https://blez-clinic.com/en/",
-      "sourceUrl": "https://blez-clinic.com/en/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "6": {
-      "website": "https://dymclinic.com/en/",
-      "sourceUrl": "https://dymclinic.com/en/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "7": {
-      "website": "https://cotovia.co.th/",
-      "sourceUrl": "https://cotovia.co.th/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "8": {
-      "website": "https://www.sakuracross.jp/",
-      "sourceUrl": "https://www.sakuracross.jp/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "9": {
       "website": "https://praram9.com/en",
       "sourceUrl": "https://praram9.com/en",
@@ -41,12 +17,6 @@
     "10": {
       "website": "https://www.bangkokhospital.com/",
       "sourceUrl": "https://www.bangkokhospital.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "11": {
-      "website": "https://www.kasemrad.co.th/en",
-      "sourceUrl": "https://www.kasemrad.co.th/en",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -68,57 +38,9 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "15": {
-      "website": "http://www.tokyo-clinic.tokyo/ja/",
-      "sourceUrl": "http://www.tokyo-clinic.tokyo/ja/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "16": {
-      "website": "https://www.hfh.com.vn/",
-      "sourceUrl": "https://www.hfh.com.vn/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "17": {
-      "website": "https://rafflesmedical.vn/",
-      "sourceUrl": "https://rafflesmedical.vn/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "18": {
       "website": "https://www.vietnammedicalpractice.com/",
       "sourceUrl": "https://www.vietnammedicalpractice.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "19": {
-      "website": "https://sakurahanoi.com/",
-      "sourceUrl": "https://sakurahanoi.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "20": {
-      "website": "https://t-matsuoka.com/en/",
-      "sourceUrl": "https://t-matsuoka.com/en/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "21": {
-      "website": "https://jieh.vn/ja",
-      "sourceUrl": "https://jieh.vn/ja",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "22": {
-      "website": "https://jp-dymmedicalcenter.com.vn/",
-      "sourceUrl": "https://jp-dymmedicalcenter.com.vn/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "23": {
-      "website": "https://lotus-clinic.com/sp/en/",
-      "sourceUrl": "https://lotus-clinic.com/sp/en/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -134,21 +56,9 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "26": {
-      "website": "https://lotus-clinic.com/",
-      "sourceUrl": "https://lotus-clinic.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "27": {
       "website": "https://www.vietnammedicalpractice.com/",
       "sourceUrl": "https://www.vietnammedicalpractice.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "28": {
-      "website": "https://rafflesmedical.vn/",
-      "sourceUrl": "https://rafflesmedical.vn/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -163,34 +73,6 @@
       "sourceUrl": "https://www.vinmec.com/eng/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
-    },
-    "31": {
-      "website": "https://my.hibariclinic.com/en/locations/klcc/",
-      "phone": "03-2022 4919",
-      "phoneClean": "+60320224919",
-      "sourceUrl": "https://my.hibariclinic.com/en/locations/klcc/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "32": {
-      "website": "https://www.morinohana-clinic.com/",
-      "sourceUrl": "https://www.morinohana-clinic.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "medium"
-    },
-    "33": {
-      "website": "https://aoi.clinic/%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2%E3%83%BB%E3%83%9A%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%A4%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AF%BE%E5%BF%9C%E7%B7%8F%E5%90%88%E8%A8%BA/",
-      "phone": "012-392-6961",
-      "phoneClean": "+60123926961",
-      "sourceUrl": "https://aoi.clinic/%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2%E3%83%BB%E3%83%9A%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%A4%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AF%BE%E5%BF%9C%E7%B7%8F%E5%90%88%E8%A8%BA/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "34": {
-      "website": "https://cotoviaclinic.my/",
-      "sourceUrl": "https://cotoviaclinic.my/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "medium"
     },
     "35": {
       "website": "https://gleneagles.com.my/",
@@ -207,12 +89,6 @@
     "37": {
       "website": "https://www.sunwaymedical.com/",
       "sourceUrl": "https://www.sunwaymedical.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "38": {
-      "website": "https://parkcitymedicalcentre.com/",
-      "sourceUrl": "https://parkcitymedicalcentre.com/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -237,18 +113,6 @@
     "42": {
       "website": "https://pah.com.my/",
       "sourceUrl": "https://pah.com.my/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "43": {
-      "website": "https://my.hibariclinic.com/en/locations/penang/",
-      "sourceUrl": "https://my.hibariclinic.com/en/locations/penang/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "44": {
-      "website": "https://hospital.com.my/directory/Sabah/public/Hospital_Queen_Elizabeth.htm",
-      "sourceUrl": "https://hospital.com.my/directory/Sabah/public/Hospital_Queen_Elizabeth.htm",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -324,12 +188,6 @@
       "verifiedAt": "2026-03-27",
       "confidence": "medium"
     },
-    "57": {
-      "website": "https://takenokogroup.com/id/japanese-clinic-in-bali/",
-      "sourceUrl": "https://takenokogroup.com/id/japanese-clinic-in-bali/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "58": {
       "website": "https://bimcbali.com/",
       "sourceUrl": "https://bimcbali.com/",
@@ -347,12 +205,6 @@
       "sourceUrl": "https://bimcbali.com/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
-    },
-    "61": {
-      "website": "https://www.rspremiersurabaya.com/welcome-to-rs-premier-surabaya",
-      "sourceUrl": "https://www.rspremiersurabaya.com/welcome-to-rs-premier-surabaya",
-      "verifiedAt": "2026-03-27",
-      "confidence": "medium"
     },
     "62": {
       "website": "https://jami.ph/clinic/",
@@ -398,12 +250,6 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "69": {
-      "website": "https://www.rafflesmedical.cn/",
-      "sourceUrl": "https://www.rafflesmedical.cn/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "70": {
       "website": "https://www.unitedfamilyhospitals.com/",
       "sourceUrl": "https://www.unitedfamilyhospitals.com/",
@@ -439,12 +285,6 @@
       "sourceUrl": "https://imcclinics.com/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
-    },
-    "76": {
-      "website": "https://www.tongrentang.com/",
-      "sourceUrl": "https://www.tongrentang.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "medium"
     },
     "77": {
       "website": "https://www.hkah.org.hk/",
@@ -525,38 +365,6 @@
     "89": {
       "website": "http://www.hotel-doctor-service.com/operation/",
       "sourceUrl": "http://www.hotel-doctor-service.com/operation/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "90": {
-      "website": "https://mahosothospital.com/",
-      "sourceUrl": "https://mahosothospital.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "medium"
-    },
-    "91": {
-      "website": "http://www.imcclinics.com/english/",
-      "sourceUrl": "http://www.imcclinics.com/english/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "medium"
-    },
-    "92": {
-      "website": "https://www.asiaroyalhospital.com/",
-      "sourceUrl": "https://www.asiaroyalhospital.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "93": {
-      "website": "https://punhlainghospitals.com/",
-      "sourceUrl": "https://punhlainghospitals.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "94": {
-      "website": "https://one-health.com/medical_centers/degla-medical-center-maadi/",
-      "phone": "15292",
-      "phoneClean": "+2015292",
-      "sourceUrl": "https://one-health.com/medical_centers/degla-medical-center-maadi/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -670,12 +478,6 @@
       "verifiedAt": "2026-03-27",
       "confidence": "medium"
     },
-    "121": {
-      "website": "http://ueki-clinic.jp/info/",
-      "sourceUrl": "http://ueki-clinic.jp/info/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "medium"
-    },
     "122": {
       "phone": "(310) 575-4050",
       "phoneClean": "+13105754050",
@@ -778,18 +580,6 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "147": {
-      "website": "https://www.nicklauschildrens.org/",
-      "sourceUrl": "https://www.nicklauschildrens.org/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "148": {
-      "website": "https://www.grmc.gu/",
-      "sourceUrl": "https://www.grmc.gu/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "149": {
       "website": "https://chcc.gov.mp/",
       "sourceUrl": "https://chcc.gov.mp/",
@@ -820,12 +610,6 @@
       "sourceUrl": "https://www.enhancedcare.ca/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
-    },
-    "157": {
-      "website": "https://nihongo-doctor.com/north-america",
-      "sourceUrl": "https://nihongo-doctor.com/north-america",
-      "verifiedAt": "2026-03-27",
-      "confidence": "medium"
     },
     "158": {
       "website": "https://www.sinaihealth.ca/our-hospitals/mount-sinai-hospital",
@@ -878,20 +662,6 @@
     "167": {
       "website": "https://www.albertahealthservices.ca/uah/uah.aspx",
       "sourceUrl": "https://www.albertahealthservices.ca/uah/uah.aspx",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "170": {
-      "website": "http://www.iryo.com/english.html",
-      "sourceUrl": "http://www.iryo.com/english.html",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "178": {
-      "website": "https://association-dai.fr/board_members?locale=ja",
-      "phone": "01 45 33 27 83",
-      "phoneClean": "+33145332783",
-      "sourceUrl": "https://association-dai.fr/board_members?locale=ja",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -1021,12 +791,6 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "205": {
-      "website": "https://www.doctolib.fr/chirurgien-dentiste/divonne-les-bains/philippe-nakamura",
-      "sourceUrl": "https://www.doctolib.fr/chirurgien-dentiste/divonne-les-bains/philippe-nakamura",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "206": {
       "website": "https://www.doctolib.fr/medecin-generaliste/geneve/keiko-miyake",
       "sourceUrl": "https://www.doctolib.fr/medecin-generaliste/geneve/keiko-miyake",
@@ -1047,14 +811,6 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "210": {
-      "website": "https://www.yukikoshimoyama.com/",
-      "phone": "600 702 828",
-      "phoneClean": "+34600702828",
-      "sourceUrl": "https://www.yukikoshimoyama.com/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "211": {
       "website": "https://www.doctolib.it/medico-di-base/roma/yoshihiko-nakata",
       "sourceUrl": "https://www.doctolib.it/medico-di-base/roma/yoshihiko-nakata",
@@ -1064,12 +820,6 @@
     "213": {
       "website": "https://www.salvatormundi.it/",
       "sourceUrl": "https://www.salvatormundi.it/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "216": {
-      "website": "https://www.yamoto.at/",
-      "sourceUrl": "https://www.yamoto.at/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -1118,12 +868,6 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "248": {
-      "website": "https://www.whereis.com/vic/south-yarra-3141/yellowId-1000002841502",
-      "sourceUrl": "https://www.whereis.com/vic/south-yarra-3141/yellowId-1000002841502",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "249": {
       "website": "https://www.thedentalgroupdingley.com.au/contact-us-dingley",
       "sourceUrl": "https://www.thedentalgroupdingley.com.au/contact-us-dingley",
@@ -1133,13 +877,6 @@
     "250": {
       "website": "https://www.everglow-dental.com.au/",
       "sourceUrl": "https://www.everglow-dental.com.au/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "251": {
-      "phone": "07 3211 4520",
-      "phoneClean": "+61732114520",
-      "sourceUrl": "https://sakuraclinic.com.au/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
@@ -1188,22 +925,9 @@
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },
-    "262": {
-      "website": "https://lumino.co.nz/dentists/auckland-central/contact/",
-      "sourceUrl": "https://lumino.co.nz/dentists/auckland-central/contact/",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
     "264": {
       "website": "https://www.healthnz.govt.nz/hospitals-services/hospitals/auckland/auckland-central/auckland-city-hospital",
       "sourceUrl": "https://www.healthnz.govt.nz/hospitals-services/hospitals/auckland/auckland-central/auckland-city-hospital",
-      "verifiedAt": "2026-03-27",
-      "confidence": "high"
-    },
-    "265": {
-      "phone": "0508-083-199",
-      "phoneClean": "+64508083199",
-      "sourceUrl": "https://www.healthpoint.co.nz/",
       "verifiedAt": "2026-03-27",
       "confidence": "high"
     },

@@ -18,7 +18,18 @@ import {
 
 export const publishedClinics: Clinic[] = enrichClinicsWithHoursSync(
     filterJapaneseCompatibleClinics(clinicsData as Clinic[])
-);
+).map(clinic => {
+    if (clinic.onlineOnly) return { ...clinic, googleMapsUrl: '' };
+    if (!clinic.mapPlaceId) return clinic;
+    const query = [clinic.nameEn || clinic.nameJa, clinic.address, clinic.country].join(' ');
+    return {
+        ...clinic,
+        googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=' +
+            encodeURIComponent(query) + '&query_place_id=' + encodeURIComponent(clinic.mapPlaceId),
+    };
+});
+
+export const interpreterServices = (clinicsData as Clinic[]).filter(item => item.kind === 'interpreter');
 
 export const allEmbassies = embassiesData as Embassy[];
 

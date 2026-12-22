@@ -1,3 +1,7 @@
+import phoneSources from '@/data/phone-sources.json';
+import { pageMetadata } from '@/lib/page-metadata';
+import { EmbassyContact } from '@/components/features/EmbassyContact';
+import { OfficialSources } from '@/components/features/OfficialSources';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -17,7 +21,7 @@ import {
     getClinicHref,
     getCountryHref,
 } from '@/lib/slugs';
-import { breadcrumbJsonLd, clinicPageCopy, medicalClinicJsonLd, SITE_URL } from '@/lib/seo';
+import { breadcrumbJsonLd, clinicPageCopy, medicalClinicJsonLd } from '@/lib/seo';
 import { JsonLd } from '@/components/features/JsonLd';
 import { stringToColor } from '@/lib/utils';
 
@@ -36,18 +40,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const name = displayClinicName(record);
     const copy = clinicPageCopy(record, name);
     const path = getClinicHref(record);
-    return {
-        title: copy.title,
-        description: copy.description,
-        alternates: { canonical: path },
-        openGraph: {
-            title: `${copy.title} | にほんごドクター.com`,
-            description: copy.description,
-            url: `${SITE_URL}${path}`,
-            locale: 'ja_JP',
-            type: 'article',
-        },
-    };
+    return pageMetadata(path, copy.title, copy.description, 'article');
 }
 
 export default async function ClinicPage({ params }: PageProps) {
@@ -59,8 +52,9 @@ export default async function ClinicPage({ params }: PageProps) {
     const copy = clinicPageCopy(record, name);
     const countryJa = copy.countryJa;
     const cityLabel = copy.city;
+    const phoneSource = (phoneSources as Record<string, string>)[record.id];
     const related = getRelatedClinics(record);
-    const embassies = getEmbassiesForCountry(record.country);
+    const embassies = getEmbassiesForCountry(record.addressCountry || record.country);
     const path = getClinicHref(record);
     const cityHref = getCityHref(record.continent, record.country, record.city);
     const countryHref = getCountryHref(record.continent, record.country);
@@ -96,11 +90,11 @@ export default async function ClinicPage({ params }: PageProps) {
                         <span className="bg-emerald-100 text-emerald-700 text-xs px-2 py-1 rounded-full font-bold">日本語で診察</span>
                     )}
                     {record.supportLevel === 'support' && (
-                        <span className="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded-full font-bold">通訳・受付サポート</span>
+                        <span className="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded-full font-bold">日本語サポート</span>
                     )}
                 </div>
 
-                <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-2 break-keep">{name}</h1>
+                <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-2 break-words">{name}</h1>
                 {record.nameEn && record.nameEn !== name && (
                     <p className="text-muted-foreground mb-2">{record.nameEn}</p>
                 )}
@@ -118,6 +112,7 @@ export default async function ClinicPage({ params }: PageProps) {
                         )}
                     </div>
                 )}
+                {record.contactNeedsReview && <p className="mb-2 text-sm text-amber-900">連絡先の再確認が必要です。電話がつながったら、施設名と所在地を先にお確かめください。</p>}
                 {record.phone && <p id="clinic-phone" className="text-sm font-medium text-slate-700 whitespace-pre-line">{record.phone}</p>}
                 {record.japaneseSupportDetails && (
                     <p className="mt-1 text-sm text-slate-600 leading-relaxed whitespace-pre-line">{record.japaneseSupportDetails}</p>
@@ -128,7 +123,7 @@ export default async function ClinicPage({ params }: PageProps) {
                         <ClinicServiceHours clinic={record} />
                         {(record.hoursVerifiedAt || record.lastReviewedAt) && (
                             <p className="text-xs text-muted-foreground mt-2">
-                                掲載情報の確認日　{record.hoursVerifiedAt || record.lastReviewedAt}
+                                {record.hoursVerifiedAt ? '診療時間の確認日' : '掲載情報の確認日'}　{record.hoursVerifiedAt || record.lastReviewedAt}
                                 {record.hoursSourceType === 'official_website' ? '（公式サイト）' : ''}
                             </p>
                         )}
@@ -137,7 +132,7 @@ export default async function ClinicPage({ params }: PageProps) {
                         <MapPin className="w-4 h-4 mt-0.5 text-primary" />
                         <div>
                             <p>{record.address}</p>
-                            <p className="text-muted-foreground">{countryJa} / {cityLabel}</p>
+                            <p className="text-muted-foreground">{record.addressCountry || countryJa} / {record.addressCity || cityLabel}</p>
                         </div>
                     </div>
 
@@ -154,6 +149,15 @@ export default async function ClinicPage({ params }: PageProps) {
                     {record.notes && (
                         <p className="text-sm text-muted-foreground border-t pt-3">備考: {record.notes}</p>
                     )}
+                    {phoneSource && record.phone && (
+                        <p className="text-sm"><a href={phoneSource} rel="noopener noreferrer" target="_blank" className="text-primary underline">電話番号の参考資料</a>（受付時間・日本語対応は要確認）</p>
+                    )}
+                    {record.coordinateSourceUrl && (
+                        <p className="text-sm text-slate-600">
+                            <a href={record.coordinateSourceUrl} target="_blank" rel="noopener noreferrer" className="text-primary underline">距離計算に使用した参考地点</a>（建物などの概算位置。入口は施設にご確認ください）
+                            {/mapcarta|openstreetmap/i.test(record.coordinateSourceUrl) && <a className="ml-2 underline" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>}
+                        </p>
+                    )}
                     {record.sourceUrl && record.sourceName && (
                         <p className="text-sm text-muted-foreground">
                             出典　<a href={record.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-primary underline">{record.sourceName}</a>
@@ -168,24 +172,17 @@ export default async function ClinicPage({ params }: PageProps) {
                 )}
             </div>
 
+            <div className="mt-6">
+                <OfficialSources country={record.addressCountry || record.country} city={record.addressCity || record.city} />
+            </div>
             {embassies.length > 0 && (
                 <section className="mt-10">
                     <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
-                        <Shield className="w-5 h-5 text-primary" /> この国の大使館・領事館
+                        <Shield className="w-5 h-5 text-primary" /> 現地の日本側窓口
                     </h2>
                     <div className="grid gap-3">
                         {embassies.map((embassy) => (
-                            <a
-                                key={embassy.name}
-                                href={embassy.website}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="block border rounded-2xl p-4 hover:bg-slate-50"
-                            >
-                                <p className="font-semibold">{embassy.name}</p>
-                                <p className="text-sm text-muted-foreground">{embassy.address}</p>
-                                <p className="text-sm mt-1">{embassy.phone}</p>
-                            </a>
+                            <EmbassyContact key={embassy.name} office={embassy} />
                         ))}
                     </div>
                 </section>

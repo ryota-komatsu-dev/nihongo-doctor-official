@@ -1,7 +1,9 @@
+import { EXTRA_ALIASES, COUNTRY_ALIASES } from '@/lib/clinic-search';
+export { clinicMatchesQuery } from '@/lib/clinic-search';
 import { publishedClinics } from '@/lib/catalog';
 import { CITY_MAP, COUNTRY_JA_MAP, COUNTRY_MAP } from '@/lib/constants';
 import { getCityCoordinates, getClinicCoordinates, haversineKm, type Coordinates } from '@/lib/geo';
-import { getCityDisplayName, getCitySlug } from '@/lib/slugs';
+import { displayClinicName, getCityDisplayName, getCitySlug } from '@/lib/slugs';
 import { Clinic } from '@/types';
 
 export type CityOrigin = Coordinates & {
@@ -23,105 +25,6 @@ export type NearbyPlace = {
     displayCity: string;
     coords: Coordinates;
     aliases: string[];
-};
-
-const EXTRA_ALIASES: Record<string, string> = {
-    gurgaon: 'グルガオン',
-    グルグラム: 'グルガオン',
-    bangkok: 'バンコク',
-    pattaya: 'パタヤ',
-    phuket: 'プーケット',
-    'chiang mai': 'チェンマイ',
-    chiangmai: 'チェンマイ',
-    hanoi: 'ハノイ',
-    'ho chi minh': 'ホーチミン',
-    saigon: 'ホーチミン',
-    ホーチミン市: 'ホーチミン',
-    singapore: 'シンガポール',
-    seoul: 'ソウル',
-    busan: '釜山',
-    taipei: '台北',
-    'hong kong': '香港',
-    hongkong: '香港',
-    jakarta: 'ジャカルタ',
-    bali: 'バリ',
-    manila: 'マニラ',
-    'kuala lumpur': 'クアラルンプール',
-    kl: 'クアラルンプール',
-    dubai: 'ドバイ',
-    honolulu: 'ホノルル',
-    hawaii: 'ハワイ（ホノルル）',
-    ハワイ: 'ハワイ（ホノルル）',
-    nyc: 'ニューヨーク',
-    'new york': 'ニューヨーク',
-    ny: 'ニューヨーク',
-    'los angeles': 'ロサンゼルス',
-    la: 'ロサンゼルス',
-    'san francisco': 'サンフランシスコ/ベイエリア',
-    sf: 'サンフランシスコ/ベイエリア',
-    chicago: 'シカゴ/中西部',
-    シカゴ: 'シカゴ/中西部',
-    miami: 'マイアミ/フロリダ',
-    マイアミ: 'マイアミ/フロリダ',
-    london: 'ロンドン',
-    paris: 'パリ',
-    dusseldorf: 'デュッセルドルフ',
-    duesseldorf: 'デュッセルドルフ',
-    düsseldorf: 'デュッセルドルフ',
-    frankfurt: 'フランクフルト',
-    munich: 'ミュンヘン',
-    berlin: 'ベルリン',
-    amsterdam: 'アムステルダム',
-    amstelveen: 'アムステルダムフェーン',
-    geneva: 'ジュネーブ',
-    sydney: 'NSW',
-    シドニー: 'NSW',
-    nsw: 'NSW',
-    melbourne: 'VIC',
-    メルボルン: 'VIC',
-    vic: 'VIC',
-    brisbane: 'QLD',
-    ブリスベン: 'QLD',
-    qld: 'QLD',
-    canberra: 'ACT',
-    キャンベラ: 'ACT',
-    auckland: 'Auckland Region',
-    オークランド: 'Auckland Region',
-    christchurch: 'Christchurch',
-    クライストチャーチ: 'Christchurch',
-    wellington: 'Wellington',
-    ウェリントン: 'Wellington',
-    'sao paulo': 'サンパウロ',
-};
-
-const COUNTRY_ALIASES: Record<string, string> = {
-    usa: 'United States',
-    us: 'United States',
-    america: 'United States',
-    アメリカ: 'United States',
-    米国: 'United States',
-    'united states': 'United States',
-    uk: '英国',
-    britain: '英国',
-    england: '英国',
-    イギリス: '英国',
-    'united kingdom': '英国',
-    uae: 'UAE',
-    アラブ首長国連邦: 'UAE',
-    korea: '韓国',
-    韓国: '韓国',
-    南韓: '韓国',
-    taiwan: '台湾',
-    thailand: 'タイ',
-    vietnam: 'ベトナム',
-    malaysia: 'マレーシア',
-    indonesia: 'インドネシア',
-    germany: 'ドイツ',
-    france: 'フランス',
-    switzerland: 'スイス',
-    australia: 'オーストラリア',
-    'new zealand': 'ニュージーランド',
-    nz: 'ニュージーランド',
 };
 
 export function normalizeNearbyQuery(value: string) {
@@ -228,24 +131,6 @@ export function resolveCountryName(query: string): string | null {
     return null;
 }
 
-export function clinicMatchesQuery(clinic: Clinic, query: string) {
-    const normalized = normalizeNearbyQuery(query);
-    if (!normalized) return true;
-    const haystack = uniqueAliases(
-        clinic.nameJa,
-        clinic.nameEn,
-        clinic.city,
-        getCityDisplayName(clinic.city),
-        CITY_MAP[clinic.city],
-        clinic.country,
-        COUNTRY_JA_MAP[clinic.country],
-        COUNTRY_MAP[clinic.country],
-        clinic.address,
-        ...(clinic.specialties || [])
-    ).join(' ');
-    return normalized.split(' ').filter(Boolean).every((token) => haystack.includes(token));
-}
-
 export function groupCityResults(results: NearbyResult[], origin: CityOrigin) {
     const local: NearbyResult[] = [];
     const otherCities = new Map<string, { city: string; km: number; results: NearbyResult[] }>();
@@ -295,8 +180,21 @@ export function featuredNearbyCities() {
         .filter((place): place is NearbyPlace => Boolean(place));
 }
 
+export function partitionNearbyResults(results: NearbyResult[]) {
+    const located: NearbyResult[] = [];
+    const cityOnly: NearbyResult[] = [];
+    for (const result of results) {
+        const { clinic, distanceKm } = result;
+        if (clinic.onlineOnly || !Number.isFinite(distanceKm) || distanceKm > NEARBY_RADIUS_KM) continue;
+        if (typeof clinic.lat === 'number' && typeof clinic.lng === 'number') located.push(result);
+        else cityOnly.push(result);
+    }
+    return { located, cityOnly };
+}
+
 export function distanceLabel(km: number) {
-    if (km < 1) return `${Math.max(100, Math.round(km * 1000))}m`;
+    if (km < 0.1) return '100m未満';
+    if (km < 1) return `${Math.round(km * 100) * 10}m`;
     if (km < 10) return `${km.toFixed(1)}km`;
     return `${Math.round(km)}km`;
 }
@@ -305,12 +203,13 @@ export function nearestDistance(origin: Coordinates) {
     let best = Number.POSITIVE_INFINITY;
     let label = '';
     for (const clinic of publishedClinics) {
+        if (typeof clinic.lat !== 'number' || typeof clinic.lng !== 'number') continue;
         const coords = getClinicCoordinates(clinic);
         if (!coords) continue;
         const km = haversineKm(origin, coords);
         if (km < best) {
             best = km;
-            label = `${getCityDisplayName(clinic.city)}`;
+            label = `${getCityDisplayName(clinic.city)}・${displayClinicName(clinic)}`;
         }
     }
     return Number.isFinite(best) ? { km: best, label } : null;

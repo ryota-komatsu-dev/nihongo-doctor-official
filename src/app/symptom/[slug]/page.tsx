@@ -1,12 +1,15 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { AlertTriangle, ArrowLeft, Phone } from 'lucide-react';
+import { AlertTriangle, ArrowLeft } from 'lucide-react';
+import { consultationDepartments } from '@/lib/departments';
 import { ClinicCard } from '@/components/features/ClinicCard';
 import { DirectoryFaq } from '@/components/features/DirectoryFaq';
 import { JsonLd } from '@/components/features/JsonLd';
-import { findEmergencyCountry } from '@/lib/seo';
-import { breadcrumbJsonLd, faqJsonLd, itemListJsonLd, SITE_URL } from '@/lib/seo';
+import { OfficialSources } from '@/components/features/OfficialSources';
+import { displayClinicName } from '@/lib/slugs';
+import { breadcrumbJsonLd, faqJsonLd, itemListJsonLd } from '@/lib/seo';
 import { getSymptomLinksForCity, getSymptomPageData, getSymptomParams } from '@/lib/symptoms';
 import { stringToColor } from '@/lib/utils';
 import { continentLabel } from '@/components/features/ClinicDirectory';
@@ -24,21 +27,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const data = getSymptomPageData(slug);
     if (!data) return { title: 'ページが見つかりません' };
     const { city, symptom, clinics } = data;
-    const title = `${city.displayCity}で${symptom.title}に対応できる日本語病院`;
-    const description = `${city.countryJa}・${city.displayCity}で${symptom.description}を${clinics.length}件掲載。${symptom.warningSigns[0]}など重い症状は早めの受診を。電話・住所・日本語対応の内容つき。`;
+    const title = `${city.displayCity}の${symptom.shortTitle}｜日本語で相談できる受診先候補`;
+    const examples = clinics.map(displayClinicName).filter(name => name.length <= 28).slice(0, 2);
+    const detail = examples.length ? '掲載例は' + examples.join('、') + 'です。' : '';
+    const description = `${city.countryJa}・${city.displayCity}で${symptom.title}を相談する際の候補${clinics.length}件。${detail}日本語対応の内容、連絡先、緊急番号を確認できます。`;
     const path = `/symptom/${slug}`;
-    return {
-        title,
-        description,
-        alternates: { canonical: path },
-        openGraph: {
-            title: `${title} | にほんごドクター.com`,
-            description,
-            url: `${SITE_URL}${path}`,
-            locale: 'ja_JP',
-            type: 'website',
-        },
-    };
+    return pageMetadata(path, title, description);
 }
 
 export default async function SymptomPage({ params }: PageProps) {
@@ -47,22 +41,21 @@ export default async function SymptomPage({ params }: PageProps) {
     if (!data) return notFound();
     const { city, symptom, clinics } = data;
     const path = `/symptom/${slug}`;
-    const title = `${city.displayCity}で${symptom.title}に対応できる病院`;
-    const emergency = findEmergencyCountry(city.country);
+    const title = `${city.displayCity}の${symptom.title}の受診先候補`;
     const otherSymptoms = getSymptomLinksForCity(city.slug).filter((item) => item.def.key !== symptom.key);
 
     const faqs = [
         {
             question: `${city.displayCity}で${symptom.shortTitle}のとき日本語で受診できますか？`,
-            answer: `はい。このページでは${city.displayCity}で${symptom.title}に対応できる日本語対応の医療機関を${clinics.length}件掲載しています。日本人医師がいる施設と、通訳・日本語サポートがある施設があります。`,
+            answer: `診療科をもとに${city.displayCity}の候補を${clinics.length}件掲載しています。症状への対応、日本語で直接診察できるか、通訳が必要かは時間帯や担当者によって異なります。`,
         },
         {
             question: `${symptom.shortTitle}でどのくらいの症状なら受診すべきですか？`,
-            answer: `${symptom.warningSigns.slice(0, 3).join('、')}などの症状がある場合は早めの受診をおすすめします。命に関わる症状は、まず現地の救急番号へ連絡してください。`,
+            answer: `${symptom.warningSigns.slice(0, 3).join('、')}などがあるときは速やかに医療機関に相談してください。命に関わるときは日本語対応や保険の確認を待たず、現地の救急へ連絡してください。`,
         },
         {
             question: `海外旅行保険は使えますか？`,
-            answer: `キャッシュレス診療に対応している施設では、保険会社の提携デスク経由で自己負担なく受診できる場合があります。受診前に保険会社の連絡先へ確認してください。掲載の「キャッシュレス対応」表記も目安になります。`,
+            answer: `契約や診療内容によって異なります。キャッシュレス対応の施設でも自己負担が生じる場合があります。緊急時を除き、保険会社に提携の有無と利用条件をご確認ください。`,
         },
     ];
 
@@ -76,7 +69,7 @@ export default async function SymptomPage({ params }: PageProps) {
                     { name: symptom.title, href: path },
                 ])}
             />
-            <JsonLd data={itemListJsonLd(title, `${city.displayCity}の${symptom.title}に対応する医療機関`, path, clinics)} />
+            <JsonLd data={itemListJsonLd(title, `${city.displayCity}の${symptom.title}の相談先候補`, path, clinics)} />
             <JsonLd data={faqJsonLd(faqs)} />
 
             <div className="container mx-auto max-w-7xl py-10 px-4 min-h-[100dvh]">
@@ -97,31 +90,29 @@ export default async function SymptomPage({ params }: PageProps) {
                 <header className="mb-8">
                     <p className="text-sm font-semibold text-primary mb-1">{city.countryJa}・{city.displayCity}</p>
                     <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
-                        {city.displayCity}で{symptom.shortTitle}のときの日本語対応病院
+                        {city.displayCity}の{symptom.shortTitle}｜日本語での受診先候補
                     </h1>
                     <p className="text-muted-foreground mt-3">
-                        {symptom.description}を{clinics.length}件掲載しています。診療科の対応は施設ごとに異なるため、受診前に電話で症状を伝えて確認してください。
+                        掲載診療科から{clinics.length}件を抽出しました。受診の可否や日本語対応の時間帯は施設にお問い合わせください。
                     </p>
+                    <p className="mt-3 font-semibold text-red-800">意識がない、ひどく息苦しい、大量に出血しているときなどは、病院探しや保険の確認より先に救急へ連絡してください。</p>
                 </header>
+                <OfficialSources country={city.country} city={city.city} urgent />
 
                 <div className="mb-8 grid gap-6 md:grid-cols-2">
                     <section className="rounded-2xl border bg-slate-50/70 p-5">
-                        <h2 className="font-bold text-slate-800 mb-3">{symptom.shortTitle}のときの対処法</h2>
+                        <h2 className="font-bold text-slate-800 mb-3">受診時に伝えること</h2>
                         <div className="space-y-3 text-sm leading-relaxed text-slate-600">
                             {symptom.advice.map((paragraph) => (
                                 <p key={paragraph.slice(0, 24)}>{paragraph}</p>
                             ))}
-                            {symptom.key === 'fever' && (
-                                <a className="text-primary underline" href="https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue">
-                                    WHOのデング熱と解熱剤に関する案内（英語）
-                                </a>
-                            )}
+
                         </div>
                     </section>
                     <section className="rounded-2xl border border-red-100 bg-red-50/60 p-5">
                         <h2 className="font-bold text-red-800 mb-3 flex items-center gap-2">
                             <AlertTriangle className="h-4 w-4" />
-                            早めに受診すべきサイン
+                            急いで相談したい症状の例
                         </h2>
                         <ul className="space-y-2 text-sm text-red-900/80">
                             {symptom.warningSigns.map((sign) => (
@@ -131,19 +122,18 @@ export default async function SymptomPage({ params }: PageProps) {
                                 </li>
                             ))}
                         </ul>
-                        {emergency && (
-                            <p className="mt-4 flex items-start gap-2 text-sm font-semibold text-red-800">
-                                <Phone className="h-4 w-4 mt-0.5 shrink-0" />
-                                命に関わる場合は{city.countryJa}の緊急番号:
-                                {emergency.numbers.map((n) => `${n.label} ${n.number}`).join(' / ')}
-                            </p>
-                        )}
+                        <p className="mt-3 text-xs text-slate-700">症状の例はすべてを網羅するものではありません。<a className="underline" href="https://www.fdma.go.jp/publication/portal/post2.html">消防庁の救急車利用ガイド</a>は日本国内向けです。海外では上記の現地番号をお使いください。</p>
                     </section>
                 </div>
 
+                <section className="mb-8 rounded-2xl bg-slate-50 p-5">
+                    <h2 className="font-bold">{city.displayCity}で予約するときの英語例</h2>
+                    <p lang="en" className="mt-2 text-slate-900">{symptom.appointmentQuestion} Is a Japanese-speaking doctor or interpreter available?</p>
+                    <p className="mt-2 text-sm text-slate-600">日本語で診察できる医師か通訳がいるかを尋ねる例です。通訳の費用や予約の要否も確認しましょう。</p>
+                </section>
                 <div className="mb-6 flex items-center justify-between flex-wrap gap-3">
                     <h2 className="font-bold text-slate-700">
-                        {city.displayCity}で{symptom.title}に対応できる施設
+                        {city.displayCity}の受診先候補
                         <span className="ml-2 text-sm font-normal text-muted-foreground">{clinics.length}件</span>
                     </h2>
                     <Link href={city.cityHref} className="text-sm text-primary hover:underline flex items-center gap-1">
@@ -154,7 +144,10 @@ export default async function SymptomPage({ params }: PageProps) {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {clinics.map((clinic) => (
-                        <ClinicCard key={clinic.id} clinic={clinic} colorTheme={stringToColor(clinic.country)} />
+                        <div key={clinic.id} className="flex flex-col gap-2">
+                            <p className="text-sm text-slate-700">該当する診療科・診療内容　<strong>{consultationDepartments(clinic.specialties, symptom.key).join('・')}</strong>{clinic.onlineOnly && '（オンラインのみ）'}</p>
+                            <ClinicCard clinic={clinic} colorTheme={stringToColor(clinic.country)} />
+                        </div>
                     ))}
                 </div>
 
@@ -178,7 +171,7 @@ export default async function SymptomPage({ params }: PageProps) {
 
                 <section className="mt-8 rounded-2xl border bg-sky-50/60 border-sky-100 p-5 text-sm leading-relaxed text-slate-600">
                     <p>
-                        海外での受診前には、海外旅行保険の「キャッシュレス提携病院」かどうかを保険会社に確認すると自己負担を抑えられます。
+                        緊急時は救急への連絡を優先し、保険の手続きは安全が確保されてから進めてください。
                         <Link href="/insurance" className="text-primary hover:underline ml-1">海外保険の使い方</Link>・
                         <Link href="/guide/sick-abroad" className="text-primary hover:underline ml-1">海外で病気になったときの対処法</Link>
                         もあわせてご確認ください。

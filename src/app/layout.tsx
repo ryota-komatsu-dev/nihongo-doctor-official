@@ -9,18 +9,12 @@ import { Providers } from "@/components/layout/Providers";
 import { ServiceWorkerRegister } from "@/components/layout/ServiceWorkerRegister";
 import { AdSenseScript } from "@/components/ads/AdSenseScript";
 import { ADSENSE_CLIENT_ID, isAdSenseEnabled } from "@/lib/adsense";
-import { getPublishedStats } from "@/lib/catalog";
-
+import { homeTitle as siteTitle, homeDescription as siteDescription } from '@/lib/home-meta';
 const notoSansJp = Noto_Sans_JP({
   subsets: ["latin"],
   weight: ["400", "500", "700"],
   display: "swap",
 });
-const { clinicCount: totalCount, countryCount: totalCountries } = getPublishedStats();
-
-const siteTitle = `海外で日本語が通じる病院を探す｜${totalCountries}カ国${totalCount}件`;
-const siteDescription =
-  `海外旅行・駐在・留学先で日本語が通じる病院・クリニックを検索。ソウル、バンコク、ハワイ、ロサンゼルス、台北など${totalCountries}カ国・${totalCount}件超を、都市・診療科・緊急番号つきで掲載。`;
 const siteUrl = "https://nihongo-doctor.com";
 
 export const viewport = {
@@ -48,9 +42,6 @@ export const metadata: Metadata = {
     },
   },
   manifest: "/manifest.json",
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     title: siteTitle,
     description: siteDescription,
@@ -61,14 +52,14 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 1200,
-        height: 630,
+        width: 640,
+        height: 640,
         alt: "にほんごドクター.com",
       },
     ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: siteTitle,
     description: siteDescription,
     images: ["/og-image.png"],
@@ -92,34 +83,6 @@ export const metadata: Metadata = {
     : {}),
 };
 
-const websiteJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "にほんごドクター.com",
-  alternateName: "nihongo-doctor.com",
-  url: siteUrl,
-  description: siteDescription,
-  inLanguage: "ja-JP",
-  potentialAction: {
-    "@type": "SearchAction",
-    target: `${siteUrl}/nearby?q={search_term_string}`,
-    "query-input": "required name=search_term_string",
-  },
-};
-
-const organizationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "にほんごドクター.com",
-  alternateName: "にほんごドクター",
-  url: siteUrl,
-  logo: `${siteUrl}/icon-512.png`,
-  description: siteDescription,
-  inLanguage: "ja-JP",
-  areaServed: "Worldwide",
-  knowsAbout: ["海外の日本語対応病院", "日本人クリニック", "海外旅行時の受診"],
-};
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -129,14 +92,6 @@ export default function RootLayout({
     <html lang="ja" className="overflow-x-hidden">
       <body className={notoSansJp.className}>
         <AdSenseScript />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-        />
         <div className="flex min-h-screen flex-col">
           <Providers>
             <Header />

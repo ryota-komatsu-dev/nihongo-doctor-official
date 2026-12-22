@@ -1,10 +1,10 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import React from 'react';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-    title: '免責事項・運営について',
-    description: 'にほんごドクター.com の運営方針、データ出典、免責事項。外務省「世界の医療事情」など公開情報をもとに日本語対応病院を掲載しています。',
-};
+export const metadata: Metadata = pageMetadata('/disclaimer',
+    '免責事項・運営について',
+    'にほんごドクター.com の運営方針、データ出典、免責事項。外務省「世界の医療事情」など公開情報をもとに日本語対応病院を掲載しています。');
 
 export default function DisclaimerPage() {
     return (

@@ -451,6 +451,7 @@ async function main() {
     const verifiedAt = new Date().toISOString().slice(0, 10);
 
     for (const clinic of withWebsite) {
+        if (clinic.manualReviewOnly) continue;
         try {
             const html = await fetchHtml(clinic.website);
             const parsed = parseHoursFromHtml(clinic, html);

@@ -1,18 +1,12 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import type { Metadata } from 'next';
-import clinics from '@/data/clinics.json';
-import embassies from '@/data/embassies.json';
 import { ClinicDirectory } from '@/components/features/ClinicDirectory';
 import { JsonLd } from '@/components/features/JsonLd';
-import { Clinic, Embassy } from '@/types';
 import { notFound } from 'next/navigation';
-import { getContinentParams } from '@/lib/catalog';
+import { getContinentParams, publishedClinics as allClinics } from '@/lib/catalog';
 import { getContinentSlug } from '@/lib/slugs';
-import { filterJapaneseCompatibleClinics } from '@/lib/clinic-support';
-import { enrichClinicsWithHoursSync } from '@/lib/clinic-hours';
 import { breadcrumbJsonLd, directoryCopy, countryGroups, itemListJsonLd, SITE_URL } from '@/lib/seo';
 
-const allClinics = enrichClinicsWithHoursSync(filterJapaneseCompatibleClinics(clinics as Clinic[]));
-const allEmbassies = embassies as Embassy[];
 
 export function generateStaticParams() {
     return getContinentParams();
@@ -50,36 +44,10 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
     if (!continentName) return { title: 'ページが見つかりません' };
     const displayJa = continentDisplayMap[continentName] || continentName;
 
-    const copy = directoryCopy(displayJa);
+    const copy = directoryCopy(displayJa, allClinics.filter(c => c.continent === continentName));
     const pageUrl = `${SITE_URL}/${getContinentSlug(continentName)}`;
 
-    return {
-        title: copy.title,
-        description: copy.description,
-        alternates: {
-            canonical: pageUrl,
-        },
-        openGraph: {
-            type: 'website',
-            url: pageUrl,
-            title: `${copy.title} | にほんごドクター.com`,
-            description: copy.description,
-            images: [
-                {
-                    url: `${SITE_URL}/og-image.png`,
-                    width: 1200,
-                    height: 630,
-                    alt: `にほんごドクター.com - ${displayJa}`,
-                },
-            ],
-        },
-        twitter: {
-            card: 'summary_large_image',
-            title: `${copy.title} | にほんごドクター.com`,
-            description: copy.description,
-            images: [`${SITE_URL}/og-image.png`],
-        },
-    };
+    return pageMetadata(pageUrl, copy.title, copy.description);
 }
 
 export default async function ContinentPage(props: PageProps) {
@@ -95,11 +63,7 @@ export default async function ContinentPage(props: PageProps) {
         (clinic) => clinic.continent.toLowerCase() === continentName.toLowerCase()
     );
 
-    const filteredEmbassies = allEmbassies.filter(
-        (embassy) => embassy.region.toLowerCase() === continentName.toLowerCase()
-    );
-
-    const copy = directoryCopy(displayName);
+    const copy = directoryCopy(displayName, filteredClinics);
     const path = `/${continentSlug}`;
 
     return (
@@ -112,7 +76,7 @@ export default async function ContinentPage(props: PageProps) {
             <ClinicDirectory
                 title={copy.title}
                 clinics={filteredClinics}
-                embassies={filteredEmbassies}
+                description={copy.description}
                 crumbs={[{ href: '/', label: 'トップ' }, { label: displayName }]}
                 links={countryGroups(filteredClinics)}
                 linksLabel="国から探す"

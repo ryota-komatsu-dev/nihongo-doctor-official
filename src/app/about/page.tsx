@@ -1,12 +1,11 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
-export const metadata: Metadata = {
-    title: '運営者情報',
-    description:
-        'にほんごドクター.com の運営目的、掲載方針、お問い合わせ先。海外で日本語が通じる病院を探すサイトです。',
-};
+export const metadata: Metadata = pageMetadata('/about',
+    '運営者情報',
+    'にほんごドクター.com の運営目的、掲載方針、お問い合わせ先。海外で日本語が通じる病院を探すサイトです。');
 
 export default function AboutPage() {
     return (
@@ -29,8 +28,11 @@ export default function AboutPage() {
                     <h2 className="text-xl font-bold mt-8 mb-4">掲載方針</h2>
                     <ul className="list-disc pl-5 space-y-2">
                         <li>
-                            外務省「世界の医療事情」、各国大使館・総領事館、日本人会、各医療機関の公開情報をもとに掲載しています。
+                            <a href="https://www.mofa.go.jp/mofaj/toko/medi/index.html" className="text-blue-800 underline">外務省「世界の医療事情」</a>、各国大使館・総領事館、日本人会、各医療機関の公開情報をもとに掲載しています。
                         </li>
+                        <li>「日本語で診察」は医師による日本語での診察、「日本語サポート」は通訳や受付などの支援を含みます。利用できる時間や事前予約の要否は各施設で確認してください。</li>
+                        <li>症状別の候補は掲載診療科から抽出しています。対応の可否は施設に直接ご確認ください。診療時間の確認日は時間情報のみに適用されます。</li>
+                        <li>国別の緊急番号と公館情報は2026年12月22日に資料を照合しました。外務省等の更新と当サイトへの反映には時間差があるため、渡航時は各ページの出典もご覧ください。</li>
                         <li>特定の医療機関を推奨するものではなく、受診先探しの補助情報です。</li>
                         <li>医療行為・診断・治療の助言は行いません。</li>
                         <li>広告・アフィリエイトと医療機関の掲載順位は独立しています。</li>

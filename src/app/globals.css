@@ -68,7 +68,8 @@ body {
 }
 
 h1, h2, h3 {
-  word-break: keep-all;
+  word-break: normal;
+  line-break: strict;
   overflow-wrap: anywhere;
 }
 
@@ -82,3 +83,6 @@ h1, h2, h3 {
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
 }
+
+html { scroll-padding-top: 5rem; }
+body:has(dialog[open]) { overflow: hidden; }

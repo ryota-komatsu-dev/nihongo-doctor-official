@@ -130,8 +130,8 @@ export function Header() {
 
             <div className="h-[calc(3.5rem+env(safe-area-inset-top))] sm:h-[calc(4rem+env(safe-area-inset-top))] shrink-0" />
 
-            <div className="border-b border-sky-100/70 bg-white overflow-x-auto scrollbar-hide">
-                <div className="container mx-auto max-w-7xl px-4 flex items-center justify-start h-10 gap-5 sm:gap-6 text-sm font-medium text-slate-500 whitespace-nowrap pr-8">
+            <div className="border-b border-sky-100/70 bg-white">
+                <div className="container mx-auto max-w-7xl px-1 sm:px-4 grid grid-cols-3 text-center sm:flex sm:gap-6 text-[13px] sm:text-sm font-medium text-slate-600 [&>a]:flex [&>a]:min-h-10 [&>a]:items-center [&>a]:justify-center">
                     <Link href="/asia" className="hover:text-primary transition-colors">アジア</Link>
                     <Link href="/north-america" className="hover:text-primary transition-colors">北米</Link>
                     <Link href="/latin-america" className="hover:text-primary transition-colors">中南米</Link>
