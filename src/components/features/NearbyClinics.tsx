@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { ChevronDown, LocateFixed, MapPin, Search } from 'lucide-react';
 import { ClinicCard } from '@/components/features/ClinicCard';
@@ -15,6 +15,7 @@ import {
     groupCityResults,
     NEARBY_RADIUS_KM,
     nearestDistance,
+    partitionNearbyResults,
     queryIsOnlyPlaceName,
     resolveCityOrigin,
     resolveCountryName,
@@ -72,7 +73,7 @@ function ResultGrid({ results, origin }: { results: NearbyResult[]; origin: Near
                         {showDistance && (
                             <span className="self-end mb-1 text-xs text-slate-600">
                                 {origin?.source === 'city' && `${origin.displayCity}中心から`}
-                                {precise ? '施設まで' : '都市中心まで'} 約{distanceLabel(distanceKm)}
+                                参考地点まで {distanceKm >= 0.1 && '約'}{distanceLabel(distanceKm)}
                             </span>
                         )}
                         <ClinicCard clinic={clinic} colorTheme={stringToColor(clinic.country)} />
@@ -95,6 +96,8 @@ function GroupHeading({ title, count }: { title: string; count: number }) {
 export function NearbyClinics() {
     const searchParams = useSearchParams();
     const initialQuery = searchParams.get('q') ?? '';
+    const requestId = useRef(0);
+    const invalidateLocation = useCallback(() => { requestId.current++; }, []);
     const [origin, setOrigin] = useState<NearbyOrigin | null>(null);
     const [query, setQuery] = useState(initialQuery);
     const [status, setStatus] = useState<Status>('idle');
@@ -108,7 +111,8 @@ export function NearbyClinics() {
         storeOrigin(next);
     }, []);
 
-    const locate = useCallback(async (useGpsResults = true) => {
+    const locate = useCallback(async () => {
+        const current = ++requestId.current;
         if (typeof window === 'undefined') return;
         if (!window.isSecureContext) {
             setStatus('insecure');
@@ -129,6 +133,7 @@ export function NearbyClinics() {
         for (const options of attempts) {
             try {
                 const position = await getCurrentPosition(options);
+                if (requestId.current !== current) return;
                 const next: NearbyOrigin = {
                     lat: position.coords.latitude,
                     lng: position.coords.longitude,
@@ -136,10 +141,11 @@ export function NearbyClinics() {
                     label: '現在地',
                 };
                 setAndStoreOrigin(next);
-                if (useGpsResults) setQuery('');
+                setQuery('');
                 setStatus('ready');
                 return;
             } catch (error) {
+                if (requestId.current !== current) return;
                 lastError = error as GeolocationPositionError;
                 if (lastError?.code === 1) {
                     setStatus('denied');
@@ -165,19 +171,21 @@ export function NearbyClinics() {
             }
             setHydrated(true);
 
-            if (initialQuery || stored) return;
-            if (!navigator.geolocation || !navigator.permissions?.query) return;
-            navigator.permissions
-                .query({ name: 'geolocation' })
-                .then((permission) => {
-                    if (permission.state === 'granted') void locate(false);
-                })
-                .catch(() => undefined);
         }, 0);
-        return () => window.clearTimeout(timer);
-    }, [initialQuery, locate]);
+        return () => {
+            invalidateLocation();
+            window.clearTimeout(timer);
+        };
+    }, [initialQuery, invalidateLocation]);
+
+    const cancelLocation = () => {
+        requestId.current++;
+        setStatus('idle');
+        setAndStoreOrigin(null);
+    };
 
     const applyCity = (label: string) => {
+        cancelLocation();
         const cityOrigin = resolveCityOrigin(label);
         setQuery(label);
         setExpandedCity(null);
@@ -189,7 +197,7 @@ export function NearbyClinics() {
 
     const typedCity = useMemo(() => resolveCityOrigin(query), [query]);
     const typedCountry = useMemo(() => resolveCountryName(query), [query]);
-    const effectiveOrigin = typedCity ?? (origin?.source === 'gps' ? origin : null);
+    const effectiveOrigin = typedCity ?? (typedCountry ? null : origin?.source === 'gps' ? origin : null);
 
     const results = useMemo(() => {
         const keyword = query.trim();
@@ -210,7 +218,8 @@ export function NearbyClinics() {
 
     const groups = effectiveOrigin?.source === 'city' ? groupCityResults(results, effectiveOrigin) : null;
     const gpsMode = effectiveOrigin?.source === 'gps';
-    const nearest = gpsMode ? nearestDistance(effectiveOrigin) : null;
+    const nearby = gpsMode ? partitionNearbyResults(results) : null;
+    const nearest = gpsMode && !query.trim() && !openOnly && !nearby?.cityOnly.length ? nearestDistance(effectiveOrigin) : null;
     const tooFar = nearest && nearest.km > NEARBY_RADIUS_KM;
     const cities = featuredNearbyCities();
     const otherCitiesExpanded = expandedCity !== null && expandedCity === effectiveOrigin?.label;
@@ -228,6 +237,9 @@ export function NearbyClinics() {
                     {status === 'loading' ? '位置を取得しています…' : '現在地から近い病院を探す'}
                 </button>
 
+                {origin?.source === 'gps' && <button type="button" className="self-start min-h-11 text-sm text-blue-800 underline" onClick={cancelLocation}>
+                    保存した現在地を消去する
+                </button>}
                 <label className="relative block">
                     <Search className="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground" />
                     <input
@@ -235,7 +247,7 @@ export function NearbyClinics() {
                         onChange={(event) => {
                             setQuery(event.target.value);
                             setExpandedCity(null);
-                            if (origin?.source === 'city') setAndStoreOrigin(null);
+                            if (origin?.source === 'city' || status === 'loading') cancelLocation();
                         }}
                         aria-label="都市名や病院名で探す"
                         placeholder="バンコク、シカゴ、Bangkok など都市名でも探す"
@@ -282,8 +294,8 @@ export function NearbyClinics() {
             )}
             {status === 'ready' && gpsMode && (
                 <p className="text-sm text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-xl p-3">
-                    現在地を取得しました。施設の位置が分からない場合は都市中心までの距離を表示します。
-                    {nearest ? ` いちばん近い掲載は${nearest.label}（約${distanceLabel(nearest.km)}）です。` : ''}
+                    現在地を取得しました。半径{NEARBY_RADIUS_KM}km以内の施設・建物までの直線距離です。経路や入口は地図でご確認ください。
+
                 </p>
             )}
             {status === 'denied' && (
@@ -303,7 +315,7 @@ export function NearbyClinics() {
             )}
             {tooFar && nearest && (
                 <p className="text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3">
-                    いまの位置から{NEARBY_RADIUS_KM}km以内に掲載がありません。いちばん近いのは{nearest.label}（約{distanceLabel(nearest.km)}）です。旅行先の都市名を選ぶと、その街の病院が出ます。
+                    いまの位置から{NEARBY_RADIUS_KM}km以内に掲載地点がありません。位置を確認できた施設で最も近いのは{nearest.label}（約{distanceLabel(nearest.km)}）です。旅行先の都市名を選ぶと、その街の病院が出ます。
                 </p>
             )}
 
@@ -358,15 +370,22 @@ export function NearbyClinics() {
                 </>
             ) : (
                 <>
-                    {gpsMode && results.length > 0 && (
-                        <GroupHeading title="現在地から近い順" count={Math.min(24, results.length)} />
+                    {nearby && nearby.located.length > 0 && (
+                        <GroupHeading title="施設の参考地点までの距離順" count={nearby.located.length} />
                     )}
-                    {hydrated && (effectiveOrigin || query) && results.length === 0 && (
+                    {hydrated && (effectiveOrigin || query) && !tooFar && (nearby ? nearby.located.length + nearby.cityOnly.length : results.length) === 0 && (
                         <p className="text-sm text-muted-foreground border rounded-xl p-4">
                             該当する病院が見つかりませんでした。{openOnly ? '「一般外来の診療時間内」をオフにするか、都市名を変えてみてください。' : '都市名を変えて探してみてください。'}
                         </p>
                     )}
-                    <ResultGrid results={gpsMode ? results.slice(0, 24) : results} origin={effectiveOrigin} />
+                    <ResultGrid results={nearby ? nearby.located : results} origin={effectiveOrigin} />
+                    {nearby && nearby.cityOnly.length > 0 && (
+                        <section className="mt-8 space-y-3">
+                            <GroupHeading title="近くの都市にある候補" count={nearby.cityOnly.length} />
+                            <p className="text-sm text-slate-600">以下は都市の中心が半径{NEARBY_RADIUS_KM}km以内にある施設です。施設までの距離は未確認です。地図で所在地をご確認ください。</p>
+                            <ResultGrid results={nearby.cityOnly} origin={null} />
+                        </section>
+                    )}
                 </>
             )}
         </div>

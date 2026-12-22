@@ -1,5 +1,9 @@
 export interface Clinic {
     id: string;
+    kind?: 'clinic' | 'interpreter';
+    manualReviewOnly?: boolean;
+    addressCountry?: string;
+    addressCity?: string;
     nameJa: string;
     nameEn: string;
     continent: string;
@@ -32,6 +36,10 @@ export interface Clinic {
     hoursVerifiedAt?: string;
     hoursConfidence?: HoursConfidence;
     timeZone?: string;
+    onlineOnly?: boolean;
+    mapPlaceId?: string;
+    coordinateSourceUrl?: string;
+    contactNeedsReview?: boolean;
     lat?: number;
     lng?: number;
     lastReviewedAt?: string;
@@ -100,4 +108,6 @@ export interface Embassy {
     phone: string;
     website: string;
     alertFeedUrl?: string;
+    sourceUrl?: string;
+    consularPhone?: string;
 }

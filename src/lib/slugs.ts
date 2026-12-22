@@ -145,6 +145,7 @@ export const CITY_SLUG_BY_NAME: Record<string, string> = {
     ACT: 'canberra',
     NSW: 'sydney',
     QLD: 'brisbane',
+    ゴールドコースト: 'gold-coast',
     VIC: 'melbourne',
     'Auckland Region': 'auckland',
     Christchurch: 'christchurch',
@@ -195,6 +196,11 @@ export const CITY_DISPLAY_NAME: Record<string, string> = {
 };
 
 const CLINIC_SLUG_BY_ID: Record<string, string> = {
+    '7': 'kotobia-clinic',
+    '34': 'kotobia-clinic-kl',
+    '94': 'al-shefaa-clinic',
+    '121': 'ueki-clinic',
+    '205': 'clinique-des-bains',
     '157': 'hsuen-medicine',
     '160': 'yamashiro-clinic',
     '178': 'dr-ota-hiroaki',
@@ -272,8 +278,9 @@ export function getCityHref(continent: string, country: string, city: string) {
 
 export function displayClinicName(clinic: Pick<Clinic, 'nameJa' | 'nameEn'>) {
     const ja = clinic.nameJa?.replace(/\s*\n+\s*/g, ' ').trim() || '';
+    if (/[（(]日本語対応[）)]$/.test(ja)) return ja.replace(/[（(]日本語対応[）)]$/, '').trim();
     const match = ja.match(/^(.*?)[（(](.*?)[）)]$/);
-    if (match && /[\u3040-\u30ff\u4e00-\u9faf]/.test(match[2])) {
+    if (match && !/[\u3040-\u30ff\u4e00-\u9faf]/.test(match[1]) && /[\u3040-\u30ff\u4e00-\u9faf]/.test(match[2])) {
         return match[2];
     }
     if (/[\u3040-\u30ff\u4e00-\u9faf]/.test(ja)) return ja;

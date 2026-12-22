@@ -1,10 +1,10 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import React from 'react';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-    title: '利用規約',
-    description: 'にほんごドクター.com の利用規約',
-};
+export const metadata: Metadata = pageMetadata('/terms',
+    '利用規約',
+    'にほんごドクター.com の利用規約');
 
 export default function TermsPage() {
     return (

@@ -1,23 +1,14 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CheckCircle2, CreditCard, Pill, Smartphone, Wifi } from 'lucide-react';
 import { EposCardCta } from '@/components/features/EposCardCta';
 import { JsonLd } from '@/components/features/JsonLd';
-import { breadcrumbJsonLd, faqJsonLd, SITE_URL } from '@/lib/seo';
+import { breadcrumbJsonLd, faqJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-    title: '海外旅行前の準備チェックリスト｜保険・通信・クレカ・常備薬',
-    description:
-        '海外で病気やケガをしたときに困らないための出発前チェックリスト。海外旅行保険・eSIM通信・クレジットカード付帯保険・常備薬・翻訳手段の準備をまとめています。',
-    alternates: { canonical: '/guide/prepare' },
-    openGraph: {
-        title: '海外旅行前の準備チェックリスト | にほんごドクター.com',
-        description: '海外で病気やケガをしたときに困らないための出発前チェックリスト。',
-        url: `${SITE_URL}/guide/prepare`,
-        locale: 'ja_JP',
-        type: 'article',
-    },
-};
+export const metadata: Metadata = pageMetadata('/guide/prepare',
+    '海外旅行前の準備チェックリスト｜保険・通信・クレカ・常備薬',
+    '海外で病気やケガをしたときに困らないための出発前チェックリスト。海外旅行保険・eSIM通信・クレジットカード付帯保険・常備薬・翻訳手段の準備をまとめています。', 'article');
 
 const faqs = [
     {

@@ -12,7 +12,7 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-    const t = (ja: string, _en: string) => ja;
+    const t = (ja: string) => ja;
 
     return (
         <LanguageContext.Provider value={{ language: 'ja', t }}>

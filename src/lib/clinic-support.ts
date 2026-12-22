@@ -9,6 +9,7 @@ function getSupportDetails(clinic: Clinic) {
 }
 
 export function isJapaneseCompatibleClinic(clinic: Clinic) {
+    if (clinic.kind === 'interpreter') return false;
     const details = getSupportDetails(clinic);
 
     if (NO_JAPANESE_RE.test(details)) {

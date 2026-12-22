@@ -1,10 +1,10 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import React from 'react';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-    title: 'プライバシーポリシー',
-    description: 'にほんごドクター.com のプライバシーポリシー',
-};
+export const metadata: Metadata = pageMetadata('/privacy',
+    'プライバシーポリシー',
+    'にほんごドクター.com のプライバシーポリシー');
 
 export default function PrivacyPage() {
     return (
@@ -21,6 +21,7 @@ export default function PrivacyPage() {
                     <h2 className="text-xl font-bold mt-8 mb-4">1. 取得する情報</h2>
                     <ul className="list-none pl-0 space-y-2">
                         <li><strong>(1) お問い合わせ情報:</strong> お名前、メールアドレス、お問い合わせ内容</li>
+                        <li><strong>現在地検索</strong>　検索時に許可した位置情報は、距離の計算のためブラウザのタブ内で一時保存します。現在地検索画面の消去ボタンで削除できます。</li>
                         <li><strong>(2) アクセス情報:</strong> 利用状況の把握や改善のため、アクセス解析ツール等を通じて、閲覧ページ、参照元、利用端末、ブラウザ情報などを取得する場合があります。</li>
                     </ul>
 

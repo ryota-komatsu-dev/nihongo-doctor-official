@@ -1,22 +1,13 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JsonLd } from '@/components/features/JsonLd';
-import { breadcrumbJsonLd, SITE_URL } from '@/lib/seo';
+import { breadcrumbJsonLd } from '@/lib/seo';
 import { getSymptomCityIndex, matchSymptom, SYMPTOMS, symptomSlug } from '@/lib/symptoms';
 
-export const metadata: Metadata = {
-    title: '症状から病院を探す｜海外で具合が悪いときの日本語対応病院',
-    description:
-        '発熱・腹痛・歯痛・ケガ・皮膚トラブルなど、症状別に海外で日本語が通じる病院を探せます。都市×症状ごとに受診できる医療機関と、症状別の対処法・早めに受診すべきサインをまとめています。',
-    alternates: { canonical: '/symptom' },
-    openGraph: {
-        title: '症状から病院を探す | にほんごドクター.com',
-        description: '発熱・腹痛・歯痛・ケガなど、症状別に海外で日本語が通じる病院を探せます。',
-        url: `${SITE_URL}/symptom`,
-        locale: 'ja_JP',
-        type: 'website',
-    },
-};
+export const metadata: Metadata = pageMetadata('/symptom',
+    '症状から病院を探す｜海外で具合が悪いときの日本語対応病院',
+    '発熱・腹痛・歯痛・ケガ・皮膚トラブルなど、症状別に海外で日本語が通じる病院を探せます。都市別の受診先候補、受診時に伝えること、現地の緊急連絡先をまとめています。');
 
 export default function SymptomIndexPage() {
     const cityIndex = getSymptomCityIndex();
@@ -49,9 +40,9 @@ export default function SymptomIndexPage() {
                 <header className="mb-10 max-w-3xl">
                     <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">症状から病院を探す</h1>
                     <p className="text-muted-foreground mt-3 leading-relaxed">
-                        海外で具合が悪くなったとき、「どの病院に行けばいいか」は症状で決まります。
+                        掲載された診療科に基づく受診先の候補です。
                         発熱・腹痛・歯痛・ケガなどの症状別に、日本語が通じる受診先を都市ごとにまとめました。
-                        各ページには、受診前の対処法と早めに受診すべきサインも掲載しています。
+                        各ページには、受診時に伝えることと現地の緊急連絡先も掲載しています。
                     </p>
                 </header>
 

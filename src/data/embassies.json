@@ -6,7 +6,8 @@
         "address": "177 Witthayu Road, Lumphini, Pathum Wan, Bangkok 10330",
         "phone": "+66-2-207-8500",
         "website": "https://www.th.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.th.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.th.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/thailand.html"
     },
     {
         "country": "インドネシア",
@@ -15,7 +16,8 @@
         "address": "Jl. M.H. Thamrin No.24, Jakarta Pusat 10350",
         "phone": "+62-21-3192-4308",
         "website": "https://www.id.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.id.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.id.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/indonesia.html"
     },
     {
         "country": "カンボジア",
@@ -24,7 +26,8 @@
         "address": "No.194 Moha Vithei Preah Norodom, Sangkat Tonle Bassac, Khan Chamkar Mon, Phnom Penh",
         "phone": "+855-23-217-161",
         "website": "https://www.kh.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.kh.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.kh.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/cambodia.html"
     },
     {
         "country": "フィリピン",
@@ -33,16 +36,18 @@
         "address": "2627 Roxas Boulevard, Pasay City, Metro Manila, 1300",
         "phone": "+63-2-8551-5710",
         "website": "https://www.ph.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.ph.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.ph.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/phili.html"
     },
     {
         "country": "ベトナム",
         "region": "Asia",
         "name": "在ベトナム日本国大使館",
-        "address": "27 Lieu Giai, Ba Dinh District, Hanoi",
+        "address": "27 Lieu Giai, Ngoc Ha, Hanoi, Viet Nam",
         "phone": "+84-24-3846-3000",
         "website": "https://www.vn.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.vn.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.vn.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/vietnam.html"
     },
     {
         "country": "マレーシア",
@@ -51,7 +56,8 @@
         "address": "11, Persiaran Stonor, Kuala Lumpur, 50450",
         "phone": "+60-3-2177-2600",
         "website": "https://www.my.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.my.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.my.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/malaysia.html"
     },
     {
         "country": "ミャンマー",
@@ -60,7 +66,8 @@
         "address": "No. 100, Natmauk Road, Bahan Township, Yangon",
         "phone": "+95-1-549644",
         "website": "https://www.mm.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.mm.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.mm.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/myanmar.html"
     },
     {
         "country": "ラオス",
@@ -69,7 +76,8 @@
         "address": "Sisangvone Road, Saysettha District, Vientiane Capital",
         "phone": "+856-21-414-400",
         "website": "https://www.la.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.la.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.la.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/lao.html"
     },
     {
         "country": "シンガポール",
@@ -78,25 +86,29 @@
         "address": "16 Nassim Road, Singapore 258390",
         "phone": "+65-6235-8855",
         "website": "https://www.sg.emb-japan.go.jp/",
-        "alertFeedUrl": "https://www.sg.emb-japan.go.jp/itpr_ja/newinfo.html"
+        "alertFeedUrl": "https://www.sg.emb-japan.go.jp/itpr_ja/newinfo.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/singapore.html"
     },
     {
         "country": "韓国",
         "region": "Asia",
         "name": "在大韓民国日本国大使館",
-        "address": "58 Yulgok-ro, Jongno-gu, Seoul 03061",
-        "phone": "+82-2-739-7400",
-        "website": "https://www.kr.emb-japan.go.jp/",
-        "alertFeedUrl": "https://www.kr.emb-japan.go.jp/itpr_ja/news.html"
+        "address": "Twin Tree Tower A, 6 Yulgok-ro, Jongno-gu, Seoul",
+        "phone": "+82-2-2170-5200",
+        "website": "https://www.kr.emb-japan.go.jp/itpr_ja/contactus.html",
+        "alertFeedUrl": "https://www.kr.emb-japan.go.jp/itpr_ja/news.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/korea.html",
+        "consularPhone": "+82-2-739-7400"
     },
     {
         "country": "台湾",
         "region": "Asia",
         "name": "日本台湾交流協会 台北事務所",
-        "address": "台北市松山區慶城街28號",
+        "address": "台北市松山區慶城街28號 通泰商業大樓",
         "phone": "+886-2-2713-8000",
-        "website": "https://www.koryu.or.jp/about/taipei/",
-        "alertFeedUrl": "https://www.koryu.or.jp/news/"
+        "website": "https://www.koryu.or.jp/about/taipei/access/",
+        "alertFeedUrl": "https://www.koryu.or.jp/news/",
+        "sourceUrl": "https://www.koryu.or.jp/about/taipei/access/"
     },
     {
         "country": "中国",
@@ -105,7 +117,8 @@
         "address": "北京市朝陽区亮馬橋東街1号",
         "phone": "+86-10-8531-9800",
         "website": "https://www.cn.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.cn.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.cn.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/china.html"
     },
     {
         "country": "中国（香港）",
@@ -114,7 +127,8 @@
         "address": "46th & 47th Floors, One Exchange Square, 8 Connaught Place, Central, Hong Kong",
         "phone": "+852-2522-1184",
         "website": "https://www.hk.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.hk.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.hk.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/china.html"
     },
     {
         "country": "United States",
@@ -123,7 +137,8 @@
         "address": "2520 Massachusetts Avenue, N.W., Washington D.C., 20008",
         "phone": "+1-202-238-6700",
         "website": "https://www.us.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.us.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.us.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/n_ame/usa.html"
     },
     {
         "country": "United States",
@@ -132,7 +147,8 @@
         "address": "299 Park Ave, New York, NY 10171",
         "phone": "+1-212-371-8222",
         "website": "https://www.ny.us.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.ny.us.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.ny.us.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/n_ame/usa.html"
     },
     {
         "country": "United States",
@@ -141,7 +157,8 @@
         "address": "1742 Nuuanu Ave, Honolulu, HI 96817",
         "phone": "+1-808-543-3111",
         "website": "https://www.honolulu.us.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.honolulu.us.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.honolulu.us.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/n_ame/usa.html"
     },
     {
         "country": "Canada",
@@ -150,7 +167,8 @@
         "address": "255 Sussex Drive, Ottawa, Ontario K1N 9E6",
         "phone": "+1-613-241-8541",
         "website": "https://www.ca.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.ca.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.ca.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/n_ame/canada.html"
     },
     {
         "country": "英国",
@@ -159,7 +177,8 @@
         "address": "101-104 Piccadilly, London W1J 7JT",
         "phone": "+44-20-7465-6500",
         "website": "https://www.uk.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.uk.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.uk.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/uk.html"
     },
     {
         "country": "フランス",
@@ -168,7 +187,8 @@
         "address": "7 Avenue Hoche, 75008 Paris",
         "phone": "+33-1-48-88-62-00",
         "website": "https://www.fr.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.fr.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.fr.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/france.html"
     },
     {
         "country": "ドイツ",
@@ -177,7 +197,8 @@
         "address": "Hiroshimastrasse 6, 10785 Berlin",
         "phone": "+49-30-210-94-0",
         "website": "https://www.de.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.de.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.de.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/germany.html"
     },
     {
         "country": "オランダ",
@@ -186,7 +207,8 @@
         "address": "Tobias Asserlaan 5, 2517 KC The Hague",
         "phone": "+31-70-3469544",
         "website": "https://www.nl.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.nl.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.nl.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/nether.html"
     },
     {
         "country": "スイス",
@@ -195,7 +217,8 @@
         "address": "Engestrasse 53, 3012 Bern",
         "phone": "+41-31-300-22-22",
         "website": "https://www.ch.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.ch.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.ch.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/suisse.html"
     },
     {
         "country": "スペイン",
@@ -204,7 +227,8 @@
         "address": "Calle Serrano, 109, 28006 Madrid",
         "phone": "+34-91-590-7600",
         "website": "https://www.es.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.es.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.es.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/espa.html"
     },
     {
         "country": "イタリア",
@@ -213,7 +237,8 @@
         "address": "Via Quintino Sella, 60, 00187 Roma",
         "phone": "+39-06-487-991",
         "website": "https://www.it.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.it.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.it.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/italia.html"
     },
     {
         "country": "オーストリア",
@@ -222,16 +247,19 @@
         "address": "Hessgasse 6, 1010 Wien",
         "phone": "+43-1-531920",
         "website": "https://www.at.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.at.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.at.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/oumlst.html"
     },
     {
         "country": "ベルギー",
         "region": "Europe",
         "name": "在ベルギー日本国大使館",
-        "address": "Square de Meeus 5-6, 1000 Bruxelles",
+        "address": "Rue Van Maerlant 1, 1040 Bruxelles",
         "phone": "+32-2-513-2340",
-        "website": "https://www.be.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.be.emb-japan.go.jp/itpr_ja/news_list.html"
+        "website": "https://www.be.emb-japan.go.jp/itpr_ja/aboutus.html",
+        "alertFeedUrl": "https://www.be.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/belgique.html",
+        "consularPhone": "+32-2-500-0580"
     },
     {
         "country": "オーストラリア",
@@ -240,7 +268,8 @@
         "address": "112 Empire Circuit, Yarralumla, Canberra A.C.T. 2600",
         "phone": "+61-2-6273-3244",
         "website": "https://www.au.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.au.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.au.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/oceania/australi.html"
     },
     {
         "country": "ニュージーランド",
@@ -249,7 +278,8 @@
         "address": "Level 18, The Majestic Centre, 100 Willis Street, Wellington",
         "phone": "+64-4-473-1540",
         "website": "https://www.nz.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.nz.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.nz.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/oceania/newzea.html"
     },
     {
         "country": "アルゼンチン",
@@ -258,7 +288,8 @@
         "address": "Bouchard 547 Piso 17, C1106ABG - Buenos Aires",
         "phone": "+54-11-4318-8200",
         "website": "https://www.ar.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.ar.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.ar.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/cs_ame/argentin.html"
     },
     {
         "country": "コロンビア",
@@ -267,25 +298,28 @@
         "address": "Carrera 7 No. 71-21, Torre B Piso 11, Edificio Banco Davivienda, Bogota D.C.",
         "phone": "+57-601-317-5001",
         "website": "https://www.colombia.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.colombia.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.colombia.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/cs_ame/colombia.html"
     },
     {
         "country": "チリ",
         "region": "Latin America",
         "name": "在チリ日本国大使館",
         "address": "Avenida Ricardo Lyon 520, Providencia, Santiago",
-        "phone": "+56-2-2232-1807",
+        "phone": "+56-2-2339-2200",
         "website": "https://www.cl.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.cl.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.cl.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/cs_ame/chile.html"
     },
     {
         "country": "ブラジル",
         "region": "Latin America",
         "name": "在ブラジル日本国大使館",
-        "address": "SES - Avenida das Nações, Lote 39, Brasilia - DF, CEP 70200-900",
+        "address": "SES Avenida das Nações, Quadra 811, Lote 39, Brasília, DF 70425-900",
         "phone": "+55-61-3442-4200",
         "website": "https://www.br.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.br.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.br.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/cs_ame/brasil.html"
     },
     {
         "country": "ペルー",
@@ -294,7 +328,8 @@
         "address": "Avenida San Felipe 356, Jesus Maria, Lima",
         "phone": "+51-1-219-9500",
         "website": "https://www.pe.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.pe.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.pe.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/cs_ame/peruacut.html"
     },
     {
         "country": "UAE",
@@ -303,25 +338,28 @@
         "address": "Abu Dhabi, United Arab Emirates (P.O. Box 2430)",
         "phone": "+971-2-4435696",
         "website": "https://www.uae.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.uae.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.uae.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/nm_east/emirates.html"
     },
     {
         "country": "エジプト",
         "region": "Africa & Middle East",
         "name": "在エジプト日本国大使館",
         "address": "81 Corniche El Nil Street, Maadi, Cairo",
-        "phone": "+20-2-2528-5940",
-        "website": "https://www.eg.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.eg.emb-japan.go.jp/itpr_ja/news_list.html"
+        "phone": "+20-2-2528-5910",
+        "website": "https://www.eg.emb-japan.go.jp/itpr_ja/about_us.html",
+        "alertFeedUrl": "https://www.eg.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/africa/egypt.html"
     },
     {
         "country": "エチオピア",
         "region": "Africa & Middle East",
         "name": "在エチオピア日本国大使館",
-        "address": "Bole Sub-City, Kebele 02, Addis Ababa",
+        "address": "Bole Sub-city, Woreda 6, House No. 431, Addis Ababa",
         "phone": "+251-11-667-1166",
         "website": "https://www.et.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.et.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.et.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/africa/ethiopia.html"
     },
     {
         "country": "ケニア",
@@ -330,7 +368,8 @@
         "address": "Mara Road, Upper Hill, Nairobi",
         "phone": "+254-20-2898000",
         "website": "https://www.ke.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.ke.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.ke.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/africa/kenya.html"
     },
     {
         "country": "タンザニア",
@@ -339,7 +378,8 @@
         "address": "Plot No. 1018, Ali Hassan Mwinyi Road, Dar es Salaam",
         "phone": "+255-22-2115827",
         "website": "https://www.tz.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.tz.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.tz.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/africa/tanzania.html"
     },
     {
         "country": "ナイジェリア",
@@ -348,15 +388,71 @@
         "address": "No.9 Bobo Street (off Gana Street), Maitama, Abuja",
         "phone": "+234-90-6000-9019",
         "website": "https://www.ng.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.ng.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.ng.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/africa/nigeria.html"
     },
     {
         "country": "南アフリカ",
         "region": "Africa & Middle East",
         "name": "在南アフリカ共和国日本国大使館",
-        "address": "259 Baines Street, Groenkloof, Pretoria 0181",
+        "address": "259 Baines Street, corner Frans Oerder Street, Groenkloof, Pretoria 0181",
         "phone": "+27-12-452-1500",
         "website": "https://www.za.emb-japan.go.jp/itprtop_ja/index.html",
-        "alertFeedUrl": "https://www.za.emb-japan.go.jp/itpr_ja/news_list.html"
+        "alertFeedUrl": "https://www.za.emb-japan.go.jp/itpr_ja/news_list.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/africa/safrica.html"
+    },
+    {
+        "country": "インド",
+        "region": "Asia",
+        "name": "在インド日本国大使館",
+        "address": "50-G, Chanakyapuri, New Delhi 110021",
+        "phone": "+91-11-4610-4610",
+        "website": "https://www.in.emb-japan.go.jp/itprtop_ja/index.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/india.html"
+    },
+    {
+        "country": "ネパール",
+        "region": "Asia",
+        "name": "在ネパール日本国大使館",
+        "address": "1253 Narayan Gopal Sadak, Panipokhari, Ward 3, Kathmandu",
+        "phone": "+977-1-4526680",
+        "website": "https://www.np.emb-japan.go.jp/itprtop_ja/index.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/asia/nepal.html"
+    },
+    {
+        "country": "チェコ",
+        "region": "Europe",
+        "name": "在チェコ日本国大使館",
+        "address": "Maltézské náměstí 6, Praha 1, Malá Strana",
+        "phone": "+420-257-533-546",
+        "website": "https://www.cz.emb-japan.go.jp/itprtop_ja/index.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/europe/czech.html"
+    },
+    {
+        "country": "メキシコ",
+        "region": "Latin America",
+        "name": "在メキシコ日本国大使館",
+        "address": "Paseo de la Reforma 243, Torre Mapfre, Piso 9, Cuauhtémoc, 06500 Ciudad de México",
+        "phone": "+52-55-5211-0028",
+        "website": "https://www.mx.emb-japan.go.jp/itprtop_ja/index.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/cs_ame/meacute.html"
+    },
+    {
+        "country": "パラグアイ",
+        "region": "Latin America",
+        "name": "在パラグアイ日本国大使館",
+        "address": "Avenida Mariscal López 2364, Asunción",
+        "phone": "+595-21-604-616",
+        "website": "https://www.py.emb-japan.go.jp/itprtop_ja/index.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/cs_ame/paraguay.html"
+    },
+    {
+        "country": "ボリビア",
+        "region": "Latin America",
+        "name": "在ボリビア日本国大使館",
+        "address": "Calle Rosendo Gutiérrez 497, esq. Sánchez Lima, La Paz",
+        "phone": "+591-2-241-9110",
+        "website": "https://www.bo.emb-japan.go.jp/itprtop_ja/index.html",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/annai/zaigai/list/cs_ame/bolivia.html"
     }
 ]

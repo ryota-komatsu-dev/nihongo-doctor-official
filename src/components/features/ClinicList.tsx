@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useMemo } from 'react';
-import { Clinic, Embassy } from '@/types';
+import { Clinic } from '@/types';
 import { ClinicCard } from '@/components/features/ClinicCard';
 import { CreditCard, Ambulance, Info, Clock } from 'lucide-react';
 import { stringToColor } from '@/lib/utils';
@@ -16,13 +16,19 @@ import { useSearchParams } from 'next/navigation';
 
 interface ClinicListProps {
     clinics: Clinic[];
-    embassies: Embassy[];
+}
+
+// Keep query-string observation inside its own boundary. The clinic links and
+// contact details must be rendered in the initial HTML, even without JavaScript.
+function HighlightObserver({ onChange }: { onChange: (id: string | null) => void }) {
+    const highlight = useSearchParams().get('highlight');
+    React.useEffect(() => onChange(highlight), [highlight, onChange]);
+    return null;
 }
 
 export function ClinicList({ clinics }: ClinicListProps) {
     const { t, language } = useLanguage();
-    const searchParams = useSearchParams();
-    const highlightId = searchParams.get('highlight');
+    const [highlightId, setHighlightId] = useState<string | null>(null);
 
     const translateCountry = (c: string) => {
         if (language === 'ja') {
@@ -116,6 +122,7 @@ export function ClinicList({ clinics }: ClinicListProps) {
 
     return (
         <div className="space-y-8">
+            <React.Suspense fallback={null}><HighlightObserver onChange={setHighlightId} /></React.Suspense>
             {/* Filter Bar */}
             <div className="flex flex-wrap gap-3 p-4 bg-muted/30 rounded-2xl border border-border/50">
                 <span className="text-sm font-medium mr-2 flex items-center text-muted-foreground">{t('絞り込み:', 'Filters:')}</span>
@@ -167,7 +174,7 @@ export function ClinicList({ clinics }: ClinicListProps) {
                             }`}
                     >
                         <Info className="w-4 h-4" />
-                        {level === 'medical' ? t('日本語で診察', 'Consultation in Japanese') : t('通訳・受付サポート', 'Interpreter or reception support')}
+                        {level === 'medical' ? t('日本語で診察', 'Consultation in Japanese') : t('日本語サポート', 'Japanese-language support')}
                     </button>
                 ))}
 

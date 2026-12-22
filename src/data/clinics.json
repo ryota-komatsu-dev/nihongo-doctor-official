@@ -25,7 +25,10 @@
     "japaneseSupportDetails": "JMSジャパニーズメディカルサービス常設・日本人医師・看護師・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 13.74854,
+    "lng": 100.58327,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/th/en/life/customer-service/personal/locator-service/health-locator/Bangkok_Hospital.html"
   },
   {
     "id": "2",
@@ -35,11 +38,11 @@
     "country": "タイ",
     "city": "バンコク",
     "address": "9/1 Convent Rd, Silom, Bangrak",
-    "phone": "02-686-2700（日本語）",
-    "phoneClean": "+6626862700",
+    "phone": "02-022-0831（日本語通訳部）",
+    "phoneClean": "+6620220831",
     "supportLevel": "support",
-    "website": "https://www.bnhhospital.com",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=BNH%20Hospital%209%2F1%20Convent%20Rd%2C%20Silom%2C%20Bangrak%20%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF%20%E3%82%BF%E3%82%A4",
+    "website": "https://www.bnhhospital.com/ja/about-bnh",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=BNH%20Hospital%209%2F1%20Convent%20Rd%2C%20Silom%2C%20Bangrak%20%E3%82%BF%E3%82%A4",
     "specialties": [
       "内科",
       "外科",
@@ -47,11 +50,19 @@
       "産婦人科",
       "整形外科"
     ],
-    "hoursDescription": "24時間",
     "japaneseSupportDetails": "日本語サービスデスク常設・通訳あり",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "www.bnhhospital.com"
+    "notes": "",
+    "sourceUrl": "https://www.bnhhospital.com/ja/about-bnh",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 13.72527,
+    "lng": 100.53503,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/th/en/life/customer-service/personal/locator-service/health-locator/BNH_Hospital.html",
+    "mapPlaceId": "ChIJ-wD92C2f4jARtiPNjUSQ1mQ"
   },
   {
     "id": "3",
@@ -61,20 +72,28 @@
     "country": "タイ",
     "city": "バンコク",
     "address": "33 Sukhumvit 3 (Soi Nana Nua)",
-    "phone": "02-011-3000（日本語ホットライン）",
-    "phoneClean": "+6620113000",
+    "phone": "02-011-3388（日本語コールセンター）",
+    "phoneClean": "+6620113388",
     "supportLevel": "support",
-    "website": "https://www.bumrungrad.com",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bumrungrad%20International%20Hospital%2033%20Sukhumvit%203%20(Soi%20Nana%20Nua)%20%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF%20%E3%82%BF%E3%82%A4",
+    "website": "https://www.bumrungrad.com/jp/international-patient-center",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bumrungrad%20International%20Hospital%2033%20Sukhumvit%203%20%28Soi%20Nana%20Nua%29%20%E3%82%BF%E3%82%A4",
     "specialties": [
       "総合病院",
       "全科対応"
     ],
-    "hoursDescription": "24時間",
     "japaneseSupportDetails": "日本語通訳・日本語案内スタッフ常設",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "www.bumrungrad.com"
+    "notes": "",
+    "sourceUrl": "https://www.bumrungrad.com/jp/international-patient-center",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 13.74611,
+    "lng": 100.55259,
+    "coordinateSourceUrl": "https://www.latlong.net/place/bumrungrad-international-hospital-bangkok-thailand-27375.html",
+    "mapPlaceId": "ChIJW3-qd-ae4jARd4ouXIbeqPg"
   },
   {
     "id": "4",
@@ -99,111 +118,138 @@
     "japaneseSupportDetails": "Japanese Service Center・日本人スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "www.samitivejhospitals.com"
+    "notes": "www.samitivejhospitals.com",
+    "lat": 13.73491,
+    "lng": 100.5765,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/th/en/life/customer-service/personal/locator-service/health-locator/Samitivej_Sukhumvit_Hospital.html",
+    "mapPlaceId": "ChIJVaLgEVWe4jARdUsUqC_39Kk"
   },
   {
     "id": "5",
-    "nameJa": "BLEZ Clinic（ブレズクリニック）",
-    "nameEn": "BLEZ Clinic（ブレズクリニック）",
+    "nameJa": "ブレズクリニック アソーク院",
+    "nameEn": "BLEZ Clinic",
     "continent": "Asia",
     "country": "タイ",
     "city": "バンコク",
-    "address": "LSB Building 21, Sukhumvit 21",
-    "phone": "02-261-9696",
-    "phoneClean": "+6622619696",
-    "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=BLEZ%20Clinic%EF%BC%88%E3%83%96%E3%83%AC%E3%82%BA%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20LSB%20Building%2021%2C%20Sukhumvit%2021%20%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF%20%E3%82%BF%E3%82%A4",
+    "address": "419 Sukhumvit Road, Klongtoey Nua, Bangkok 10110, Thailand",
+    "phone": "092-224-6972",
+    "phoneClean": "+66922246972",
+    "supportLevel": "support",
+    "website": "https://blez-clinic.com/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=419%20Sukhumvit%20Road%2C%20Klongtoey%20Nua%2C%20Bangkok%2010110%2C%20Thailand",
     "specialties": [
       "内科",
-      "外科",
-      "消化器科",
-      "皮膚科",
-      "健康診断"
+      "総合診療"
     ],
-    "hoursDescription": "月〜土 9:00-19:00",
-    "japaneseSupportDetails": "日本人医師・日本語スタッフ",
+    "hoursDescription": "月〜金 10:00–20:00（受付19:30まで）、土日 9:00–18:00（受付17:30まで）。14:00–15:00休憩。年末年始・ソンクランは要確認",
+    "japaneseSupportDetails": "日本語対応。担当者の勤務時間は事前にご確認ください",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://blez-clinic.com/our-clinic/",
+    "sourceName": "医療機関の公式案内",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "lat": 13.73596,
+    "lng": 100.56203,
+    "coordinateSourceUrl": "https://bangkok.worldplaces.me/review/88149714-blez-clinic.html",
+    "mapPlaceId": "ChIJJz7K2-Ke4jARck8MGk_G8ho"
   },
   {
     "id": "6",
-    "nameJa": "DYM Medical Center Thailand",
+    "nameJa": "DYMクリニック プロンポンSoi33/1院",
     "nameEn": "DYM Medical Center Thailand",
     "continent": "Asia",
     "country": "タイ",
     "city": "バンコク",
-    "address": "Lake Rajada Office Complex, Ratchadapisek Rd",
-    "phone": "02-661-7878（日本語）",
-    "phoneClean": "+6626617878",
-    "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=DYM%20Medical%20Center%20Thailand%20Lake%20Rajada%20Office%20Complex%2C%20Ratchadapisek%20Rd%20%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF%20%E3%82%BF%E3%82%A4",
+    "address": "593/10 Sukhumvit Road, Klongton-Nua, Wattana, Bangkok 10110, Thailand",
+    "phone": "02-107-1039",
+    "phoneClean": "+6621071039",
+    "supportLevel": "support",
+    "website": "https://dymclinic.com/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=593%2F10%20Sukhumvit%20Road%2C%20Klongton-Nua%2C%20Wattana%2C%20Bangkok%2010110%2C%20Thailand",
     "specialties": [
       "内科",
-      "外科",
-      "整形外科",
-      "産婦人科",
+      "小児科",
       "皮膚科"
     ],
-    "hoursDescription": "月〜土 9:00-18:00",
-    "japaneseSupportDetails": "日本人医師・日本人看護師・日本語スタッフ常設",
+    "hoursDescription": "平日 8:00–20:00、土日祝 8:00–17:00。平日夜間は内科のみ。休憩時間・診療科別の受付は要確認",
+    "japaneseSupportDetails": "日本語対応。診療科と日本語での診察可否は予約時にご確認ください",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://dymclinic.com/access/",
+    "sourceName": "医療機関の公式案内",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJL36bdQKf4jARjWb9X5ZqEME"
   },
   {
     "id": "7",
-    "nameJa": "Kotobia Clinic（コトビアクリニック）",
-    "nameEn": "Kotobia Clinic（コトビアクリニック）",
+    "nameJa": "ことびあクリニック バンコク院",
+    "nameEn": "Cotovia Clinic Bangkok",
     "continent": "Asia",
     "country": "タイ",
     "city": "バンコク",
-    "address": "Asok Towers, Sukhumvit 21",
-    "phone": "02-261-0099（日本語）",
-    "phoneClean": "+6622610099",
-    "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kotobia%20Clinic%EF%BC%88%E3%82%B3%E3%83%88%E3%83%93%E3%82%A2%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20Asok%20Towers%2C%20Sukhumvit%2021%20%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF%20%E3%82%BF%E3%82%A4",
+    "address": "6th Floor, Bio House, 55 Soi Sukhumvit 39, Klongton-Nua, Wattana, Bangkok 10110, Thailand",
+    "phone": "02-662-4860",
+    "phoneClean": "+6626624860",
+    "supportLevel": "support",
+    "website": "https://cotovia.co.th/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=6th%20Floor%2C%20Bio%20House%2C%2055%20Soi%20Sukhumvit%2039%2C%20Klongton-Nua%2C%20Wattana%2C%20Bangkok%2010110%2C%20Thailand",
     "specialties": [
       "内科",
-      "外科",
       "小児科",
-      "健康診断"
+      "皮膚科",
+      "女性外来",
+      "予防接種"
     ],
-    "hoursDescription": "月〜土 9:00-18:00",
-    "japaneseSupportDetails": "日本人医師・日本語スタッフ",
+    "hoursDescription": "外来の受付時間は公式サイトで要確認",
+    "japaneseSupportDetails": "日本語のLINE相談は24時間対応。外来の診療時間とは異なります",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://cotovia.co.th/access/",
+    "sourceName": "医療機関の公式案内",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "lat": 13.73717,
+    "lng": 100.57146,
+    "coordinateSourceUrl": "https://bangkok.worldplaces.me/review/145551360-bio-house-fl-6-bio-consumer.html",
+    "mapPlaceId": "ChIJ2_51ikKf4jARmGpV4ddMA5c"
   },
   {
     "id": "8",
-    "nameJa": "Sakura Cross Bangkok（桜クロス）",
-    "nameEn": "Sakura Cross Bangkok（桜クロス）",
+    "nameJa": "サクラクロスクリニック バンコク",
+    "nameEn": "Sakura Cross Bangkok",
     "continent": "Asia",
     "country": "タイ",
     "city": "バンコク",
-    "address": "Trendy Building, Sukhumvit 13",
-    "phone": "02-651-5900（日本語）",
-    "phoneClean": "+6626515900",
-    "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakura%20Cross%20Bangkok%EF%BC%88%E6%A1%9C%E3%82%AF%E3%83%AD%E3%82%B9%EF%BC%89%20Trendy%20Building%2C%20Sukhumvit%2013%20%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF%20%E3%82%BF%E3%82%A4",
+    "address": "622 Emporium Tower, 18th Floor, Sukhumvit Road, Klongton, Klongtoey, Bangkok 10110, Thailand",
+    "phone": "02-259-1817",
+    "phoneClean": "+6622591817",
+    "supportLevel": "support",
+    "website": "https://www.sakuracross.jp/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=622%20Emporium%20Tower%2C%2018th%20Floor%2C%20Sukhumvit%20Road%2C%20Klongton%2C%20Klongtoey%2C%20Bangkok%2010110%2C%20Thailand",
     "specialties": [
       "内科",
-      "外科",
-      "婦人科",
+      "小児科",
       "皮膚科",
-      "整形外科",
-      "歯科"
+      "婦人科",
+      "消化器科",
+      "心療内科",
+      "予防接種"
     ],
-    "hoursDescription": "月〜土 9:00-18:00",
-    "japaneseSupportDetails": "日本人医師・日本語スタッフ全員対応",
+    "hoursDescription": "9:00–18:00（最終受付17:45）。固定電話受付 8:00–18:00。科別の診療日は要確認",
+    "japaneseSupportDetails": "日本人コーディネーターによる外来予約・相談に対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://www.sakuracross.jp/phone",
+    "sourceName": "医療機関の公式案内",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJZecD64Gf4jAR2vboyd9_EqU"
   },
   {
     "id": "9",
@@ -226,7 +272,11 @@
     "japaneseSupportDetails": "日本語サービスデスク・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 13.75299,
+    "lng": 100.57115,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/th/th/life/customer-service/business/locator-service/health-locator/Praram_9_Hospital.html",
+    "mapPlaceId": "ChIJSedJ9PSe4jARkuAlzDXNXLA"
   },
   {
     "id": "10",
@@ -251,21 +301,25 @@
     "japaneseSupportDetails": "日本語スタッフ・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 12.9538,
+    "lng": 100.9055,
+    "coordinateSourceUrl": "https://mapcarta.com/27082128",
+    "mapPlaceId": "ChIJLRQ3KxW-AjERpnqnjxhmpIE"
   },
   {
     "id": "11",
-    "nameJa": "Kasemrad Sriracha Hospital",
-    "nameEn": "Kasemrad Sriracha Hospital",
+    "nameJa": "サミティベート・シラチャ病院",
+    "nameEn": "Samitivej Sriracha Hospital",
     "continent": "Asia",
     "country": "タイ",
     "city": "シラチャ",
-    "address": "90 Jermjompol Rd, Sriracha",
-    "phone": "038-320-300（日本語ホットライン）",
+    "address": "8 Soi Laemkate, Jermjompol Rd, Si Racha, Chon Buri 20110",
+    "phone": "038-320-300（音声案内で日本語を選択）",
     "phoneClean": "+6638320300",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kasemrad%20Sriracha%20Hospital%2090%20Jermjompol%20Rd%2C%20Sriracha%20%E3%82%B7%E3%83%A9%E3%83%81%E3%83%A3%20%E3%82%BF%E3%82%A4",
+    "website": "https://samitivej-jp.com/sriracha/inquiry.html",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Samitivej%20Sriracha%20Hospital%208%20Soi%20Laemkate%2C%20Jermjompol%20Rd%2C%20Si%20Racha%2C%20Chon%20Buri%2020110%20%E3%82%BF%E3%82%A4",
     "specialties": [
       "総合診療",
       "救急",
@@ -273,11 +327,18 @@
       "外科",
       "産婦人科"
     ],
-    "hoursDescription": "24時間",
-    "japaneseSupportDetails": "日本語医療スタッフ・通訳常設",
+    "japaneseSupportDetails": "コールセンターで日本語を選べます。外来の受付時間は診療科ごとにご確認ください。",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://samitivej-jp.com/sriracha/inquiry.html",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 13.17905,
+    "lng": 100.92893,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/th/en/life/customer-service/personal/locator-service/health-locator/Samitivej_Sriracha_Hospital.html"
   },
   {
     "id": "12",
@@ -302,7 +363,11 @@
     "japaneseSupportDetails": "日本語通訳・スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 18.79488,
+    "lng": 98.97783,
+    "coordinateSourceUrl": "https://www.chiangmailocator.com/chiang-mai-hospitals-clinics-4%3Aram-hospital",
+    "mapPlaceId": "ChIJ0dZPVeUv2jARMC7jtNVquNg"
   },
   {
     "id": "13",
@@ -327,7 +392,11 @@
     "japaneseSupportDetails": "日本語サービスデスク・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 7.90389,
+    "lng": 98.37643,
+    "coordinateSourceUrl": "https://thaipedia.asia/en/places/bangkok-hospital-phuket/",
+    "mapPlaceId": "ChIJ3X1EQpYxUDAROu1ad2TzEhk"
   },
   {
     "id": "14",
@@ -352,7 +421,11 @@
     "japaneseSupportDetails": "日本語スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 9.51477,
+    "lng": 100.05021,
+    "coordinateSourceUrl": "https://ogocare.com/health/bangkok-hospital-samui/",
+    "mapPlaceId": "ChIJ2YB6-bzxVDARXWdZOo7EODs"
   },
   {
     "id": "15",
@@ -361,25 +434,26 @@
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ハノイ",
-    "address": "Hanoi Towers, 49 Hai Ba Trung St",
-    "phone": "024-3936-0920（日本語）",
-    "phoneClean": "+842439360920",
+    "address": "10F, Hanoi Tourist Building, 18 Ly Thuong Kiet Street, Cua Nam Ward, Hanoi",
+    "phone": "024-3661-1919",
+    "phoneClean": "+842436611919",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20International%20Clinic%20Hanoi%20Towers%2C%2049%20Hai%20Ba%20Trung%20St%20%E3%83%8F%E3%83%8E%E3%82%A4%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://www.tokyo-clinic.tokyo/ja/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20International%20Clinic%2010F%2C%20Hanoi%20Tourist%20Building%2C%2018%20Ly%20Thuong%20Kiet%20Street%2C%20Cua%20Nam%20Ward%2C%20Hanoi%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
-      "内科",
-      "外科",
-      "小児科",
-      "婦人科",
-      "皮膚科",
+      "総合内科",
       "健康診断"
     ],
-    "hoursDescription": "月〜土 8:30-17:30",
-    "japaneseSupportDetails": "日本人医師・日本語スタッフ全員",
+    "japaneseSupportDetails": "日本語での診察は担当医と受診日時を事前にご確認ください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://www.tokyo-clinic.tokyo/ja/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJgzVjhYGrNTERlPSOvtFQT68"
   },
   {
     "id": "16",
@@ -389,35 +463,43 @@
     "country": "ベトナム",
     "city": "ハノイ",
     "address": "1 Phuong Mai St, Dong Da",
-    "phone": "024-3574-1100（日本語窓口あり）",
-    "phoneClean": "+842435741100",
+    "phone": "024-3576-0508（日本語直通）",
+    "phoneClean": "+842435760508",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hanoi%20French%20Hospital%EF%BC%88%E4%BB%8F%E8%B6%8A%E7%97%85%E9%99%A2%EF%BC%89%201%20Phuong%20Mai%20St%2C%20Dong%20Da%20%E3%83%8F%E3%83%8E%E3%82%A4%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://www.hfh.com.vn/ja/webu-fomu/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hanoi%20French%20Hospital%EF%BC%88%E4%BB%8F%E8%B6%8A%E7%97%85%E9%99%A2%EF%BC%89%201%20Phuong%20Mai%20St%2C%20Dong%20Da%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
       "総合病院",
       "全科",
       "救急24時間"
     ],
-    "hoursDescription": "24時間",
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://www.hfh.com.vn/ja/webu-fomu/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 21.00363,
+    "lng": 105.84044,
+    "coordinateSourceUrl": "https://mapcarta.com/W1158639496",
+    "mapPlaceId": "ChIJ0eR74XmsNTERtumOeSyIXcE"
   },
   {
     "id": "17",
-    "nameJa": "Raffles Medical Hanoi",
+    "nameJa": "ラッフルズメディカル ハノイ",
     "nameEn": "Raffles Medical Hanoi",
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ハノイ",
-    "address": "51 Xuan Dieu St, Tay Ho District",
-    "phone": "024-3934-0666（日本語ホットライン1900-545-506）",
-    "phoneClean": "+84243934066",
-    "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Medical%20Hanoi%2051%20Xuan%20Dieu%20St%2C%20Tay%20Ho%20District%20%E3%83%8F%E3%83%8E%E3%82%A4%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "address": "51 Xuan Dieu, Tay Ho, Hanoi, Vietnam",
+    "phone": "024-3934-0666",
+    "phoneClean": "+842439340666",
+    "supportLevel": "support",
+    "website": "https://rafflesmedical.vn/ja/contact-us/raffles-medical-vietnam-hanoi/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=51%20Xuan%20Dieu%2C%20Tay%20Ho%2C%20Hanoi%2C%20Vietnam",
     "specialties": [
       "総合診療",
       "内科",
@@ -427,11 +509,19 @@
       "眼科",
       "理学療法"
     ],
-    "hoursDescription": "月〜金 8-19時、水 8-12時、土 8-18時",
-    "japaneseSupportDetails": "日本人医師・日本語スタッフ・通訳常駐",
+    "hoursDescription": "月〜金 8:00–19:00、土日 8:00–17:00。診療科別の時間は要確認",
+    "japaneseSupportDetails": "日本語窓口（ベトナム国内）1900-545-506。日本語対応の時間は事前にご確認ください",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://rafflesmedical.vn/ja/contact-us/raffles-medical-vietnam-hanoi/",
+    "sourceName": "医療機関の公式案内",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "lat": 21.06404,
+    "lng": 105.82785,
+    "coordinateSourceUrl": "https://hanoi.worldplaces.me/vi/review/209973522-syrena-tower-51-xuan-dieu-tay-ho.html",
+    "mapPlaceId": "ChIJ28kG7viqNTER8TAeJ28rLOY"
   },
   {
     "id": "18",
@@ -457,7 +547,11 @@
     "japaneseSupportDetails": "日本語スタッフ・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 21.0311,
+    "lng": 105.8183,
+    "coordinateSourceUrl": "https://vn.near-place.com/family-medical-practice-hanoi-298i-kim-ma/fr",
+    "mapPlaceId": "ChIJsaBpQHOrNTERj3i2DDLEczA"
   },
   {
     "id": "19",
@@ -466,24 +560,31 @@
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ハノイ",
-    "address": "Hanoi",
-    "phone": "024-3943-7007（日本語）",
-    "phoneClean": "+842439437007",
+    "address": "65 Trinh Cong Son Street, Tay Ho Ward, Hanoi",
+    "phone": "024-3718-1000",
+    "phoneClean": "+842437181000",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakura%20Clinic%EF%BC%88%E3%81%95%E3%81%8F%E3%82%89%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20Hanoi%20%E3%83%8F%E3%83%8E%E3%82%A4%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://sakurahanoi.com/about/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakura%20Clinic%EF%BC%88%E3%81%95%E3%81%8F%E3%82%89%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%2065%20Trinh%20Cong%20Son%20Street%2C%20Tay%20Ho%20Ward%2C%20Hanoi%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
-      "内科",
-      "外科",
-      "婦人科",
+      "総合内科",
       "小児科",
-      "皮膚科"
+      "婦人科",
+      "外科処置",
+      "歯科",
+      "予防接種",
+      "健康診断"
     ],
-    "hoursDescription": "月〜金 9:00-18:00",
-    "japaneseSupportDetails": "日本人医師・全スタッフ日本語対応",
+    "japaneseSupportDetails": "日本語窓口で希望の診療内容をお伝えください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://sakurahanoi.com/about/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJV5s1gPKqNTERRtBcIs4WSGo"
   },
   {
     "id": "20",
@@ -492,22 +593,26 @@
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ハノイ",
-    "address": "Hanoi",
-    "phone": "024-3944-1265（日本語）",
-    "phoneClean": "+842439441265",
+    "address": "5F, 154 Nguyen Thai Hoc Street, Kim Ma Ward, Ba Dinh, Hanoi",
+    "phone": "1800 888 616（ベトナム国内用）",
+    "phoneClean": "1800888616",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=T-Matsuoka%20Clinic%20Hanoi%20%E3%83%8F%E3%83%8E%E3%82%A4%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://t-matsuoka.com/en/about-t-matsuoka",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=T-Matsuoka%20Clinic%205F%2C%20154%20Nguyen%20Thai%20Hoc%20Street%2C%20Kim%20Ma%20Ward%2C%20Ba%20Dinh%2C%20Hanoi%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
       "内科",
       "小児科",
       "健康診断"
     ],
-    "hoursDescription": "要予約",
     "japaneseSupportDetails": "日本人医師",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://t-matsuoka.com/en/about-t-matsuoka",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true
   },
   {
     "id": "21",
@@ -516,45 +621,55 @@
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ハノイ",
-    "address": "Hanoi",
-    "phone": "024-3936-2002（日本語）",
-    "phoneClean": "+842439362002",
+    "address": "32 Pho Duc Chinh, Ba Dinh, Hanoi",
+    "phone": "024-3715-2666",
+    "phoneClean": "+842437152666",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JAPAN%20International%20Eye%20Hospital%20Hanoi%20%E3%83%8F%E3%83%8E%E3%82%A4%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://jieh.vn/en/contact",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JAPAN%20International%20Eye%20Hospital%2032%20Pho%20Duc%20Chinh%2C%20Ba%20Dinh%2C%20Hanoi%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
       "眼科専門"
     ],
-    "hoursDescription": "要予約",
     "japaneseSupportDetails": "日本人眼科医",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://jieh.vn/en/contact",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJUYQn462rNTERhGVWGHra8E8"
   },
   {
     "id": "22",
-    "nameJa": "DYM Medical Center Vietnam（ハノイ）",
+    "nameJa": "DYMメディカルセンター ハノイ院",
     "nameEn": "DYM Medical Center Vietnam（ハノイ）",
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ハノイ",
-    "address": "Hanoi",
-    "phone": "024-3938-6168（日本語）",
-    "phoneClean": "+842439386168",
+    "address": "B1, Epic Tower, Alley 19 Duy Tan Street, Cau Giay Ward, Hanoi",
+    "phone": "024-7771-0170",
+    "phoneClean": "+842477710170",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=DYM%20Medical%20Center%20Vietnam%EF%BC%88%E3%83%8F%E3%83%8E%E3%82%A4%EF%BC%89%20Hanoi%20%E3%83%8F%E3%83%8E%E3%82%A4%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://jp-dymmedicalcenter.com.vn/hanoi",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=DYM%20Medical%20Center%20Vietnam%EF%BC%88%E3%83%8F%E3%83%8E%E3%82%A4%EF%BC%89%20B1%2C%20Epic%20Tower%2C%20Alley%2019%20Duy%20Tan%20Street%2C%20Cau%20Giay%20Ward%2C%20Hanoi%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
       "内科",
       "外科",
       "婦人科",
       "健康診断"
     ],
-    "hoursDescription": "月〜土 9:00-18:00",
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://jp-dymmedicalcenter.com.vn/hanoi",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJFYqWKgBVNDERfKyQXyC6ArM"
   },
   {
     "id": "23",
@@ -563,12 +678,12 @@
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ハノイ",
-    "address": "Hanoi",
-    "phone": "024-3976-2909（日本語）",
-    "phoneClean": "+842439762909",
+    "address": "4F, No.1+No.2, D2 Building, Giang Vo Street, Ba Dinh, Hanoi",
+    "phone": "024-3817-0000",
+    "phoneClean": "+842438170000",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lotus%20Clinic%20Hanoi%20Hanoi%20%E3%83%8F%E3%83%8E%E3%82%A4%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://lotus-clinic.com/access/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lotus%20Clinic%20Hanoi%204F%2C%20No.1%2BNo.2%2C%20D2%20Building%2C%20Giang%20Vo%20Street%2C%20Ba%20Dinh%2C%20Hanoi%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
       "内科",
       "外科",
@@ -577,11 +692,16 @@
       "皮膚科",
       "健康診断"
     ],
-    "hoursDescription": "月〜土 9:00-18:00",
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://lotus-clinic.com/access/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJAzWoPnGrNTERpO5sv1Pko5k"
   },
   {
     "id": "24",
@@ -605,7 +725,10 @@
     "japaneseSupportDetails": "日本語対応スタッフあり",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 20.99644,
+    "lng": 105.86712,
+    "coordinateSourceUrl": "https://hanoi.worldplaces.me/review/90436687-benh-vien-5-sao-vinmec-international-hospital-time-city.html"
   },
   {
     "id": "25",
@@ -632,7 +755,11 @@
     "japaneseSupportDetails": "日本人医師・日本人看護師・日本語スタッフ・通訳常駐",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 10.7813,
+    "lng": 106.70064,
+    "coordinateSourceUrl": "https://vietnam.worldplaces.me/review/223459764-mplaza-saigon.html",
+    "mapPlaceId": "ChIJx0apueovdTERmF0r-5E02sw"
   },
   {
     "id": "26",
@@ -641,12 +768,12 @@
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ホーチミン",
-    "address": "Ho Chi Minh City",
-    "phone": "028-3520-0777（日本語）",
-    "phoneClean": "+842835200777",
+    "address": "3F, The Lancaster, 22 Le Thanh Ton Street, District 1, Ho Chi Minh City",
+    "phone": "028-3827-0000",
+    "phoneClean": "+842838270000",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lotus%20Clinic%20Ho%20Chi%20Minh%20Ho%20Chi%20Minh%20City%20%E3%83%9B%E3%83%BC%E3%83%81%E3%83%9F%E3%83%B3%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://lotus-clinic.com/access/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lotus%20Clinic%20Ho%20Chi%20Minh%203F%2C%20The%20Lancaster%2C%2022%20Le%20Thanh%20Ton%20Street%2C%20District%201%2C%20Ho%20Chi%20Minh%20City%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
       "内科",
       "外科",
@@ -654,11 +781,16 @@
       "皮膚科",
       "健康診断"
     ],
-    "hoursDescription": "月〜土 9:00-18:00",
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://lotus-clinic.com/access/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJrznMIEkvdTER3yilj7ZFDLU"
   },
   {
     "id": "27",
@@ -684,7 +816,11 @@
     "japaneseSupportDetails": "日本語スタッフ・通訳・外国人医師",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 10.78107,
+    "lng": 106.69849,
+    "coordinateSourceUrl": "https://tools.vietmap.vn/live/ban-do-3d/ho-chi-minh/diamond-plaza",
+    "mapPlaceId": "ChIJF9BpNjYvdTER783qRXyQekc"
   },
   {
     "id": "28",
@@ -693,22 +829,26 @@
     "continent": "Asia",
     "country": "ベトナム",
     "city": "ホーチミン",
-    "address": "167 Nam Ky Khoi Nghia, District 3",
-    "phone": "028-3821-1234（日本語）",
-    "phoneClean": "+842838211234",
+    "address": "285B Dien Bien Phu, Xuan Hoa Ward, Ho Chi Minh City",
+    "phone": "028-3824-0777（代表）",
+    "phoneClean": "+842838240777",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Medical%20Ho%20Chi%20Minh%20167%20Nam%20Ky%20Khoi%20Nghia%2C%20District%203%20%E3%83%9B%E3%83%BC%E3%83%81%E3%83%9F%E3%83%B3%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "website": "https://rafflesmedical.vn/ja/appointment/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Medical%20Ho%20Chi%20Minh%20285B%20Dien%20Bien%20Phu%2C%20Xuan%20Hoa%20Ward%2C%20Ho%20Chi%20Minh%20City%20%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
     "specialties": [
       "総合診療",
       "内科",
       "婦人科"
     ],
-    "hoursDescription": "月〜金 8-18時、土 8-13時",
     "japaneseSupportDetails": "日本語スタッフ・通訳",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://rafflesmedical.vn/ja/appointment/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true
   },
   {
     "id": "29",
@@ -732,7 +872,11 @@
     "japaneseSupportDetails": "日本語通訳サービス",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 10.73233,
+    "lng": 106.7185,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Franco-Vietnamese_Hospital",
+    "mapPlaceId": "ChIJJeoQtogvdTERC5kIIDyUWrc"
   },
   {
     "id": "30",
@@ -755,21 +899,25 @@
     "japaneseSupportDetails": "日本語通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 10.78892,
+    "lng": 106.71514,
+    "coordinateSourceUrl": "https://vinapha.com/co-so/khoa-ngoai-tong-quat-benh-vien-da-khoa-quoc-te-vinmec-central-park-11366/",
+    "mapPlaceId": "ChIJS_cw-6sodTERcMMY8_KA9VU"
   },
   {
     "id": "31",
-    "nameJa": "Hibari Clinic（ひばりクリニック KL）",
+    "nameJa": "ひばりクリニック KLCC本院",
     "nameEn": "Hibari Clinic（ひばりクリニック KL）",
     "continent": "Asia",
     "country": "マレーシア",
     "city": "クアラルンプール",
-    "address": "Ampang Hilir",
-    "phone": "03-4252-3622（日本語）",
-    "phoneClean": "+60342523622",
+    "address": "Suite 3.1, Level 3, Menara IMC, 8 Jalan Sultan Ismail, Kuala Lumpur",
+    "phone": "03-2022 4919",
+    "phoneClean": "+60320224919",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hibari%20Clinic%EF%BC%88%E3%81%B2%E3%81%B0%E3%82%8A%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20KL%EF%BC%89%20Ampang%20Hilir%20%E3%82%AF%E3%82%A2%E3%83%A9%E3%83%AB%E3%83%B3%E3%83%97%E3%83%BC%E3%83%AB%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
+    "website": "https://my.hibariclinic.com/locations/klcc/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hibari%20Clinic%EF%BC%88%E3%81%B2%E3%81%B0%E3%82%8A%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20KL%EF%BC%89%20Suite%203.1%2C%20Level%203%2C%20Menara%20IMC%2C%208%20Jalan%20Sultan%20Ismail%2C%20Kuala%20Lumpur%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
     "specialties": [
       "内科",
       "外科",
@@ -778,11 +926,15 @@
       "皮膚科",
       "健康診断"
     ],
-    "hoursDescription": "月〜金 9:00-18:00、土 9:00-13:00",
-    "japaneseSupportDetails": "日本人医師・全スタッフ日本語対応",
+    "japaneseSupportDetails": "日本語対応。担当医の勤務日は予約時にご確認ください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "3拠点（Ampang/Bangsar/Mont Kiara）"
+    "notes": "",
+    "sourceUrl": "https://my.hibariclinic.com/locations/klcc/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true
   },
   {
     "id": "32",
@@ -791,12 +943,12 @@
     "continent": "Asia",
     "country": "マレーシア",
     "city": "クアラルンプール",
-    "address": "Kuala Lumpur",
-    "phone": "03-2163-4028（日本語）",
-    "phoneClean": "+60321634028",
-    "supportLevel": "medical",
+    "address": "1F-05, Verve Shops, 8 Jalan Kiara 5, Mont Kiara, 50480 Kuala Lumpur",
+    "phone": "011-3335-7803（日本語直通）",
+    "phoneClean": "+601133357803",
+    "supportLevel": "support",
     "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mori%20no%20Machi%20Clinic%EF%BC%88%E3%82%82%E3%82%8A%E3%81%AE%E3%81%BE%E3%81%A1%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20Kuala%20Lumpur%20%E3%82%AF%E3%82%A2%E3%83%A9%E3%83%AB%E3%83%B3%E3%83%97%E3%83%BC%E3%83%AB%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mori%20no%20Machi%20Clinic%EF%BC%88%E3%82%82%E3%82%8A%E3%81%AE%E3%81%BE%E3%81%A1%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%201F-05%2C%20Verve%20Shops%2C%208%20Jalan%20Kiara%205%2C%20Mont%20Kiara%2C%2050480%20Kuala%20Lumpur%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
     "specialties": [
       "内科",
       "外科",
@@ -804,11 +956,15 @@
       "小児科",
       "皮膚科"
     ],
-    "hoursDescription": "要問合せ",
-    "japaneseSupportDetails": "日本人医師・日本語スタッフ",
+    "japaneseSupportDetails": "日本語直通番号で診療時の言語についてご相談ください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://www.my.emb-japan.go.jp/itpr_ja/Iryou.html",
+    "sourceName": "在マレーシア日本国大使館",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true
   },
   {
     "id": "33",
@@ -817,48 +973,57 @@
     "continent": "Asia",
     "country": "マレーシア",
     "city": "クアラルンプール",
-    "address": "Kuala Lumpur",
-    "phone": "03-2110-1282（日本語）",
-    "phoneClean": "+60321101282",
+    "address": "C-G-03, Capital 3, Oasis Square, No. 2 Jalan PJU 1A/7A, Ara Damansara, Petaling Jaya, Selangor",
+    "phone": "012-392-6961（日本語直通）",
+    "phoneClean": "+60123926961",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Aoi%20Family%20Clinic%EF%BC%88%E3%81%82%E3%81%8A%E3%81%84%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20Kuala%20Lumpur%20%E3%82%AF%E3%82%A2%E3%83%A9%E3%83%AB%E3%83%B3%E3%83%97%E3%83%BC%E3%83%AB%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
+    "website": "https://aoi.clinic/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Aoi%20Family%20Clinic%EF%BC%88%E3%81%82%E3%81%8A%E3%81%84%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20C-G-03%2C%20Capital%203%2C%20Oasis%20Square%2C%20No.%202%20Jalan%20PJU%201A%2F7A%2C%20Ara%20Damansara%2C%20Petaling%20Jaya%2C%20Selangor%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
     "specialties": [
       "内科",
       "小児科",
       "婦人科",
       "予防接種"
     ],
-    "hoursDescription": "要問合せ",
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/asia/malaysia.html",
+    "sourceName": "外務省 世界の医療事情（マレーシア）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "addressCity": "ペタリンジャヤ",
+    "mapPlaceId": "ChIJv8oHBypMzDERgLJE6yBB5Nk"
   },
   {
     "id": "34",
-    "nameJa": "Kotobia Clinic KL（コトビアクリニック）",
-    "nameEn": "Kotobia Clinic KL（コトビアクリニック）",
+    "nameJa": "ことびあクリニック Wisma UOA II院（KLCC）",
+    "nameEn": "Cotovia Clinic KL",
     "continent": "Asia",
     "country": "マレーシア",
     "city": "クアラルンプール",
-    "address": "Wisma UOA, Bangsar",
-    "phone": "03-2201-0850（日本語）",
-    "phoneClean": "+60322010850",
-    "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kotobia%20Clinic%20KL%EF%BC%88%E3%82%B3%E3%83%88%E3%83%93%E3%82%A2%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20Wisma%20UOA%2C%20Bangsar%20%E3%82%AF%E3%82%A2%E3%83%A9%E3%83%AB%E3%83%B3%E3%83%97%E3%83%BC%E3%83%AB%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
+    "address": "Suite G-06, Ground Floor, Wisma UOA II, Jalan Pinang, 50450 Kuala Lumpur, Malaysia",
+    "phone": "",
+    "phoneClean": "",
+    "supportLevel": "support",
+    "website": "https://cotoviaclinic.my/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Suite%20G-06%2C%20Ground%20Floor%2C%20Wisma%20UOA%20II%2C%20Jalan%20Pinang%2C%2050450%20Kuala%20Lumpur%2C%20Malaysia",
     "specialties": [
-      "内科",
-      "外科",
-      "婦人科",
-      "皮膚科"
+      "一般診療",
+      "オンライン診療"
     ],
-    "hoursDescription": "月〜金 9:00-18:00",
-    "japaneseSupportDetails": "日本人医師・日本語スタッフ",
+    "hoursDescription": "外来 月〜金 9:00–12:30、13:30–17:00（土日祝休診）。オンラインは別時間",
+    "japaneseSupportDetails": "日本語でのLINE相談に対応。公式サイトで院名を確認して予約してください",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://cotoviaclinic.my/",
+    "sourceName": "医療機関の公式案内",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJ2aZSE6A3zDERDy687bw2KXM"
   },
   {
     "id": "35",
@@ -881,7 +1046,11 @@
     "japaneseSupportDetails": "日本語通訳サービスあり",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 3.16126,
+    "lng": 101.73918,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/my/en/non-life/resources/locator/general-healthcare-locator/gleneagles-kuala-lumpur.html?PageSpeed=noscript",
+    "mapPlaceId": "ChIJNbnzvbo3zDEROaA6qbGtkaM"
   },
   {
     "id": "36",
@@ -905,7 +1074,11 @@
     "japaneseSupportDetails": "日本語対応デスク・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 3.15003,
+    "lng": 101.72193,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/my/en/life/resources/locators/private-hospital-medicalcard-locator/prince-court-medical-centre-.html?PageSpeed=noscript",
+    "mapPlaceId": "ChIJiV3KrjM2zDERV88oJ7f-Jw8"
   },
   {
     "id": "37",
@@ -928,7 +1101,11 @@
     "japaneseSupportDetails": "日本語スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 3.06556,
+    "lng": 101.6095,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/my/en/non-life/resources/locator/general-healthcare-locator/sunway-medical-centre1.html",
+    "mapPlaceId": "ChIJMS_DjYRMzDERM2FzC9R9GXc"
   },
   {
     "id": "38",
@@ -937,21 +1114,29 @@
     "continent": "Asia",
     "country": "マレーシア",
     "city": "クアラルンプール",
-    "address": "2 Persiaran Buckingham, Desa ParkCity",
-    "phone": "03-6279-1818",
-    "phoneClean": "+60362791818",
+    "address": "2 Jalan Intisari Perdana, Desa ParkCity, 52200 Kuala Lumpur",
+    "phone": "03-5639 1616（代表）",
+    "phoneClean": "+60356391616",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=ParkCity%20Medical%20Centre%EF%BC%88Kotobia%20Counter%EF%BC%89%202%20Persiaran%20Buckingham%2C%20Desa%20ParkCity%20%E3%82%AF%E3%82%A2%E3%83%A9%E3%83%AB%E3%83%B3%E3%83%97%E3%83%BC%E3%83%AB%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
+    "website": "https://parkcitymedicalcentre.com/privacy-and-pdpa-policy/contacts",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=ParkCity%20Medical%20Centre%EF%BC%88Kotobia%20Counter%EF%BC%89%202%20Jalan%20Intisari%20Perdana%2C%20Desa%20ParkCity%2C%2052200%20Kuala%20Lumpur%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
     "specialties": [
       "総合病院",
       "全科"
     ],
-    "hoursDescription": "24時間",
     "japaneseSupportDetails": "Kotobiaカウンター設置・日本語通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://parkcitymedicalcentre.com/privacy-and-pdpa-policy/contacts",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 3.18949,
+    "lng": 101.63828,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/my/en/non-life/resources/locator/general-healthcare-locator/parkcity-medical-centre1.html?PageSpeed=noscript",
+    "mapPlaceId": "ChIJxZp5LKBIzDERnb716eo1YVk"
   },
   {
     "id": "39",
@@ -974,7 +1159,11 @@
     "japaneseSupportDetails": "日本語スタッフ2名",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 5.42688,
+    "lng": 100.31998,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/my/en/non-life/resources/locator/general-healthcare-locator/gleneagles-penang.html?PageSpeed=noscript",
+    "mapPlaceId": "ChIJ3YsxfabDSjAR_vh5PO5GT-U"
   },
   {
     "id": "40",
@@ -997,7 +1186,11 @@
     "japaneseSupportDetails": "日本語通訳サービス",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 5.42202,
+    "lng": 100.31412,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/my/en/non-life/resources/locator/general-healthcare-locator/island-hospital.html?PageSpeed=noscript",
+    "mapPlaceId": "ChIJ4du_ua_DSjARd45sfpQLPro"
   },
   {
     "id": "41",
@@ -1021,7 +1214,11 @@
     "japaneseSupportDetails": "日本語対応スタッフ4名",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 5.41943,
+    "lng": 100.31796,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/my/en/non-life/resources/locator/general-healthcare-locator/loh-guan-lye-specialist-centre1.html",
+    "mapPlaceId": "ChIJr-4Fz7rDSjAROq_OT2cwQ5Y"
   },
   {
     "id": "42",
@@ -1044,7 +1241,11 @@
     "japaneseSupportDetails": "日本語スタッフ2名",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 5.43243,
+    "lng": 100.3052,
+    "coordinateSourceUrl": "https://www.tokiomarine.com/my/en/non-life/resources/locator/general-healthcare-locator/penang-adventist-hospital1.html",
+    "mapPlaceId": "ChIJHUSNGADDSjARUBKN8B2HJjM"
   },
   {
     "id": "43",
@@ -1053,46 +1254,58 @@
     "continent": "Asia",
     "country": "マレーシア",
     "city": "ペナン",
-    "address": "Penang",
-    "phone": "04-227-6108（日本語）",
-    "phoneClean": "+6042276108",
+    "address": "163D-2-17A, Persiaran Gurney, Gurney Paragon, 10250 Georgetown, Penang",
+    "phone": "04-229 9111",
+    "phoneClean": "+6042299111",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hibari%20Clinic%20Penang%20Penang%20%E3%83%9A%E3%83%8A%E3%83%B3%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
+    "website": "https://my.hibariclinic.com/locations/penang/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hibari%20Clinic%20Penang%20163D-2-17A%2C%20Persiaran%20Gurney%2C%20Gurney%20Paragon%2C%2010250%20Georgetown%2C%20Penang%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
     "specialties": [
       "内科",
       "外科",
       "小児科",
       "婦人科"
     ],
-    "hoursDescription": "要問合せ",
-    "japaneseSupportDetails": "日本人医師・全スタッフ日本語対応",
+    "japaneseSupportDetails": "日本語対応。受診時の担当者は事前にご確認ください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://my.hibariclinic.com/locations/penang/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJCS-pPgHDSjAR19xgjl5t70E"
   },
   {
     "id": "44",
-    "nameJa": "Queen Elizabeth Hospital",
+    "nameJa": "クイーンエリザベス病院（HQE I）",
     "nameEn": "Queen Elizabeth Hospital",
     "continent": "Asia",
     "country": "マレーシア",
     "city": "コタキナバル",
-    "address": "Kota Kinabalu, Sabah",
-    "phone": "088-218-166",
-    "phoneClean": "+6088218166",
+    "address": "Kota Kinabalu, Sabah 88586",
+    "phone": "088-517555（代表）",
+    "phoneClean": "+6088517555",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Queen%20Elizabeth%20Hospital%20Kota%20Kinabalu%2C%20Sabah%20%E3%82%B3%E3%82%BF%E3%82%AD%E3%83%8A%E3%83%90%E3%83%AB%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
+    "website": "https://jknsabah.moh.gov.my/hqe1/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Queen%20Elizabeth%20Hospital%20Kota%20Kinabalu%2C%20Sabah%2088586%20%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
     "specialties": [
       "公立総合病院",
       "全科"
     ],
-    "hoursDescription": "24時間",
     "japaneseSupportDetails": "英語対応（日本語通訳必要時手配）",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://jknsabah.moh.gov.my/hqe1/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 5.95667,
+    "lng": 116.07333,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Hospital%2C_Kota_Kinabalu"
   },
   {
     "id": "45",
@@ -1114,7 +1327,10 @@
     "japaneseSupportDetails": "英語・一部日本語対応",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 5.96677,
+    "lng": 116.09355,
+    "coordinateSourceUrl": "https://malaysia.worldplaces.me/hospitals-in-kota-kinabalu/50746096-emergency-sabah-medical-centre-smc.html"
   },
   {
     "id": "46",
@@ -1141,7 +1357,11 @@
     "japaneseSupportDetails": "日本人医師・日本語スタッフ全員対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.20601,
+    "lng": 106.82145,
+    "coordinateSourceUrl": "https://www.cegahdbd.com/en/kyoai-medical-services-clinicjakarta",
+    "mapPlaceId": "ChIJh_nh5xz0aS4R9wxZPyZKHag"
   },
   {
     "id": "47",
@@ -1191,7 +1411,11 @@
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.20909,
+    "lng": 106.81978,
+    "coordinateSourceUrl": "https://www.cegahdbd.com/klinik-utama-kizuna-apothecary",
+    "mapPlaceId": "ChIJAeABLGj1aS4RrS8Q3qsg9h0"
   },
   {
     "id": "49",
@@ -1217,7 +1441,11 @@
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.20716,
+    "lng": 106.82149,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Astra_Tower_%28Jakarta%29",
+    "mapPlaceId": "ChIJuxlhKAD1aS4R8kbW-lJ-piY"
   },
   {
     "id": "50",
@@ -1242,7 +1470,11 @@
     "japaneseSupportDetails": "日本語スタッフ・通訳",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.28385,
+    "lng": 106.78154,
+    "coordinateSourceUrl": "https://id.near-place.com/j-clinic-rumah-sakit-pondok-indah-komplek-pondok-indah-metro-duta-noue-rt4rw14-pondok-pinang/es",
+    "mapPlaceId": "ChIJQaxuPADxaS4RJdaPMU0xJPA"
   },
   {
     "id": "51",
@@ -1266,7 +1498,11 @@
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.29034,
+    "lng": 106.78262,
+    "coordinateSourceUrl": "https://medicastore.com/faskes/detail?faskes=klinik-takenoko-pondok-indah-3-MTg4",
+    "mapPlaceId": "ChIJDYktRs_xaS4R_UKjGMiVgkI"
   },
   {
     "id": "52",
@@ -1291,7 +1527,11 @@
     "japaneseSupportDetails": "日本語医療スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.27437,
+    "lng": 106.8083,
+    "coordinateSourceUrl": "https://id.near-place.com/sos-medika-clinic-cipete-jalan-puri-sakti-no10-cipete-antasari-rt5rw1-cipete-selatan-cilandak-rt1rw1-cipete-selatan",
+    "mapPlaceId": "ChIJ0_cEpY3xaS4RyYHZ_Upisqg"
   },
   {
     "id": "53",
@@ -1315,7 +1555,11 @@
     "japaneseSupportDetails": "英語対応（日本語通訳サービスあり）",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.21909,
+    "lng": 106.81722,
+    "coordinateSourceUrl": "https://medicastore.com/faskes/detail?faskes=rumah-sakit-siloam-semanggi-mrccc--NjQx",
+    "mapPlaceId": "ChIJ8XH8CFXxaS4RRsMXuPZvjFA"
   },
   {
     "id": "54",
@@ -1338,7 +1582,11 @@
     "japaneseSupportDetails": "日本語対応窓口・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.28357,
+    "lng": 106.78168,
+    "coordinateSourceUrl": "https://www.cegahdbd.com/rs-pondok-indah",
+    "mapPlaceId": "ChIJBdOfdKXxaS4RGwaCzZIsW20"
   },
   {
     "id": "55",
@@ -1361,7 +1609,11 @@
     "japaneseSupportDetails": "日本語対応デスク",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -6.24035,
+    "lng": 106.83398,
+    "coordinateSourceUrl": "https://id.geoview.info/rs_medistra%2C11652866510n",
+    "mapPlaceId": "ChIJr_6QTsLzaS4RuY6cuhm3OtY"
   },
   {
     "id": "56",
@@ -1386,7 +1638,8 @@
     "japaneseSupportDetails": "日本語医療スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJy__kAURB0i0RqwDOS2XiehM"
   },
   {
     "id": "57",
@@ -1395,23 +1648,28 @@
     "continent": "Asia",
     "country": "インドネシア",
     "city": "バリ",
-    "address": "Jl. Sunset Road 88, Kuta",
-    "phone": "0361-472-788（日本語）",
-    "phoneClean": "+62361472788",
+    "address": "Jl. Sunset Road 77A, Kuta, Bali",
+    "phone": "0361-4727288",
+    "phoneClean": "+623614727288",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Takenoko%20Clinic%20Bali%EF%BC%88%E3%82%BF%E3%82%B1%E3%83%8E%E3%82%B3%E3%83%90%E3%83%AA%EF%BC%89%20Jl.%20Sunset%20Road%2088%2C%20Kuta%20%E3%83%90%E3%83%AA%20%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2",
+    "website": "https://takenokogroup.com/id/ja/international-japanese-clinic-bali-2/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Takenoko%20Clinic%20Bali%EF%BC%88%E3%82%BF%E3%82%B1%E3%83%8E%E3%82%B3%E3%83%90%E3%83%AA%EF%BC%89%20Jl.%20Sunset%20Road%2077A%2C%20Kuta%2C%20Bali%20%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2",
     "specialties": [
       "内科",
       "外科",
       "小児科",
       "健康診断"
     ],
-    "hoursDescription": "月〜土 9:00-17:00",
-    "japaneseSupportDetails": "日本人医師・日本語スタッフ",
+    "japaneseSupportDetails": "日本語での受診希望は予約時にお伝えください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://takenokogroup.com/id/ja/international-japanese-clinic-bali-2/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJg0BPQ7RG0i0RloyO5Eiqti4"
   },
   {
     "id": "58",
@@ -1436,7 +1694,11 @@
     "japaneseSupportDetails": "日本語スタッフ・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -8.7213,
+    "lng": 115.18208,
+    "coordinateSourceUrl": "https://www.cegahdbd.com/en/bimc-hospital-0",
+    "mapPlaceId": "ChIJr-uqOLJG0i0RSox7tjzRv3E"
   },
   {
     "id": "59",
@@ -1460,7 +1722,11 @@
     "japaneseSupportDetails": "日本語対応スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -8.67772,
+    "lng": 115.20545,
+    "coordinateSourceUrl": "https://medicastore.com/faskes/detail?faskes=rumah-sakit-kasih-ibu-denpasar",
+    "mapPlaceId": "ChIJ8ci7n-pA0i0RIhckQqYNwx4"
   },
   {
     "id": "60",
@@ -1483,7 +1749,8 @@
     "japaneseSupportDetails": "日本語スタッフ",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJaStZuCVD0i0Rh4jR5CpDbd4"
   },
   {
     "id": "61",
@@ -1493,20 +1760,28 @@
     "country": "インドネシア",
     "city": "スラバヤ",
     "address": "Jl. Nginden Intan Barat, Surabaya",
-    "phone": "031-5999-999（問合せ）",
-    "phoneClean": "+62315999999",
+    "phone": "031-5993211（代表）",
+    "phoneClean": "+62315993211",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=RS%20Premier%20Surabaya%20Jl.%20Nginden%20Intan%20Barat%2C%20Surabaya%20%E3%82%B9%E3%83%A9%E3%83%90%E3%83%A4%20%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2",
+    "website": "https://www.rspremiersurabaya.com/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=RS%20Premier%20Surabaya%20Jl.%20Nginden%20Intan%20Barat%2C%20Surabaya%20%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2",
     "specialties": [
       "総合病院",
       "全科"
     ],
-    "hoursDescription": "24時間",
     "japaneseSupportDetails": "英語・一部日本語対応",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://www.rspremiersurabaya.com/rsps/perlindungan-data-pribadi",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": -7.30486,
+    "lng": 112.76542,
+    "coordinateSourceUrl": "https://mapcarta.com/id/W921951024",
+    "mapPlaceId": "ChIJlYM9dVX61y0R5he2MfgRJsQ"
   },
   {
     "id": "62",
@@ -1555,7 +1830,11 @@
     "japaneseSupportDetails": "日本語ヘルプデスク・通訳サービス",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 14.55921,
+    "lng": 121.01481,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Makati_Medical_Center",
+    "mapPlaceId": "ChIJ0wmu7AvJlzMRA-6w4Np_FSs"
   },
   {
     "id": "64",
@@ -1579,7 +1858,11 @@
     "japaneseSupportDetails": "日本語ヘルプデスク・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 14.55507,
+    "lng": 121.04823,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/St._Luke%27s_Medical_Center_%E2%80%93_Global_City",
+    "mapPlaceId": "ChIJvYpgxPbIlzMRLVtnQN009Sg"
   },
   {
     "id": "65",
@@ -1603,7 +1886,11 @@
     "japaneseSupportDetails": "日本語ヘルプデスク・通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 14.6227,
+    "lng": 121.02325,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/St._Luke%27s_Medical_Center_%E2%80%93_Quezon_City",
+    "mapPlaceId": "ChIJeYM4DTe2lzMRjDQZKU0oGR0"
   },
   {
     "id": "66",
@@ -1627,7 +1914,11 @@
     "japaneseSupportDetails": "日本語ヘルプデスク",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 14.41325,
+    "lng": 121.04371,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Asian_Hospital_and_Medical_Center",
+    "mapPlaceId": "ChIJP8VIZ0jQlzMRSm03WxXoC5c"
   },
   {
     "id": "67",
@@ -1649,7 +1940,11 @@
     "japaneseSupportDetails": "日本語でのコミュニケーション可",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 14.53859,
+    "lng": 121.01717,
+    "coordinateSourceUrl": "https://ph.near-place.com/kobayashi-dental-clinic-and-laboratory-6-lapu-lapu-avenue-magallanes-village-makati-city-1232-lapu-lapu-st-magallanes-village-makati-city-makati",
+    "mapPlaceId": "ChIJp20hYLrJlzMRE7zK9pRC7js"
   },
   {
     "id": "68",
@@ -1671,7 +1966,9 @@
     "japaneseSupportDetails": "日本語対応歯科医師",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJQxPqbwzJlzMRVyeL9cOmZ6k"
   },
   {
     "id": "69",
@@ -1680,23 +1977,27 @@
     "continent": "Asia",
     "country": "中国",
     "city": "北京",
-    "address": "Beijing",
-    "phone": "010-6462-9054（日本語）",
-    "phoneClean": "+861064629054",
+    "address": "北京市朝陽区新源里16号 バルサセンター1座105室",
+    "phone": "010-8793-7700（予約）",
+    "phoneClean": "+861087937700",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Medical%20Beijing%20Beijing%20%E5%8C%97%E4%BA%AC%20%E4%B8%AD%E5%9B%BD",
+    "website": "https://jiexiu.rafflesmedicalchina.com/jp/site/beijing-hospital/contact-us",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Medical%20Beijing%20%E5%8C%97%E4%BA%AC%E5%B8%82%E6%9C%9D%E9%99%BD%E5%8C%BA%E6%96%B0%E6%BA%90%E9%87%8C16%E5%8F%B7%20%E3%83%90%E3%83%AB%E3%82%B5%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC1%E5%BA%A7105%E5%AE%A4%20%E4%B8%AD%E5%9B%BD",
     "specialties": [
       "総合診療",
       "内科",
       "外科",
       "産婦人科"
     ],
-    "hoursDescription": "月〜金 9:00-18:00",
     "japaneseSupportDetails": "日本語医療スタッフ・通訳",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "sourceUrl": "https://jiexiu.rafflesmedicalchina.com/jp/site/beijing-hospital/contact-us",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true
   },
   {
     "id": "70",
@@ -1723,7 +2024,11 @@
     "japaneseSupportDetails": "日本語スタッフ・24時間日本語通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 39.97507,
+    "lng": 116.48572,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Beijing_United_Family_Hospital",
+    "mapPlaceId": "ChIJhQjGbrqr8TURdVS-OmBgRfo"
   },
   {
     "id": "71",
@@ -1747,7 +2052,9 @@
     "japaneseSupportDetails": "日本語スタッフ・通訳",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJ3YfN_P2s8TUR5cD2DC0Ckt0"
   },
   {
     "id": "72",
@@ -1770,7 +2077,11 @@
     "japaneseSupportDetails": "日本語対応スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 39.93203,
+    "lng": 116.4287,
+    "coordinateSourceUrl": "https://www.hotelplanner.com/Hotels/95632/Reservations-Swissotel-Beijing-Beijing-North-2-Chao-Yang-Men-Bei-Da-Jue-100027",
+    "mapPlaceId": "ChIJnT61asSs8TURQNj_raos5YI"
   },
   {
     "id": "73",
@@ -1793,7 +2104,11 @@
     "japaneseSupportDetails": "日本語通訳",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 39.97267,
+    "lng": 116.42027,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/China%E2%80%93Japan_Friendship_Hospital",
+    "mapPlaceId": "ChIJq6tnyE6r8TURQtd84h3y0us"
   },
   {
     "id": "74",
@@ -1846,27 +2161,37 @@
   },
   {
     "id": "76",
-    "nameJa": "Longtou Clinic（竜頭クリニック）",
+    "nameJa": "龍頭クリニック（北京天衛診所）",
     "nameEn": "Longtou Clinic（竜頭クリニック）",
     "continent": "Asia",
     "country": "中国",
     "city": "北京",
-    "address": "Beijing",
+    "address": "北京市朝陽区南新園西路8号 龍頭公寓南棟1階",
     "phone": "010-8731-2822（日本語）",
     "phoneClean": "+861087312822",
-    "supportLevel": "support",
+    "supportLevel": "medical",
     "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Longtou%20Clinic%EF%BC%88%E7%AB%9C%E9%A0%AD%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20Beijing%20%E5%8C%97%E4%BA%AC%20%E4%B8%AD%E5%9B%BD",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E4%BA%AC%E5%B8%82%E6%9C%9D%E9%99%BD%E5%8C%BA%E5%8D%97%E6%96%B0%E5%9C%92%E8%A5%BF%E8%B7%AF8%E5%8F%B7%20%E9%BE%8D%E9%A0%AD%E5%85%AC%E5%AF%93%E5%8D%97%E6%A3%9F1%E9%9A%8E",
     "specialties": [
       "内科",
-      "外科",
-      "皮膚科"
+      "小児科",
+      "歯科",
+      "形成外科",
+      "中医診療科"
     ],
-    "hoursDescription": "要問合せ",
-    "japaneseSupportDetails": "日本語対応",
+    "hoursDescription": "外来は事前に要確認",
+    "japaneseSupportDetails": "受付から診察まで日本語で対応。科別の対応は予約時にご確認ください",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "manualReviewOnly": true,
+    "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/asia/beigin.html",
+    "sourceName": "外務省「世界の医療事情」中国（北京）",
+    "lastReviewedAt": "2026-12-22",
+    "serviceHours": {
+      "japaneseDesk": "9:00–17:00（日本語電話）"
+    },
+    "mapPlaceId": "ChIJ5zNUPIey8TURGjQas_qbQkM"
   },
   {
     "id": "77",
@@ -1890,7 +2215,11 @@
     "japaneseSupportDetails": "日本語サービスあり・日本語ホットライン",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "荃灣分院あり"
+    "notes": "荃灣分院あり",
+    "lat": 22.26327,
+    "lng": 114.18406,
+    "coordinateSourceUrl": "https://www.adventistdirectory.org/viewEntity.aspx?EntityID=10382",
+    "mapPlaceId": "ChIJG9RLlEkABDQR5VlsoWnBht4"
   },
   {
     "id": "78",
@@ -1913,7 +2242,11 @@
     "japaneseSupportDetails": "日本人医療通訳者常駐・完全日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "尖沙咀院もあり"
+    "notes": "尖沙咀院もあり",
+    "lat": 22.2848,
+    "lng": 114.2132,
+    "coordinateSourceUrl": "https://www.hk-atlas.com/buildings/kornhill-plaza",
+    "mapPlaceId": "ChIJMQwwqHQBBDQRXb7Dd0WAMMY"
   },
   {
     "id": "79",
@@ -1965,7 +2298,11 @@
     "japaneseSupportDetails": "日本人医師複数・日本人医療スタッフ多数・完全日本語対応",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "北原国際病院系列 50床　info@sunrise-hs.com"
+    "notes": "北原国際病院系列 50床　info@sunrise-hs.com",
+    "lat": 11.58113,
+    "lng": 104.9312,
+    "coordinateSourceUrl": "https://cambodia.worldplaces.me/hospitals-in-phnom-penh/51804173-sunrise-japan-hospital-phnom-penh.html",
+    "mapPlaceId": "ChIJaaMEN1FRCTERvEKcE-d4iko"
   },
   {
     "id": "81",
@@ -1992,7 +2329,8 @@
     "japaneseSupportDetails": "ジャパニーズヘルプデスク（月〜土 8:30-17:30, 023-990-681）",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "バンコク病院系列"
+    "notes": "バンコク病院系列",
+    "mapPlaceId": "ChIJ2YnDVKNRCTERwehJg-pDeNA"
   },
   {
     "id": "82",
@@ -2020,7 +2358,8 @@
     "japaneseSupportDetails": "日本人医師・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJLyHKhzhRCTERR3j9zGOIKbs"
   },
   {
     "id": "83",
@@ -2047,7 +2386,11 @@
     "japaneseSupportDetails": "欧米人医師・日本人小児科医",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 11.55967,
+    "lng": 104.92489,
+    "coordinateSourceUrl": "https://mapcarta.com/N1255805469",
+    "mapPlaceId": "ChIJX2eeY1tRCTERWt3sI2zv0Gg"
   },
   {
     "id": "84",
@@ -2077,7 +2420,8 @@
     "japaneseSupportDetails": "日本人専門医（不定期）・日本語スタッフ",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJzbFJMwVRCTERzrJ1QQVvLkM"
   },
   {
     "id": "85",
@@ -2099,7 +2443,8 @@
     "japaneseSupportDetails": "日本人歯科医師・歯科衛生士",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJVaH9EGVRCTERmD--kzU-oLU"
   },
   {
     "id": "86",
@@ -2149,7 +2494,11 @@
     "japaneseSupportDetails": "ジャパニーズヘルプデスク（月〜土 8:00-17:00, 063-766-750）",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "バンコク病院系列"
+    "notes": "バンコク病院系列",
+    "lat": 13.38183,
+    "lng": 103.82858,
+    "coordinateSourceUrl": "https://mapcarta.com/W432206240",
+    "mapPlaceId": "ChIJw9kiaRoXEDERpYuUgMvg93Y"
   },
   {
     "id": "88",
@@ -2176,7 +2525,8 @@
     "japaneseSupportDetails": "日本人医師・日本人看護師常勤・通訳による日本語対応",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "日本医療法人が設立"
+    "notes": "日本医療法人が設立",
+    "mapPlaceId": "ChIJYWJYu-oQEDERe_a3N5mQkh8"
   },
   {
     "id": "89",
@@ -2200,56 +2550,40 @@
     "japaneseSupportDetails": "日本人看護師・カンボジア人医師・往診サービス",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "ホテル等への往診専門"
-  },
-  {
-    "id": "90",
-    "nameJa": "Mahosot Hospital International Clinic",
-    "nameEn": "Mahosot Hospital International Clinic",
-    "continent": "Asia",
-    "country": "ラオス",
-    "city": "ビエンチャン",
-    "address": "Vientiane",
-    "phone": "+856-21-214-018",
-    "phoneClean": "+85621214018",
-    "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mahosot%20Hospital%20International%20Clinic%20Vientiane%20%E3%83%93%E3%82%A8%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%20%E3%83%A9%E3%82%AA%E3%82%B9",
-    "specialties": [
-      "総合診療",
-      "内科",
-      "感染症"
-    ],
-    "hoursDescription": "要問合せ",
-    "japaneseSupportDetails": "英語対応（日本語通訳必要時手配）",
-    "emergencyAvailable": false,
-    "cashlessAvailable": false,
-    "notes": ""
+    "notes": "ホテル等への往診専門",
+    "mapPlaceId": "ChIJM-6Rje0XEDER9LchHBfhB2s"
   },
   {
     "id": "91",
-    "nameJa": "International Clinic（外国人向けクリニック）",
-    "nameEn": "International Clinic（外国人向けクリニック）",
+    "nameJa": "フレンチクリニック",
+    "nameEn": "French Medical Center",
     "continent": "Asia",
     "country": "ラオス",
     "city": "ビエンチャン",
-    "address": "Vientiane",
-    "phone": "+856-21-214-018",
-    "phoneClean": "+85621214018",
+    "address": "Kouvieng Road, Simuang, Vientiane",
+    "phone": "021-214150（医科予約）",
+    "phoneClean": "+85621214150",
     "supportLevel": "medical",
     "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=International%20Clinic%EF%BC%88%E5%A4%96%E5%9B%BD%E4%BA%BA%E5%90%91%E3%81%91%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20Vientiane%20%E3%83%93%E3%82%A8%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%20%E3%83%A9%E3%82%AA%E3%82%B9",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=French%20Medical%20Center%20Kouvieng%20Road%2C%20Simuang%2C%20Vientiane%20%E3%83%A9%E3%82%AA%E3%82%B9",
     "specialties": [
       "内科",
       "小児科",
       "歯科",
       "予防接種（プライマリーケア）"
     ],
-    "hoursDescription": "月・火・木・金 8:30-12:00, 13:30-19:00、水・土 8:30-12:00, 13:30-17:00、日 9:00-12:00",
-    "japaneseSupportDetails": "日本人医師勤務（2024年10月時点）・日本語診療可",
+    "japaneseSupportDetails": "外務省の2024年10月時点の情報では、日本人医師の勤務時に日本語で受診できました。現在の在籍・担当日は事前にご確認ください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "日本人医師診療：月・木・金・土13:30-17:00、日9:00-12:00"
+    "notes": "歯科予約は別番号（020-9513-6202）。入院設備はありません。",
+    "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/asia/lao.html",
+    "sourceName": "外務省 世界の医療事情（ラオス）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 17.95892,
+    "lng": 102.61937,
+    "coordinateSourceUrl": "https://www.yellowpages.net/phone-856-21214150-hospital-Vientiane-LA12389.html"
   },
   {
     "id": "92",
@@ -2258,23 +2592,31 @@
     "continent": "Asia",
     "country": "ミャンマー",
     "city": "ヤンゴン",
-    "address": "Yangon",
-    "phone": "01-538-055（問合せ）",
-    "phoneClean": "+951538055",
+    "address": "14 Baho Road, Sanchaung Township, Yangon",
+    "phone": "01-2304999（代表）",
+    "phoneClean": "+9512304999",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Asia%20Royal%20Hospital%EF%BC%88%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E7%97%85%E9%99%A2%EF%BC%89%20Yangon%20%E3%83%A4%E3%83%B3%E3%82%B4%E3%83%B3%20%E3%83%9F%E3%83%A3%E3%83%B3%E3%83%9E%E3%83%BC",
+    "website": "https://www.asiaroyalhospital.com/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Asia%20Royal%20Hospital%EF%BC%88%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E7%97%85%E9%99%A2%EF%BC%89%2014%20Baho%20Road%2C%20Sanchaung%20Township%2C%20Yangon%20%E3%83%9F%E3%83%A3%E3%83%B3%E3%83%9E%E3%83%BC",
     "specialties": [
       "総合病院",
       "内科",
       "外科",
       "産婦人科"
     ],
-    "hoursDescription": "24時間",
     "japaneseSupportDetails": "英語対応・一部日本語通訳手配可",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "2021年以降医療状況混乱、要確認"
+    "notes": "",
+    "sourceUrl": "https://www.yangondirectory.com/listing/asia-royal-hospital-l25780-246330.html",
+    "sourceName": "Yangon Directory（電話番号の参考情報）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 16.79824,
+    "lng": 96.13101,
+    "coordinateSourceUrl": "https://myanmar.worldplaces.me/places-in-yangon/38755888-asia-royal-hospital.html",
+    "mapPlaceId": "ChIJx7DP-z_rwTAROK3JYhnplMU"
   },
   {
     "id": "93",
@@ -2284,46 +2626,63 @@
     "country": "ミャンマー",
     "city": "ヤンゴン",
     "address": "Hlaing Tharyar, Yangon",
-    "phone": "01-684-080（問合せ）",
-    "phoneClean": "+951684080",
+    "phone": "09 772 88 99 22（ホットライン）",
+    "phoneClean": "+959772889922",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pun%20Hlaing%20Hospital%EF%BC%88%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3%E7%97%85%E9%99%A2%EF%BC%89%20Hlaing%20Tharyar%2C%20Yangon%20%E3%83%A4%E3%83%B3%E3%82%B4%E3%83%B3%20%E3%83%9F%E3%83%A3%E3%83%B3%E3%83%9E%E3%83%BC",
+    "website": "https://www.punhlainghospitals.com/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pun%20Hlaing%20Hospital%EF%BC%88%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3%E7%97%85%E9%99%A2%EF%BC%89%20Hlaing%20Tharyar%2C%20Yangon%20%E3%83%9F%E3%83%A3%E3%83%B3%E3%83%9E%E3%83%BC",
     "specialties": [
       "総合病院",
       "全科",
       "救急"
     ],
-    "hoursDescription": "24時間",
-    "japaneseSupportDetails": "英語対応・通訳手配可",
+    "japaneseSupportDetails": "英語での問い合わせが基本です。日本語通訳を手配できるか事前にご確認ください。",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "状況変動あり、渡航前要確認"
+    "notes": "",
+    "sourceUrl": "https://www.punhlainghospitals.com/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJeR9ep0CVwTARzLhogiXKoBM"
   },
   {
     "id": "94",
-    "nameJa": "アル・シェファ・クリニック",
-    "nameEn": "Al Shefaa Clinic（アル・シェファ・クリニック）",
+    "nameJa": "ワンヘルス マアディ医療センター",
+    "nameEn": "OneHealth Maadi Medical Center",
     "continent": "Africa & Middle East",
     "country": "エジプト",
     "city": "カイロ",
-    "address": "23 B, St 255, Degla Maadi, Cairo（マーディーグランドモール近く2階）",
-    "phone": "",
-    "phoneClean": "",
+    "address": "23 B, St 255, Degla Maadi, Cairo, Egypt",
+    "phone": "15292（エジプト国内）",
+    "phoneClean": "15292",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%AB%E3%83%BB%E3%82%B7%E3%82%A7%E3%83%95%E3%82%A1%E3%83%BB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%2023%20B%2C%20St%20255%2C%20Degla%20Maadi%2C%20Cairo%EF%BC%88%E3%83%9E%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%A2%E3%83%BC%E3%83%AB%E8%BF%91%E3%81%8F2%E9%9A%8E%EF%BC%89%20%E3%82%AB%E3%82%A4%E3%83%AD%20%E3%82%A8%E3%82%B8%E3%83%97%E3%83%88",
+    "website": "https://one-health.com/medical_centers/onehealth-maadi-medical-center/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=23%20B%2C%20St%20255%2C%20Degla%20Maadi%2C%20Cairo%2C%20Egypt",
     "specialties": [
-      "30科（内科",
+      "内科",
       "小児科",
       "歯科",
-      "整形外科等）"
+      "整形外科"
     ],
-    "hoursDescription": "木曜19:00-20:30（土山先生日本語外来）\n全日予約診療",
-    "japaneseSupportDetails": "土山ハニー先生（整形外科・日本語堪能）",
+    "hoursDescription": "予約制。要確認",
+    "japaneseSupportDetails": "外務省の案内に日本語で診察する整形外科医の記載あり。ほかの診療科の日本語対応は要確認",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "カイロ市内・アレキサンドリアに系列クリニックあり"
+    "notes": "電話はエジプト国内用の短縮番号。日本語対応の担当医・曜日は事前にご確認ください。",
+    "manualReviewOnly": true,
+    "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/africa/egypt.html",
+    "sourceName": "外務省「世界の医療事情」エジプト",
+    "lastReviewedAt": "2026-12-22",
+    "serviceHours": {
+      "outpatient": "予約制。診療科ごとの日時は要確認",
+      "japaneseDesk": "整形外科の日本語対応枠は予約時に確認"
+    },
+    "lat": 29.96627,
+    "lng": 31.26981,
+    "coordinateSourceUrl": "https://mapcarta.com/N14138794932",
+    "mapPlaceId": "ChIJQVgvNO45WBQRfdhR09s4Mxo"
   },
   {
     "id": "95",
@@ -2454,7 +2813,9 @@
     "japaneseSupportDetails": "日本人医療スタッフ常駐（日本の医療法人設立）",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "日本の医療法人設立。必要に応じて病院紹介サービスも提供"
+    "notes": "日本の医療法人設立。必要に応じて病院紹介サービスも提供",
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJUbYMF3gRLxgRXNZTJSc3ZVY"
   },
   {
     "id": "100",
@@ -2805,7 +3166,10 @@
     "japaneseSupportDetails": "日本語全対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 40.75535,
+    "lng": -73.97804,
+    "coordinateSourceUrl": "https://www.whereorg.com/east-llc-11320483"
   },
   {
     "id": "115",
@@ -2828,7 +3192,8 @@
     "japaneseSupportDetails": "日本語全対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJoRD-NsRZwokRm0bcRvsnkSo"
   },
   {
     "id": "116",
@@ -2851,7 +3216,11 @@
     "japaneseSupportDetails": "日本語全対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 40.75256,
+    "lng": -73.97927,
+    "coordinateSourceUrl": "https://directindex.org/r/jmedical.com",
+    "mapPlaceId": "ChIJe9T4pAFZwokRjtdnyiGLIRc"
   },
   {
     "id": "117",
@@ -2874,7 +3243,11 @@
     "japaneseSupportDetails": "日本語全対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 40.75533,
+    "lng": -73.98191,
+    "coordinateSourceUrl": "https://us.near-place.com/anshin-medical-health-care-36-west-44th-street-303-new-york",
+    "mapPlaceId": "ChIJnVyO4_9YwokRK78geEuQL7A"
   },
   {
     "id": "118",
@@ -2898,7 +3271,8 @@
     "japaneseSupportDetails": "日本語全対応。オンライン診療あり（DC/MD/VA/CT州も対象）",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJl7SrUJf3wokRU7HhISh2wzQ"
   },
   {
     "id": "119",
@@ -2920,7 +3294,11 @@
     "japaneseSupportDetails": "日本語全対応。Cedars-Sinai Attending Doctor。日本人患者にUrgent Care対応（診療時間内）",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在LA総領事館掲載"
+    "notes": "在LA総領事館掲載",
+    "lat": 34.06813,
+    "lng": -118.38364,
+    "coordinateSourceUrl": "https://www.whereorg.com/tomizawa-tommy-h-md-27947696",
+    "mapPlaceId": "ChIJ3WPPZ2C5woARyT5vz4NJjYM"
   },
   {
     "id": "120",
@@ -2947,12 +3325,13 @@
     "japaneseSupportDetails": "日本語全対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在LA総領事館掲載。"
+    "notes": "在LA総領事館掲載。",
+    "mapPlaceId": "ChIJpf4aZ4bHwoARPfqpgz6KYyE"
   },
   {
     "id": "121",
-    "nameJa": "上木明マイク医師クリニック",
-    "nameEn": "Ueki Clinic (Cedars-Sinai)",
+    "nameJa": "上木明医師",
+    "nameEn": "Mike Akira Uyeki, MD",
     "continent": "North America",
     "country": "United States",
     "city": "ロサンゼルス",
@@ -2969,7 +3348,12 @@
     "japaneseSupportDetails": "日本語対応。Cedars-Sinai Attending Doctor",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在LA総領事館掲載"
+    "notes": "受診場所を予約時に電話でご確認ください。",
+    "manualReviewOnly": true,
+    "lat": 34.02872,
+    "lng": -118.48041,
+    "coordinateSourceUrl": "https://www.geocords.com/place/1919-santa-monica-blvd-santa-monica-ca-90404-usa-10470/",
+    "mapPlaceId": "ChIJYZ_J2WC7woARP8yEKfQiCtE"
   },
   {
     "id": "122",
@@ -3026,7 +3410,11 @@
     "japaneseSupportDetails": "日本人スタッフ、すべて日本語で診療可能。内視鏡センター併設",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": 33.8235,
+    "lng": -118.33663,
+    "coordinateSourceUrl": "https://torrance.postofficehours.us/California/US-BANK/2860-SEPULVEDA-BLVD-90505/",
+    "mapPlaceId": "ChIJQQOY6eFK3YARsIQoASFsBX8"
   },
   {
     "id": "124",
@@ -3048,7 +3436,8 @@
     "japaneseSupportDetails": "予約からすべて日本語で診療可能。発熱・健診・予防接種・アレルギー・喘息等",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJtZ4h5OFK3YARmiXi1gWQTUM"
   },
   {
     "id": "125",
@@ -3092,7 +3481,10 @@
     "japaneseSupportDetails": "日本語対応。Telehealth可。緊急対応可",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在LA総領事館掲載"
+    "notes": "在LA総領事館掲載",
+    "lat": 33.6658,
+    "lng": -117.762,
+    "coordinateSourceUrl": "https://properties.zoomprospector.com/irvineca/property/15785-Laguna-Canyon-Rd-100-105-Irvine-California/0C1026BD-3D28-4ED4-93C4-1157BF2BE25F"
   },
   {
     "id": "127",
@@ -3105,7 +3497,7 @@
     "phone": "(949) 453-1201",
     "phoneClean": "+19494531201",
     "supportLevel": "support",
-    "website": "https://gmail.com",
+    "website": "",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E7%94%B0%E8%81%A1%E4%B8%80%E8%88%AC%E5%86%85%E7%A7%91%2015775%20Laguna%20Canyon%20Rd.%2C%20Suite%20280%2C%20Irvine%2C%20CA%2092618%20%E3%83%AD%E3%82%B5%E3%83%B3%E3%82%BC%E3%83%AB%E3%82%B9%20United%20States",
     "specialties": [
       "一般内科"
@@ -3114,7 +3506,8 @@
     "japaneseSupportDetails": "日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在LA総領事館掲載。kamadamd@gmail.com"
+    "notes": "受診方法は事前にお電話でご確認ください。",
+    "manualReviewOnly": true
   },
   {
     "id": "128",
@@ -3123,21 +3516,53 @@
     "continent": "North America",
     "country": "United States",
     "city": "サンフランシスコ/ベイエリア",
-    "address": "40 North San Mateo Drive, San Mateo, CA 94401",
+    "address": "40 North San Mateo Drive, San Mateo, CA 94401, USA",
+    "addressCity": "サンマテオ",
     "phone": "+1-650-558-0337",
     "phoneClean": "+16505580337",
     "supportLevel": "support",
-    "website": "https://www.nihon-bayclinic.com",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E3%83%99%E3%82%A4%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%2040%20North%20San%20Mateo%20Drive%2C%20San%20Mateo%2C%20CA%2094401%20%E3%82%B5%E3%83%B3%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9%E3%82%B3%2F%E3%83%99%E3%82%A4%E3%82%A8%E3%83%AA%E3%82%A2%20United%20States",
+    "website": "https://www.nihon-bayclinic.com/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=40%20North%20San%20Mateo%20Drive%2C%20San%20Mateo%2C%20CA%2094401%2C%20USA",
     "specialties": [
       "内科",
       "一般診療"
     ],
-    "hoursDescription": "要確認",
-    "japaneseSupportDetails": "日本語全対応",
+    "hoursDescription": "月火木金 8:30–17:00、水土 8:30–12:30",
+    "japaneseSupportDetails": "日本語対応。診察と健康診断は電話で予約。サンマテオ駅から徒歩約3分",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在SF総領事館掲載。"
+    "notes": "サンフランシスコ市内ではなく、ベイエリアのサンマテオにあります。",
+    "sourceUrl": "https://www.nihon-bayclinic.com/",
+    "sourceName": "日本ベイクリニック公式サイト",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "openingHours": {
+      "mon": [
+        "08:30",
+        "17:00"
+      ],
+      "tue": [
+        "08:30",
+        "17:00"
+      ],
+      "wed": [
+        "08:30",
+        "12:30"
+      ],
+      "thu": [
+        "08:30",
+        "17:00"
+      ],
+      "fri": [
+        "08:30",
+        "17:00"
+      ],
+      "sat": [
+        "08:30",
+        "12:30"
+      ],
+      "sun": []
+    }
   },
   {
     "id": "129",
@@ -3182,7 +3607,8 @@
     "japaneseSupportDetails": "日本語看護師付き受診可。日本語医療相談専用電話あり",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "在SF総領事館掲載（2024年UCSF Healthに統合）"
+    "notes": "在SF総領事館掲載（2024年UCSF Healthに統合）",
+    "mapPlaceId": "ChIJGTLadJOAhYARng57neGhjk0"
   },
   {
     "id": "131",
@@ -3250,7 +3676,10 @@
     "japaneseSupportDetails": "日本語対応。日本大使館紹介可（要電話確認）",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在米大使館医師リスト掲載。www.fairfaxfamilypractice.com"
+    "notes": "在米大使館医師リスト掲載。www.fairfaxfamilypractice.com",
+    "lat": 38.88759,
+    "lng": -77.37932,
+    "coordinateSourceUrl": "https://www.whereorg.com/fairfax-family-practice-39996357"
   },
   {
     "id": "134",
@@ -3295,7 +3724,9 @@
     "japaneseSupportDetails": "日本語全対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在米大使館歯科リスト掲載。www.drhatakeyamany.com"
+    "notes": "在米大使館歯科リスト掲載。www.drhatakeyamany.com",
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJQaR40WbJt4kRxsa0jPQRN-I"
   },
   {
     "id": "136",
@@ -3317,7 +3748,8 @@
     "japaneseSupportDetails": "日本語全対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在米大使館歯科リスト掲載。"
+    "notes": "在米大使館歯科リスト掲載。",
+    "contactNeedsReview": true
   },
   {
     "id": "137",
@@ -3374,7 +3806,7 @@
     "phone": "(703) 569-0000",
     "phoneClean": "+17035690000",
     "supportLevel": "support",
-    "website": "https://novaendo.com/",
+    "website": "",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%8E%E3%83%90%E6%A0%B9%E7%AE%A1%E6%B2%BB%E7%99%82%EF%BC%88%E5%B1%B1%E5%8F%A3%E8%88%9E%E7%BE%8E%E6%AD%AF%E7%A7%91%E5%8C%BB%E5%B8%AB%EF%BC%89%206120%20Brandon%20Ave.%20STE%20314%2C%20Springfield%2C%20VA%2022150%20%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3DC%2FMD%2FVA%20United%20States",
     "specialties": [
       "歯内療法専門（神経治療専門）"
@@ -3383,7 +3815,10 @@
     "japaneseSupportDetails": "日本語全対応。歯の痛み・腫れ・神経・歯茎感染・外傷対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在米大使館歯科リスト掲載。"
+    "notes": "在米大使館歯科リスト掲載。",
+    "manualReviewOnly": true,
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJX5ZeJg-zt4kR6Ml7dIsPmlE"
   },
   {
     "id": "140",
@@ -3409,7 +3844,11 @@
     "japaneseSupportDetails": "全スタッフ日本語対応。電話受付も日本語可。各種保険取り扱い",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在シカゴ在留邦人に広く利用。Fax:(847)952-0606\nchicago@nihonclinic.com"
+    "notes": "在シカゴ在留邦人に広く利用。Fax:(847)952-0606\nchicago@nihonclinic.com",
+    "lat": 42.0514,
+    "lng": -87.98199,
+    "coordinateSourceUrl": "https://www.whereorg.com/nihon-clinic-27133484",
+    "mapPlaceId": "ChIJsQs_nG-wD4gRL_V7ZYPfP1s"
   },
   {
     "id": "141",
@@ -3446,7 +3885,7 @@
     "phoneClean": "",
     "supportLevel": "support",
     "website": "https://chicago.takashimatsukimd.com/",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E6%9C%A8%E9%9A%86%E5%BF%97%E5%8C%BB%E5%B8%AB%EF%BC%88%E7%B2%BE%E7%A5%9E%E7%A7%91%E3%83%BB%E5%BF%83%E7%99%82%E5%86%85%E7%A7%91%EF%BC%89%20%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E9%81%A0%E9%9A%94%E8%A8%BA%E7%99%82%EF%BC%88%E3%82%A4%E3%83%AA%E3%83%8E%E3%82%A4%E5%B7%9E%E3%83%BB%E5%A4%9A%E5%B7%9E%E5%AF%BE%E5%BF%9C%EF%BC%89%20%E3%82%B7%E3%82%AB%E3%82%B4%2F%E4%B8%AD%E8%A5%BF%E9%83%A8%20United%20States",
+    "googleMapsUrl": "",
     "specialties": [
       "精神科",
       "心療内科"
@@ -3455,7 +3894,8 @@
     "japaneseSupportDetails": "日本語全対応。オンライン診療（IL・NY・NJ・CT・PA・TX・GA・WA・CA・MA・DC・VA・MD等）",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "onlineOnly": true
   },
   {
     "id": "143",
@@ -3485,7 +3925,8 @@
     "cashlessAvailable": true,
     "notes": "ハワイ在住日本人に広く利用。ワイキキブランチあり",
     "lastReviewedAt": "2026-08-19",
-    "sourceName": "st-lukesclinic.com"
+    "sourceName": "st-lukesclinic.com",
+    "mapPlaceId": "ChIJUflJJvBtAHwRqeL9_sUj4ZE"
   },
   {
     "id": "144",
@@ -3510,7 +3951,11 @@
     "cashlessAvailable": true,
     "notes": "旅行者も利用可能",
     "lastReviewedAt": "2026-08-19",
-    "sourceName": "st-lukeswaikiki.com"
+    "sourceName": "st-lukeswaikiki.com",
+    "lat": 21.27897,
+    "lng": -157.82877,
+    "coordinateSourceUrl": "https://honolulu.postofficehours.us/Hawaii/CPU-HAWAII-POSTAL-EXPRESS/2250-KALAKAUA-AVE-STE-211-96815/",
+    "mapPlaceId": "ChIJdXA3FfNzAHwRlZg2HU3AsLQ"
   },
   {
     "id": "145",
@@ -3542,7 +3987,8 @@
     "cashlessAvailable": false,
     "notes": "旅行者・在住者ともに利用可",
     "lastReviewedAt": "2026-08-19",
-    "sourceName": "公開情報（ホテル内クリニック案内）"
+    "sourceName": "公開情報（ホテル内クリニック案内）",
+    "mapPlaceId": "ChIJlwmsX3ZyAHwR_xVdNkmoDD4"
   },
   {
     "id": "146",
@@ -3574,19 +4020,27 @@
     "country": "United States",
     "city": "マイアミ/フロリダ",
     "address": "3100 SW 62nd Ave, Miami, FL 33155",
-    "phone": "(786) 624-2111",
-    "phoneClean": "+17866242111",
+    "phone": "(305) 666-6511（代表）",
+    "phoneClean": "+13056666511",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%8B%E3%82%B3%E3%83%A9%E3%82%A6%E3%82%B9%E5%B0%8F%E5%85%90%E7%97%85%E9%99%A2%203100%20SW%2062nd%20Ave%2C%20Miami%2C%20FL%2033155%20%E3%83%9E%E3%82%A4%E3%82%A2%E3%83%9F%2F%E3%83%95%E3%83%AD%E3%83%AA%E3%83%80%20United%20States",
+    "website": "https://www.nicklauschildrens.org/locations/hospitals/miami",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nicklaus%20Children%27s%20Hospital%203100%20SW%2062nd%20Ave%2C%20Miami%2C%20FL%2033155%20United%20States",
     "specialties": [
       "小児科専門（全科）"
     ],
-    "hoursDescription": "24時間救急対応",
     "japaneseSupportDetails": "南フロリダの代表的小児科病院。電話通訳サービスあり",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "MOFA（マイアミ）ページ参考掲載"
+    "notes": "",
+    "sourceUrl": "https://www.nicklauschildrens.org/locations/hospitals/miami",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 25.74124,
+    "lng": -80.2945,
+    "coordinateSourceUrl": "https://www.latlong.net/poi/nicklaus-children-s-hospital-2211",
+    "mapPlaceId": "ChIJ0aNSFz642YgREK_5mKO2MLM"
   },
   {
     "id": "148",
@@ -3596,19 +4050,27 @@
     "country": "United States",
     "city": "グアム",
     "address": "133 Chalan Pasaheru, Suite 401, Tamuning, GU 96913",
-    "phone": "+1-671-646-3220",
-    "phoneClean": "+16716463220",
+    "phone": "(671) 645-5500（代表）",
+    "phoneClean": "+16716455500",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%82%A2%E3%83%A0%E3%83%BB%E3%83%AA%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%20133%20Chalan%20Pasaheru%2C%20Suite%20401%2C%20Tamuning%2C%20GU%2096913%20%E3%82%B0%E3%82%A2%E3%83%A0%20United%20States",
+    "website": "https://www.grmc.gu/contact/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Guam%20Regional%20Medical%20City%20133%20Chalan%20Pasaheru%2C%20Suite%20401%2C%20Tamuning%2C%20GU%2096913%20United%20States",
     "specialties": [
       "総合病院（全科）"
     ],
-    "hoursDescription": "24時間救急対応",
     "japaneseSupportDetails": "日本語対応スタッフあり。日本人渡航者多数利用",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "外務省グアム医療情報ページ掲載"
+    "notes": "",
+    "sourceUrl": "https://www.grmc.gu/contact/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 13.525,
+    "lng": 144.82306,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Guam_Regional_Medical_City",
+    "mapPlaceId": "ChIJa2P3tFaCH2cR1d-0wWcnG3U"
   },
   {
     "id": "149",
@@ -3677,7 +4139,11 @@
     "japaneseSupportDetails": "BC州最大の総合病院。電話通訳サービスあり（日本語は要確認・事前手配推奨）。救急（ER）は予約不要。",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "BC大学と提携の学術病院。高度医療・専門医紹介あり。"
+    "notes": "BC大学と提携の学術病院。高度医療・専門医紹介あり。",
+    "lat": 49.2612,
+    "lng": -123.123,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Vancouver_General_Hospital",
+    "mapPlaceId": "ChIJ7eezjcJzhlQRZ7k76OaGlPA"
   },
   {
     "id": "153",
@@ -3700,7 +4166,10 @@
     "japaneseSupportDetails": "心臓病・腎臓病治療で著名。ダウンタウン中心部に位置。電話通訳サービスあり（日本語要確認）。",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "Providence Health Care系列。在バンクーバー総領事館情報掲載。"
+    "notes": "Providence Health Care系列。在バンクーバー総領事館情報掲載。",
+    "lat": 49.28043,
+    "lng": -123.12789,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/St._Paul%27s_Hospital_%28Vancouver%29"
   },
   {
     "id": "154",
@@ -3725,7 +4194,10 @@
     "japaneseSupportDetails": "日本人歯科医師によるクリニック。日本語で受診可能。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "www.familydentistinvancouver.com"
+    "notes": "www.familydentistinvancouver.com",
+    "lat": 49.26311,
+    "lng": -123.13921,
+    "coordinateSourceUrl": "https://tradehound.ca/permit/1a7be00d-832c-4249-9f29-562fdcbc5635"
   },
   {
     "id": "155",
@@ -3749,7 +4221,8 @@
     "japaneseSupportDetails": "★ 日本人医師（Dr. Katsuta）が在籍。在カナダ日本国大使館医療機関リスト掲載。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在カナダ大使館公式医療機関リスト掲載施設。"
+    "notes": "在カナダ大使館公式医療機関リスト掲載施設。",
+    "mapPlaceId": "ChIJJwVTF29IK4gRTXtgvA7LIkU"
   },
   {
     "id": "157",
@@ -3772,7 +4245,9 @@
     "japaneseSupportDetails": "小児科専門医だが全科に対応。夫人が日本人看護師のため日本語対応可能。在カナダ大使館リスト掲載。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在カナダ大使館公式医療機関リスト掲載施設。"
+    "notes": "在カナダ大使館公式医療機関リスト掲載施設。",
+    "manualReviewOnly": true,
+    "contactNeedsReview": true
   },
   {
     "id": "158",
@@ -3817,7 +4292,10 @@
     "japaneseSupportDetails": "Dr. Yamashiroは日本語を話す。受け付けは英語のみ。紹介状が必要。在カナダ大使館リスト掲載。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "トロント北郊のリッチモンドヒル。在カナダ大使館公式医療機関リスト掲載。"
+    "notes": "トロント北郊のリッチモンドヒル。在カナダ大使館公式医療機関リスト掲載。",
+    "lat": 43.86331,
+    "lng": -79.43452,
+    "coordinateSourceUrl": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Richmond-Hill/Yonge-Street/9651.html"
   },
   {
     "id": "161",
@@ -3862,7 +4340,10 @@
     "japaneseSupportDetails": "日本人歯科医（Dr. Tamaru）が勤務。在カナダ大使館リスト掲載の日本語対応可歯科。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在カナダ大使館公式医療機関リスト掲載施設。"
+    "notes": "在カナダ大使館公式医療機関リスト掲載施設。",
+    "lat": 45.30162,
+    "lng": -75.87835,
+    "coordinateSourceUrl": "https://directindex.org/r/hazeldeandental.com"
   },
   {
     "id": "163",
@@ -3885,7 +4366,11 @@
     "japaneseSupportDetails": "英語系総合病院。日本人スタッフが勤務している際は通訳を依頼可能（確認要）。救急は予約不要。",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "在カナダ大使館公式医療機関リスト掲載施設。"
+    "notes": "在カナダ大使館公式医療機関リスト掲載施設。",
+    "lat": 45.4977,
+    "lng": -73.6285,
+    "coordinateSourceUrl": "https://www.distancede.com/ca/3755-chem-de-la-cotesaintecatherine-latitude-longitude-3755-chem-de-la-cotesaintecatherine-latitude-/LatLongHistoire/630612.aspx",
+    "mapPlaceId": "ChIJef_syO4ZyUwR4fevTqe5Bbw"
   },
   {
     "id": "164",
@@ -3931,7 +4416,11 @@
     "japaneseSupportDetails": "アルバータ州最大の総合病院。がんセンター・婦人科医療センターなど専門施設併設。アルバータ・ヘルスサービスが電話通訳提供（24時間前要予約 403-955-1190）。",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "在カナダ大使館公式医療機関リスト掲載施設。"
+    "notes": "在カナダ大使館公式医療機関リスト掲載施設。",
+    "lat": 51.06539,
+    "lng": -114.13331,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Foothills_Medical_Centre",
+    "mapPlaceId": "ChIJv2qOXa5vcVMRTLIcT8ovbag"
   },
   {
     "id": "166",
@@ -3977,7 +4466,11 @@
     "japaneseSupportDetails": "カナダ国内で臨床・研究・研修の最先端病院。臓器移植（症例数・成功率ともトップクラス）、心臓外科・神経科・腎臓外科・救命救急など専門分野に強い。電話通訳サービスあり。",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "在カナダ大使館公式医療機関リスト掲載施設。"
+    "notes": "在カナダ大使館公式医療機関リスト掲載施設。",
+    "lat": 53.52056,
+    "lng": -113.52472,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/University_of_Alberta_Hospital",
+    "mapPlaceId": "ChIJK8QK__UhoFMRX4j46u4WM0U"
   },
   {
     "id": "168",
@@ -4000,7 +4493,11 @@
     "japaneseSupportDetails": "日本人医師による直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.japangreen.co.uk"
+    "notes": "www.japangreen.co.uk",
+    "lat": 51.50848,
+    "lng": -0.27657,
+    "coordinateSourceUrl": "https://london.worldplaces.me/review/94633579-japan-green-medical-centre.html",
+    "mapPlaceId": "ChIJ75jssAYOdkgR5OT98lY-SEc"
   },
   {
     "id": "169",
@@ -4022,7 +4519,8 @@
     "japaneseSupportDetails": "日本人医師による直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.japangreen.co.uk"
+    "notes": "www.japangreen.co.uk",
+    "mapPlaceId": "ChIJA2DQwawcdkgRfwpn6350f0Y"
   },
   {
     "id": "170",
@@ -4031,21 +4529,28 @@
     "continent": "Europe",
     "country": "英国",
     "city": "ロンドン",
-    "address": "234-236 Hendon Way, London NW4 3NE",
-    "phone": "020-8202-7272\nFAX: 020-8202-6222",
+    "address": "234–236 Hendon Way, Hendon, London NW4 3NE, UK",
+    "phone": "020-8202-7272",
     "phoneClean": "+442082027272",
     "supportLevel": "medical",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E5%8C%BB%E7%99%82%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20234-236%20Hendon%20Way%2C%20London%20NW4%203NE%20%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%20%E8%8B%B1%E5%9B%BD",
+    "website": "https://www.iryo.com/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=234%E2%80%93236%20Hendon%20Way%2C%20Hendon%2C%20London%20NW4%203NE%2C%20UK",
     "specialties": [
-      "一般内科",
-      "各科"
+      "一般内科"
     ],
     "hoursDescription": "要問合せ",
     "japaneseSupportDetails": "日本人医師による直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.iryo.com"
+    "notes": "受診前に診療科と受付時間を電話でご確認ください。",
+    "sourceUrl": "https://www.cqc.org.uk/location/1-119021900/contact",
+    "sourceName": "英国の医療監督機関 CQC（住所・電話）",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "lat": 51.58176,
+    "lng": -0.22619,
+    "coordinateSourceUrl": "https://gb.near-place.com/london-iryo-centre-234-236-hendon-way-london",
+    "mapPlaceId": "ChIJs__IHd0QdkgRxN7YN-0JG-I"
   },
   {
     "id": "171",
@@ -4067,7 +4572,9 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.fitfiddle.co.uk"
+    "notes": "www.fitfiddle.co.uk",
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJdcXtj9QadkgROPpv2UMnuqQ"
   },
   {
     "id": "172",
@@ -4089,7 +4596,11 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.dritoclinic.co.uk"
+    "notes": "www.dritoclinic.co.uk",
+    "lat": 51.521,
+    "lng": -0.14765,
+    "coordinateSourceUrl": "https://www.ukpostcodecheck.com/address/3fa9ee4b/96-harley-street-ltd_96-harley-street_london_w1g-7hy",
+    "mapPlaceId": "ChIJU53khtQadkgRNtWRh_gD5kc"
   },
   {
     "id": "173",
@@ -4099,22 +4610,27 @@
     "country": "英国",
     "city": "ロンドン",
     "address": "60 Grove End Road, London NW8 9NH",
-    "phone": "020-7286-5126",
-    "phoneClean": "+442072865126",
+    "phone": "020 7806 4000（代表）",
+    "phoneClean": "+442078064000",
     "supportLevel": "support",
-    "website": "https://www.hje.org.uk",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BB%E3%83%B3%E3%83%88%E3%83%BB%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%86%E3%82%A8%E3%83%AA%E3%82%B6%E3%83%99%E3%82%B9%E7%97%85%E9%99%A2%2060%20Grove%20End%20Road%2C%20London%20NW8%209NH%20%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%20%E8%8B%B1%E5%9B%BD",
+    "website": "https://hje.org.uk/contact/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hospital%20of%20St%20John%20%26%20St%20Elizabeth%2060%20Grove%20End%20Road%2C%20London%20NW8%209NH%20%E8%8B%B1%E5%9B%BD",
     "specialties": [
       "総合病院（全科）"
     ],
-    "hoursDescription": "24時間（要確認）",
-    "serviceHours": {
-      "outpatient": "時間要確認"
-    },
     "japaneseSupportDetails": "日本人通訳付き診察（要予約）",
     "emergencyAvailable": true,
     "cashlessAvailable": true,
-    "notes": "www.hje.org.uk"
+    "notes": "",
+    "sourceUrl": "https://hje.org.uk/contact/",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "lat": 51.5253,
+    "lng": -0.1765,
+    "coordinateSourceUrl": "https://hospitalsdatabase.lshtm.ac.uk/hospital.php?hospno=49",
+    "mapPlaceId": "ChIJGQJ64bwadkgRQUHJ8H8eQGY"
   },
   {
     "id": "174",
@@ -4136,7 +4652,10 @@
     "japaneseSupportDetails": "日本人歯科医による直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.keithcohendentist.co.uk"
+    "notes": "www.keithcohendentist.co.uk",
+    "lat": 51.50761,
+    "lng": -0.27704,
+    "coordinateSourceUrl": "https://www.ukpostcodecheck.com/address/c8433105/2b-gunnersbury-lane_london_w3-8eb"
   },
   {
     "id": "175",
@@ -4158,7 +4677,11 @@
     "japaneseSupportDetails": "日本人歯科医による直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.kodental.co.uk"
+    "notes": "www.kodental.co.uk",
+    "lat": 51.51833,
+    "lng": -0.1485,
+    "coordinateSourceUrl": "https://www.ukpostcodecheck.com/address/2c0b6b9a/66-wimpole-street_london_w1g-8aw",
+    "mapPlaceId": "ChIJfdccvdMadkgR4Z-_YOLuzOs"
   },
   {
     "id": "176",
@@ -4180,7 +4703,8 @@
     "japaneseSupportDetails": "日本人歯科医による直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "namidentalclinic.com"
+    "notes": "namidentalclinic.com",
+    "mapPlaceId": "ChIJxQlFyxgxcEERHi_2SZQBlbc"
   },
   {
     "id": "177",
@@ -4205,7 +4729,11 @@
     "japaneseSupportDetails": "日本セクション設置\n日本語専用電話・通訳あり",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "jp.american-hospital.org"
+    "notes": "jp.american-hospital.org",
+    "lat": 48.8929,
+    "lng": 2.2725,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/American_Hospital_of_Paris",
+    "mapPlaceId": "ChIJtyu52Htl5kcRlVJwVHM6ivo"
   },
   {
     "id": "178",
@@ -4215,8 +4743,8 @@
     "country": "フランス",
     "city": "パリ",
     "address": "59, bd Victor, 75015 Paris",
-    "phone": "",
-    "phoneClean": "",
+    "phone": "01 45 33 27 83",
+    "phoneClean": "+33145332783",
     "supportLevel": "support",
     "website": "",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E7%94%B0%E5%8D%9A%E6%98%AD%E5%8C%BB%E5%B8%AB%EF%BC%88%E7%B2%BE%E7%A5%9E%E7%A7%91%EF%BC%89%2059%2C%20bd%20Victor%2C%2075015%20Paris%20%E3%83%91%E3%83%AA%2015%E5%8C%BA%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9",
@@ -4227,7 +4755,10 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在仏大使館推薦リスト掲載"
+    "notes": "日本語対応や受付日時は事前にご確認ください。",
+    "manualReviewOnly": true,
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJXwx08m1w5kcRuqr75on1uNc"
   },
   {
     "id": "179",
@@ -4296,7 +4827,8 @@
     "japaneseSupportDetails": "日本語・仏語・英語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在仏大使館顧問医"
+    "notes": "在仏大使館顧問医",
+    "contactNeedsReview": true
   },
   {
     "id": "182",
@@ -4319,7 +4851,11 @@
     "japaneseSupportDetails": "日本語で予約・診察可",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在仏日本人会リスト掲載\n週1回診察"
+    "notes": "在仏日本人会リスト掲載\n週1回診察",
+    "contactNeedsReview": true,
+    "lat": 48.84723,
+    "lng": 2.39614,
+    "coordinateSourceUrl": "https://commons.wikimedia.org/wiki/Category%3A22_place_de_la_Nation%2C_Paris"
   },
   {
     "id": "183",
@@ -4341,7 +4877,8 @@
     "japaneseSupportDetails": "折り返し日本語連絡対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在仏大使館リスト掲載"
+    "notes": "在仏大使館リスト掲載",
+    "mapPlaceId": "ChIJa1_DoWZv5kcRgOnC7q2JiH0"
   },
   {
     "id": "184",
@@ -4364,7 +4901,8 @@
     "japaneseSupportDetails": "日本語対応（通訳あり・無料）",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在仏日本人会リスト掲載"
+    "notes": "在仏日本人会リスト掲載",
+    "contactNeedsReview": true
   },
   {
     "id": "185",
@@ -4386,7 +4924,8 @@
     "japaneseSupportDetails": "日本人スタッフ在籍\n日本語コールバック対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在仏大使館リスト掲載"
+    "notes": "在仏大使館リスト掲載",
+    "mapPlaceId": "ChIJV1q1-txx5kcRMm5F3a6JRYY"
   },
   {
     "id": "186",
@@ -4408,7 +4947,12 @@
     "japaneseSupportDetails": "日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在仏日本人会リスト掲載"
+    "notes": "在仏日本人会リスト掲載",
+    "contactNeedsReview": true,
+    "lat": 48.8787,
+    "lng": 2.35458,
+    "coordinateSourceUrl": "https://sante.e-pro.fr/paris/brahamsha-inazuma-brigitte_f2428652",
+    "mapPlaceId": "ChIJh1kN29lx5kcR3u53AHhaVMs"
   },
   {
     "id": "187",
@@ -4432,7 +4976,9 @@
     "japaneseSupportDetails": "日本語直接診察・往診対応（時間外・条件付き）",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "往診は時間外・条件付き"
+    "notes": "往診は時間外・条件付き",
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJGz6fUv-1uEcRl18BanB6l9c"
   },
   {
     "id": "188",
@@ -4458,7 +5004,8 @@
     "japaneseSupportDetails": "日本語直接診察・日本人スタッフ常勤",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "デュッセルドルフ大学臨床指導医"
+    "notes": "デュッセルドルフ大学臨床指導医",
+    "contactNeedsReview": true
   },
   {
     "id": "189",
@@ -4480,7 +5027,8 @@
     "japaneseSupportDetails": "日本語診察・全公的保険対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "www.neugebauer-baba.de\nJAMSNETドイツ代表"
+    "notes": "www.neugebauer-baba.de\nJAMSNETドイツ代表",
+    "mapPlaceId": "ChIJwzsglz_KuEcRxo8e9VNWTbY"
   },
   {
     "id": "190",
@@ -4507,7 +5055,9 @@
     "japaneseSupportDetails": "日本語直接診察・健診・予防接種",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "www.neugebauer-baba.de"
+    "notes": "www.neugebauer-baba.de",
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJWZFEMAC1uEcRSai1CDzKjcs"
   },
   {
     "id": "191",
@@ -4530,7 +5080,8 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "JAMSNETドイツ代表代行"
+    "notes": "JAMSNETドイツ代表代行",
+    "mapPlaceId": "ChIJz3LWQwHKuEcRSs4NdDttILA"
   },
   {
     "id": "192",
@@ -4553,7 +5104,8 @@
     "japaneseSupportDetails": "日本語での健診・診断書",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.dock-nmc.de"
+    "notes": "www.dock-nmc.de",
+    "mapPlaceId": "ChIJnxfJC-K1uEcRT23PzkwOf6w"
   },
   {
     "id": "193",
@@ -4602,7 +5154,8 @@
     "japaneseSupportDetails": "日本語受付・ホームページ（日本語）",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "www.praxis-am-niddatal.de"
+    "notes": "www.praxis-am-niddatal.de",
+    "mapPlaceId": "ChIJ3Wy43aYJvUcRMXvSiu_1Y8E"
   },
   {
     "id": "195",
@@ -4648,7 +5201,8 @@
     "japaneseSupportDetails": "日本語直接対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "oshima-private-dentaloffice.com"
+    "notes": "oshima-private-dentaloffice.com",
+    "mapPlaceId": "ChIJ0wzheEYJvUcRBf929n22zPU"
   },
   {
     "id": "197",
@@ -4670,7 +5224,8 @@
     "japaneseSupportDetails": "日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "www.praxis-drybs.de"
+    "notes": "www.praxis-drybs.de",
+    "mapPlaceId": "ChIJt7KQ0Ap1nkcRhS2TI6MT4qc"
   },
   {
     "id": "199",
@@ -4692,7 +5247,11 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "JAMSNETドイツ推薦"
+    "notes": "JAMSNETドイツ推薦",
+    "lat": 52.51182,
+    "lng": 13.38703,
+    "coordinateSourceUrl": "https://www.auskunft.de/firma/2fk2kz8q-zahnarzt-im-aerztehaus-berlin-mitte-berlin",
+    "mapPlaceId": "ChIJ2UM__c9RqEcRAf5Dp3CW-vU"
   },
   {
     "id": "200",
@@ -4714,7 +5273,11 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "JAMSNETドイツ推薦"
+    "notes": "JAMSNETドイツ推薦",
+    "lat": 52.46074,
+    "lng": 13.32486,
+    "coordinateSourceUrl": "https://mapcarta.com/de/N9461579633",
+    "mapPlaceId": "ChIJdTwG7YNaqEcRtYzywSOAPbw"
   },
   {
     "id": "201",
@@ -4738,7 +5301,8 @@
     "japaneseSupportDetails": "日本語直接診察（2014年開業）\nメール・電話日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "japanclinic.nl\nホームドクター登録不可"
+    "notes": "japanclinic.nl\nホームドクター登録不可",
+    "mapPlaceId": "ChIJEWzwoH0KxkcRso_P6Ejrrpg"
   },
   {
     "id": "202",
@@ -4760,7 +5324,11 @@
     "japaneseSupportDetails": "日本語無料通訳・専門医予約代行\n同行通訳サービス",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "在蘭日本人が最も多く利用\n日本商工会議所も推薦"
+    "notes": "在蘭日本人が最も多く利用\n日本商工会議所も推薦",
+    "lat": 52.29331,
+    "lng": 4.87329,
+    "coordinateSourceUrl": "https://www.amsterdamheefthet.nl/item/ziekenhuis-amstelland/",
+    "mapPlaceId": "ChIJBwQ4Po4KxkcRXlrAJE7TWe8"
   },
   {
     "id": "203",
@@ -4783,7 +5351,10 @@
     "japaneseSupportDetails": "日本式健診を日本語で受診可能",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "2003年開始・64回実績\n（年次開催・要事前申込）"
+    "notes": "2003年開始・64回実績\n（年次開催・要事前申込）",
+    "lat": 52.34862,
+    "lng": 4.8932,
+    "coordinateSourceUrl": "https://findit.city/en/netherlands/amsterdam/places/hotels/hotel-okura-amsterdam-2817713466"
   },
   {
     "id": "204",
@@ -4805,29 +5376,40 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在ジュネーブ領事事務所推薦\n小児科の診療・問い合わせのみ"
+    "notes": "在ジュネーブ領事事務所推薦\n小児科の診療・問い合わせのみ",
+    "contactNeedsReview": true
   },
   {
     "id": "205",
-    "nameJa": "フィリップ・ナカムラ医師\n（仏国境クリニック）",
-    "nameEn": "Clinique des Bains\n(Dr. Philippe Nakamura)",
+    "nameJa": "フィリップ・ナカムラ歯科医師（フランス側）",
+    "nameEn": "Cabinet Dentaire Sakura – Dr Philippe Nakamura",
     "continent": "Europe",
     "country": "スイス",
     "city": "ジュネーブ",
-    "address": "（フランス側：パスポート持参）",
-    "phone": "+33-4-50-20-12-80",
-    "phoneClean": "+4133450201280",
-    "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%83%BB%E3%83%8A%E3%82%AB%E3%83%A0%E3%83%A9%E5%8C%BB%E5%B8%AB%EF%BC%88%E4%BB%8F%E5%9B%BD%E5%A2%83%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%EF%BC%89%20%EF%BC%88%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E5%81%B4%EF%BC%9A%E3%83%91%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88%E6%8C%81%E5%8F%82%EF%BC%89%20%E3%82%B8%E3%83%A5%E3%83%8D%E3%83%BC%E3%83%96%E9%83%8A%E5%A4%96%EF%BC%88%E4%BB%8F%E3%83%BB%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89%20%E3%82%B9%E3%82%A4%E3%82%B9",
+    "address": "257 Avenue des Alpes, 01220 Divonne-les-Bains, France",
+    "phone": "+33-4-82-84-96-10",
+    "phoneClean": "+33482849610",
+    "supportLevel": "medical",
+    "website": "https://www.cabinet-dentaire-sakura.fr/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=257%20Avenue%20des%20Alpes%2C%2001220%20Divonne-les-Bains%2C%20France",
     "specialties": [
-      "一般医"
+      "歯科"
     ],
-    "hoursDescription": "要問合せ",
-    "japaneseSupportDetails": "日本語・フランス語対応",
+    "hoursDescription": "診療日 月・火・木・金。電話受付 9:00–12:30、13:00–18:00",
+    "japaneseSupportDetails": "日本語・フランス語対応。受診先はスイス国境を越えたフランス国内です",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在ジュネーブ領事事務所推薦\n※クリニックはフランス領内"
+    "notes": "在ジュネーブ領事事務所の日本語対応歯科リストに掲載。電話は医院の公式案内を採用。",
+    "sourceUrl": "https://www.cabinet-dentaire-sakura.fr/dentiste",
+    "sourceName": "医療機関の公式案内",
+    "lastReviewedAt": "2026-12-22",
+    "addressCountry": "フランス",
+    "addressCity": "Divonne-les-Bains",
+    "timeZone": "Europe/Paris",
+    "manualReviewOnly": true,
+    "lat": 46.35587,
+    "lng": 6.1376,
+    "coordinateSourceUrl": "https://dentiste.annuairefrancais.fr/divonne-les-bains/index.html"
   },
   {
     "id": "206",
@@ -4922,29 +5504,32 @@
     "japaneseSupportDetails": "日本語直接診察\nオンライン診療（スペイン全土）\n往診（バルセロナ市内）\n日本語診断書・紹介状作成",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "スペイン唯一の日本人医師在籍\n全科紹介状・検査説明も日本語可"
+    "notes": "受診方法・紹介状や診断書の対応は予約時にご確認ください。",
+    "mapPlaceId": "ChIJ8b1zBROjpBIRq69kWn5JrQg"
   },
   {
     "id": "210",
-    "nameJa": "下山由紀子 医療通訳\nサービス",
+    "nameJa": "下山由紀子 医療通訳サービス",
     "nameEn": "Medical Interpretation Service\n(Yukiko Shimoyama)",
     "continent": "Europe",
     "country": "スペイン",
-    "city": "バルセロナ（通訳）",
+    "city": "バルセロナ",
     "address": "Barcelona",
-    "phone": "",
-    "phoneClean": "",
+    "phone": "600 70 28 28",
+    "phoneClean": "+34600702828",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%B1%B1%E7%94%B1%E7%B4%80%E5%AD%90%20%E5%8C%BB%E7%99%82%E9%80%9A%E8%A8%B3%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%20Barcelona%20%E3%83%90%E3%83%AB%E3%82%BB%E3%83%AD%E3%83%8A%EF%BC%88%E9%80%9A%E8%A8%B3%EF%BC%89%20%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3",
+    "website": "https://www.yukikoshimoyama.com/contact",
+    "googleMapsUrl": "",
     "specialties": [
       "医療通訳（全科）"
     ],
     "hoursDescription": "要問合せ",
     "japaneseSupportDetails": "日本語⇔スペイン語 医療通訳\n1998年以来の実績",
     "emergencyAvailable": false,
-    "cashlessAvailable": true,
-    "notes": "病院選定・付き添いサポートも"
+    "cashlessAvailable": false,
+    "notes": "病院選定・付き添いサポートも",
+    "kind": "interpreter",
+    "manualReviewOnly": true
   },
   {
     "id": "211",
@@ -4967,7 +5552,9 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "最寄駅 FL3線 San Pietro"
+    "notes": "最寄駅 FL3線 San Pietro",
+    "contactNeedsReview": true,
+    "mapPlaceId": "ChIJR-GHaW5gLxMRtnMYuXyGbh8"
   },
   {
     "id": "212",
@@ -5013,7 +5600,11 @@
     "japaneseSupportDetails": "英語対応（日本語通訳要手配）",
     "emergencyAvailable": true,
     "cashlessAvailable": true,
-    "notes": "外国人旅行者・駐在員多数利用"
+    "notes": "外国人旅行者・駐在員多数利用",
+    "lat": 41.88608,
+    "lng": 12.46187,
+    "coordinateSourceUrl": "https://www.impresaitalia.info/kk03822890/casa-di-cura-privata-salvator-mundi/roma.aspx",
+    "mapPlaceId": "ChIJm33vBz1gLxMRxYyWN5MIYXA"
   },
   {
     "id": "214",
@@ -5036,7 +5627,8 @@
     "japaneseSupportDetails": "日本語通訳あり（要事前確認）\n高水準私立病院",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "www.privatklinik-doebling.at\nホテル級の施設"
+    "notes": "www.privatklinik-doebling.at\nホテル級の施設",
+    "mapPlaceId": "ChIJfYiJIjEGbUcRxBw0LnUHJlI"
   },
   {
     "id": "215",
@@ -5058,7 +5650,10 @@
     "japaneseSupportDetails": "日本語直接診察",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "www.hautarztokamoto.at\nトラム43/44またはバス13A Skodagasse下車"
+    "notes": "www.hautarztokamoto.at\nトラム43/44またはバス13A Skodagasse下車",
+    "lat": 48.21769,
+    "lng": 16.34695,
+    "coordinateSourceUrl": "https://mapcarta.com/de/N252368909"
   },
   {
     "id": "216",
@@ -5067,20 +5662,25 @@
     "continent": "Europe",
     "country": "オーストリア",
     "city": "ウィーン",
-    "address": "Wien 1区（日本大使館至近）",
-    "phone": "01-330-8562",
-    "phoneClean": "+4313308562",
+    "address": "Schottengasse 3a/IV/71, 1010 Wien",
+    "phone": "01 526 3062",
+    "phoneClean": "+4315263062",
     "supportLevel": "support",
     "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%A2%E6%9C%AC%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20Wien%201%E5%8C%BA%EF%BC%88%E6%97%A5%E6%9C%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%B3%E8%BF%91%EF%BC%89%20%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%B3%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dr.%20Yamoto%20Clinic%20Schottengasse%203a%2FIV%2F71%2C%201010%20Wien%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2",
     "specialties": [
       "家庭医（一般内科）"
     ],
-    "hoursDescription": "要予約",
     "japaneseSupportDetails": "日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "在オーストリア日本大使館至近"
+    "notes": "",
+    "sourceUrl": "https://www.at.emb-japan.go.jp/files/100228656.pdf#page=2",
+    "sourceName": "在オーストリア日本国大使館",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJWWgHcr0HbUcRuEj4vriGIq4"
   },
   {
     "id": "217",
@@ -5103,7 +5703,11 @@
     "japaneseSupportDetails": "英語・仏語対応（日本語通訳要手配）",
     "emergencyAvailable": true,
     "cashlessAvailable": true,
-    "notes": "NATO・EU機関勤務者の利用が多い\n在ベルギー邦人も利用"
+    "notes": "NATO・EU機関勤務者の利用が多い\n在ベルギー邦人も利用",
+    "lat": 50.85206,
+    "lng": 4.45236,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Cliniques_universitaires_Saint-Luc",
+    "mapPlaceId": "ChIJm2Vo2IXcw0cR3sVZJhQ7gtI"
   },
   {
     "id": "218",
@@ -5155,7 +5759,8 @@
     "japaneseSupportDetails": "日系人医師・日本語スタッフ多数（サンパウロ日伯援護協会運営）",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "リベルダージ地区（東洋人街）。地下鉄São Joaquim駅近く\nenkyo.org.br"
+    "notes": "リベルダージ地区（東洋人街）。地下鉄São Joaquim駅近く\nenkyo.org.br",
+    "mapPlaceId": "ChIJvT3fDKZZzpQRhtMrZeCFp-c"
   },
   {
     "id": "220",
@@ -5182,7 +5787,11 @@
     "japaneseSupportDetails": "日系人医師・日本語スタッフ（援護協会傘下）",
     "emergencyAvailable": true,
     "cashlessAvailable": true,
-    "notes": "パルケ・ノーヴォ・ムンド地区。hnipo.org.br"
+    "notes": "パルケ・ノーヴォ・ムンド地区。hnipo.org.br",
+    "lat": -23.50801,
+    "lng": -46.56862,
+    "coordinateSourceUrl": "https://td.med.br/estabelecimento/hospital-nipo-brasileiro-2089777",
+    "mapPlaceId": "ChIJZSIQxYVfzpQRU9BqTpewV28"
   },
   {
     "id": "221",
@@ -5205,7 +5814,11 @@
     "japaneseSupportDetails": "英語・スペイン語対応医師（JapaneseHelpDesk提携）",
     "emergencyAvailable": true,
     "cashlessAvailable": true,
-    "notes": "ベラビスタ地区。南米トップクラスの医療水準\nj-helpdesk.jp"
+    "notes": "ベラビスタ地区。南米トップクラスの医療水準\nj-helpdesk.jp",
+    "lat": -23.5569,
+    "lng": -46.6544,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Hospital_S%C3%ADrio-Liban%C3%AAs",
+    "mapPlaceId": "ChIJc6tqoctZzpQRMUfEP1yTB8U"
   },
   {
     "id": "222",
@@ -5230,7 +5843,11 @@
     "japaneseSupportDetails": "英語対応医師（JapaneseHelpDesk提携）",
     "emergencyAvailable": true,
     "cashlessAvailable": true,
-    "notes": "モルンビー地区。ラテンアメリカ最高水準の私立病院"
+    "notes": "モルンビー地区。ラテンアメリカ最高水準の私立病院",
+    "lat": -23.6,
+    "lng": -46.71528,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Albert_Einstein_Israelite_Hospital",
+    "mapPlaceId": "ChIJ1QaJE9xWzpQRPN2hgtp1L_o"
   },
   {
     "id": "223",
@@ -5301,7 +5918,11 @@
     "japaneseSupportDetails": "日系人医師（スギサワ家創設の日系病院）",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "アグア・ヴェルデ地区。hospitalsugisawa.com.br"
+    "notes": "アグア・ヴェルデ地区。hospitalsugisawa.com.br",
+    "lat": -25.44327,
+    "lng": -49.27338,
+    "coordinateSourceUrl": "https://www.buscacomercio.com/cidades/curitiba/hospitais-e-clinicas/hospital-sugisawa-ltda/",
+    "mapPlaceId": "ChIJqS6TKWXk3JQR945owbzDjDw"
   },
   {
     "id": "226",
@@ -5352,7 +5973,10 @@
     "japaneseSupportDetails": "日系人医師（スペイン語・日本語対応）",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "外来診療専門クリニック。在留邦人コミュニティに密着"
+    "notes": "外来診療専門クリニック。在留邦人コミュニティに密着",
+    "lat": -34.62363,
+    "lng": -58.40027,
+    "coordinateSourceUrl": "https://argentina.worldplaces.me/places-in-buenos-aires/57181255-centro-medico-mutual-nikkai.html"
   },
   {
     "id": "228",
@@ -5649,7 +6273,8 @@
     "japaneseSupportDetails": "日本人スタッフ・通訳者常勤。電話予約も日本語可。初診受付可。メール処方箋対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJ5a4lZz-uEmsRXQtOvdWPCXY"
   },
   {
     "id": "240",
@@ -5672,7 +6297,11 @@
     "japaneseSupportDetails": "日本人スタッフ対応日あり。初診受付可。海外旅行保険キャッシュレス対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -33.8623,
+    "lng": 151.2044,
+    "coordinateSourceUrl": "https://openhousemagazine.net/biz/observatory-tower-medical-centre-gp-clinic-in-sydn-sydney",
+    "mapPlaceId": "ChIJPQ0MAkSuEmsRwJ5vMuLJtOs"
   },
   {
     "id": "241",
@@ -5695,7 +6324,11 @@
     "japaneseSupportDetails": "鳥居医師への直接予約は電話・Webで。英語予約時はDr.TORIIを指名",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -33.81037,
+    "lng": 151.20942,
+    "coordinateSourceUrl": "https://australia247.info/explore/new_south_wales/willoughby_city_council/northbridge/northbridge_medical_practice.html",
+    "mapPlaceId": "ChIJqfFkZMquEmsRTUpqDh5bM-Q"
   },
   {
     "id": "242",
@@ -5718,7 +6351,11 @@
     "japaneseSupportDetails": "日本人スタッフ常勤。日本語メール問い合わせ可。海外旅行保険対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "drcelina@medicentral.com.au"
+    "notes": "drcelina@medicentral.com.au",
+    "lat": -33.8747,
+    "lng": 151.20629,
+    "coordinateSourceUrl": "https://openhousemagazine.net/biz/medicentral-sydney",
+    "mapPlaceId": "ChIJKSNjRjyuEmsRI-2RfZO9pOI"
   },
   {
     "id": "243",
@@ -5743,7 +6380,11 @@
     "japaneseSupportDetails": "完全日本語対応。初診可。海外旅行保険キャッシュレス対応。OSHC・OVHC対応。健康診断・予防接種も可",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": ""
+    "notes": "",
+    "lat": -37.8139,
+    "lng": 144.9645,
+    "coordinateSourceUrl": "https://www.ausiaddress.com/108-bourke-st",
+    "mapPlaceId": "ChIJJQOg-shC1moR9NilU8_Yi2A"
   },
   {
     "id": "244",
@@ -5766,7 +6407,10 @@
     "japaneseSupportDetails": "日本語全対応。admin@doctoraiko.com でメール問い合わせ可。Telehealth対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": ""
+    "notes": "",
+    "lat": -37.81545,
+    "lng": 144.96546,
+    "coordinateSourceUrl": "https://datagemba.com/b/v/au/melbourne/medical-specialists/ChIJ52Ujy7VC1moRGaJirXyKlqE"
   },
   {
     "id": "245",
@@ -5802,20 +6446,25 @@
     "country": "オーストラリア",
     "city": "VIC",
     "address": "236 Hoppers Lane, Werribee VIC 3030",
-    "phone": "03-8652-5411（reception@womenshealthhub.com.au）",
-    "phoneClean": "+61386525411",
+    "phone": "03 8652 5441（英語受付）",
+    "phoneClean": "+61386525441",
     "supportLevel": "support",
-    "website": "https://womenshealthhub.com.au",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A6%E3%82%A3%E3%83%A1%E3%83%B3%E3%82%BA%E3%83%98%E3%83%AB%E3%82%B9%E3%83%8F%E3%83%96%EF%BC%88%E9%AB%98%E6%A9%8B%E3%81%95%E3%82%86%E3%82%8A%E5%8C%BB%E5%B8%AB%EF%BC%89%20236%20Hoppers%20Lane%2C%20Werribee%20VIC%203030%20VIC%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2",
+    "website": "https://womenshealthhub.com.au/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Women%27s%20Health%20Hub%20236%20Hoppers%20Lane%2C%20Werribee%20VIC%203030%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2",
     "specialties": [
       "婦人科",
       "内科（GP）"
     ],
-    "hoursDescription": "要確認",
-    "japaneseSupportDetails": "受付の日本語対応なし。高橋医師のみ日本語診療可。初診可",
+    "japaneseSupportDetails": "受付は英語です。高橋医師の在籍・日本語での受診可否を事前にご確認ください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "reception@womenshealthhub.com.au"
+    "notes": "",
+    "sourceUrl": "https://womenshealthhub.com.au/wp-content/uploads/2021/10/MS-2-Step-brochure-v2.pdf#page=1",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJH2gucWKJ1moRMj6QOsDXnTM"
   },
   {
     "id": "247",
@@ -5837,7 +6486,8 @@
     "japaneseSupportDetails": "日本語対応スタッフあり",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在メルボルン総領事館掲載"
+    "notes": "在メルボルン総領事館掲載",
+    "contactNeedsReview": true
   },
   {
     "id": "248",
@@ -5859,7 +6509,9 @@
     "japaneseSupportDetails": "日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在メルボルン総領事館掲載"
+    "notes": "在メルボルン総領事館掲載",
+    "manualReviewOnly": true,
+    "contactNeedsReview": true
   },
   {
     "id": "249",
@@ -5881,7 +6533,8 @@
     "japaneseSupportDetails": "日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在メルボルン総領事館掲載"
+    "notes": "在メルボルン総領事館掲載",
+    "mapPlaceId": "ChIJnas2vsls1moRIVKJerrCgww"
   },
   {
     "id": "250",
@@ -5903,7 +6556,8 @@
     "japaneseSupportDetails": "日本語対応",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "在メルボルン総領事館掲載"
+    "notes": "在メルボルン総領事館掲載",
+    "mapPlaceId": "ChIJh4acNABr1moR8zFgMnab8IE"
   },
   {
     "id": "251",
@@ -5912,12 +6566,12 @@
     "continent": "Oceania",
     "country": "オーストラリア",
     "city": "QLD",
-    "address": "Queen Street Mall内 Level 1（詳細はサイト参照）",
-    "phone": "",
-    "phoneClean": "",
-    "supportLevel": "support",
+    "address": "Level 11, 116 Adelaide Street, Brisbane City QLD 4000, Australia",
+    "phone": "07 3003 0100",
+    "phoneClean": "+61730030100",
+    "supportLevel": "medical",
     "website": "https://sakuraclinic.com.au/",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%8F%E3%82%89%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20Queen%20Street%20Mall%E5%86%85%20Level%201%EF%BC%88%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%82%B5%E3%82%A4%E3%83%88%E5%8F%82%E7%85%A7%EF%BC%89%20QLD%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Level%2011%2C%20116%20Adelaide%20Street%2C%20Brisbane%20City%20QLD%204000%2C%20Australia",
     "specialties": [
       "内科",
       "小児科",
@@ -5927,11 +6581,19 @@
       "性感染症",
       "健診（総合GP）"
     ],
-    "hoursDescription": "月〜土（要確認）",
-    "japaneseSupportDetails": "受付スタッフ全員日本人。電話・LINE・メール予約全て日本語可。通訳同席。キャッシュレス対応（旅行保険）。OSHC申請代行可",
+    "hoursDescription": "月〜金 8:00–17:00、土 9:00–13:00。日曜・祝日休診",
+    "japaneseSupportDetails": "日本語で予約可能。日本人医師による診察や医療通訳の同席は担当医により異なります",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": ""
+    "notes": "予約の際は日本語での診察または通訳の希望をお伝えください。",
+    "sourceUrl": "https://sakuraclinic.com.au/access/",
+    "sourceName": "さくらファミリークリニック公式アクセス案内",
+    "lastReviewedAt": "2026-12-22",
+    "manualReviewOnly": true,
+    "lat": -27.46808,
+    "lng": 153.02508,
+    "coordinateSourceUrl": "https://openhousemagazine.net/biz/sakura-family-clinic-brisbane",
+    "mapPlaceId": "ChIJA8CzowRakWsRKpatRQCinac"
   },
   {
     "id": "252",
@@ -5959,7 +6621,11 @@
     "japaneseSupportDetails": "日本語医師による対面診療。通訳サポート。Telehealth全豪対応。インフルエンザワクチン無料",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": ""
+    "notes": "",
+    "lat": -27.4683,
+    "lng": 153.02478,
+    "coordinateSourceUrl": "https://openhousemagazine.net/biz/skyarch-medical-clinic-brisbane",
+    "mapPlaceId": "ChIJa4KC-ilbkWsRnevxJgfzfWc"
   },
   {
     "id": "253",
@@ -6007,7 +6673,8 @@
     "japaneseSupportDetails": "日本人医師が直接日本語で診療。キャッシュレス対応（JI保険、損保ジャパン、EAJ経由）",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": ""
+    "notes": "",
+    "mapPlaceId": "ChIJT13EPnhZkWsRP35HSs7YKhs"
   },
   {
     "id": "255",
@@ -6030,7 +6697,8 @@
     "japaneseSupportDetails": "日本人医師が直接診療。英語を使わず日本語のみで受診可",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "ブリスベン日本人コミュニティで有名。ホームページなし"
+    "notes": "ブリスベン日本人コミュニティで有名。ホームページなし",
+    "mapPlaceId": "ChIJkVN4sgJakWsRmz-iU8Y1iWk"
   },
   {
     "id": "256",
@@ -6055,7 +6723,10 @@
     "japaneseSupportDetails": "日本語専用電話あり。旅行者向け医療・保険手続きサポート",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "旅行者・ワーホリにも対応"
+    "notes": "旅行者・ワーホリにも対応",
+    "lat": -27.46895,
+    "lng": 153.02476,
+    "coordinateSourceUrl": "https://au.near-place.com/travellers-medical-service-level-1245-albert-street-brisbane-city/da"
   },
   {
     "id": "257",
@@ -6063,13 +6734,13 @@
     "nameEn": "Nihongo Iryo Centre (Gold Coast)",
     "continent": "Oceania",
     "country": "オーストラリア",
-    "city": "QLD",
+    "city": "ゴールドコースト",
     "address": "Shop B002, Australia Fair Shopping Centre, 40 Marine Parade, Southport QLD 4215",
     "phone": "07-5526-3532",
     "phoneClean": "+61755263532",
     "supportLevel": "support",
     "website": "https://www.nihongoiryo.com.au/",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%BB%E7%99%82%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%88%20Shop%20B002%2C%20Australia%20Fair%20Shopping%20Centre%2C%2040%20Marine%20Parade%2C%20Southport%20QLD%204215%20QLD%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nihongo%20Iryo%20Centre%20%28Gold%20Coast%29%20Shop%20B002%2C%20Australia%20Fair%20Shopping%20Centre%2C%2040%20Marine%20Parade%2C%20Southport%20QLD%204215%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2",
     "specialties": [
       "内科",
       "婦人科",
@@ -6080,7 +6751,11 @@
     "japaneseSupportDetails": "日本人スタッフ常勤。1997年開業。短期・長期滞在者対応。旅行保険対応",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": ""
+    "notes": "",
+    "timeZone": "Australia/Brisbane",
+    "lat": -27.9682,
+    "lng": 153.4166,
+    "coordinateSourceUrl": "https://www.ausiaddress.com/b002-40-marine-parade-southport-qld-4215-australia"
   },
   {
     "id": "258",
@@ -6088,13 +6763,13 @@
     "nameEn": "Surfers Health Medical Center",
     "continent": "Oceania",
     "country": "オーストラリア",
-    "city": "QLD",
+    "city": "ゴールドコースト",
     "address": "Circle On Cavill, Shop 27, 3184 Surfers Paradise Blvd, Surfers Paradise QLD",
     "phone": "07-5592-5999",
     "phoneClean": "+61755925999",
     "supportLevel": "support",
     "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC%E3%82%BA%E3%83%98%E3%83%AB%E3%82%B9%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20Circle%20On%20Cavill%2C%20Shop%2027%2C%203184%20Surfers%20Paradise%20Blvd%2C%20Surfers%20Paradise%20QLD%20QLD%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Surfers%20Health%20Medical%20Center%20Circle%20On%20Cavill%2C%20Shop%2027%2C%203184%20Surfers%20Paradise%20Blvd%2C%20Surfers%20Paradise%20QLD%20%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2",
     "specialties": [
       "内科",
       "一般診療（GP）"
@@ -6103,7 +6778,12 @@
     "japaneseSupportDetails": "日本語スタッフ対応あり",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "ゴールドコースト・サーファーズパラダイス中心部"
+    "notes": "ゴールドコースト・サーファーズパラダイス中心部",
+    "timeZone": "Australia/Brisbane",
+    "lat": -28.00128,
+    "lng": 153.42747,
+    "coordinateSourceUrl": "https://mapcarta.com/W556197248",
+    "mapPlaceId": "ChIJsQqmNw0FkWsRPrqY0cz4dUk"
   },
   {
     "id": "260",
@@ -6126,7 +6806,11 @@
     "japaneseSupportDetails": "緊急時は000または直接救急部門（ED）へ。TIS通訳サービス（131 450）経由で日本語通訳可",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "在豪日本大使館はキャンベラ所在（02-6273-3244）"
+    "notes": "在豪日本大使館はキャンベラ所在（02-6273-3244）",
+    "lat": -35.3454,
+    "lng": 149.1009,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Canberra_Hospital",
+    "mapPlaceId": "ChIJHXWSFbW0F2sRq94WziR28qQ"
   },
   {
     "id": "261",
@@ -6153,25 +6837,29 @@
   },
   {
     "id": "262",
-    "nameJa": "シティメディカルセンター",
-    "nameEn": "シティメディカルセンター",
+    "nameJa": "ルミノ・オークランドセントラル歯科",
+    "nameEn": "Lumino Auckland Central",
     "continent": "Oceania",
     "country": "ニュージーランド",
     "city": "Auckland Region",
-    "address": "85 Albert Street, CBD, Auckland 1010",
-    "phone": "0800-776-831 / 09-373-4962",
-    "phoneClean": "+64800776831",
+    "address": "Corner of Victoria Street West and Albert Street, Auckland CBD",
+    "phone": "09-373-4962",
+    "phoneClean": "+6493734962",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%86%E3%82%A3%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%EF%BC%88%E6%97%A5%E6%9C%AC%E4%BA%BA%E6%AD%AF%E7%A7%91%E8%A1%9B%E7%94%9F%E5%A3%AB%E3%81%82%E3%82%8A%EF%BC%89%2085%20Albert%20Street%2C%20CBD%2C%20Auckland%201010%20Auckland%20Region%20%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
+    "website": "https://lumino.co.nz/dentists/auckland-central/contact?altTemplate=ContactUsPractice",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lumino%20Auckland%20Central%20Corner%20of%20Victoria%20Street%20West%20and%20Albert%20Street%2C%20Auckland%20CBD%20%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
     "specialties": [
       "歯科（一般）"
     ],
-    "hoursDescription": "月〜木 7:00-20:00 / 金 7:00-17:00 / 土 8:00-16:00",
-    "japaneseSupportDetails": "日本人歯科衛生士在籍。OSHC・海外旅行保険対応",
+    "japaneseSupportDetails": "日本語での対応可否や歯科衛生士の在籍は事前にお問い合わせください。",
     "emergencyAvailable": false,
     "cashlessAvailable": false,
-    "notes": "NZ留学センター情報。日本語歯科衛生士で安心受診可"
+    "notes": "",
+    "sourceUrl": "https://lumino.co.nz/dentists/auckland-central/contact?altTemplate=ContactUsPractice",
+    "sourceName": "施設公式サイト（連絡先）",
+    "lastReviewedAt": "2026-12-23",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true
   },
   {
     "id": "263",
@@ -6218,29 +6906,11 @@
     "japaneseSupportDetails": "緊急時は111番または直接救急部門（Emergency Department）へ。TIS通訳経由で日本語通訳可（フリー: 0508 083 199）",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "NZ在住者は事故治療にACC適用。旅行保険も別途必要"
-  },
-  {
-    "id": "265",
-    "nameJa": "ヘルスポイント（日本語GP検索）",
-    "nameEn": "Health Point Japanese GP Search",
-    "continent": "Oceania",
-    "country": "ニュージーランド",
-    "city": "Auckland Region",
-    "address": "https://www.healthpoint.co.nz/",
-    "phone": "",
-    "phoneClean": "",
-    "supportLevel": "support",
-    "website": "https://www.healthpoint.co.nz/",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%98%E3%83%AB%E3%82%B9%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9EGP%E6%A4%9C%E7%B4%A2%EF%BC%89%20https%3A%2F%2Fwww.healthpoint.co.nz%2F%20Auckland%20Region%20%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
-    "specialties": [
-      "各種GP（家庭医）"
-    ],
-    "hoursDescription": "GP各診察：通常NZ$60〜70",
-    "japaneseSupportDetails": "HealthPointサイトで言語（Japanese）を指定してGP検索可。TIS通訳サービスで日本語通訳も取得可（131 450）",
-    "emergencyAvailable": false,
-    "cashlessAvailable": false,
-    "notes": "HealthPoint:  / TIS: 0508-083-199"
+    "notes": "NZ在住者は事故治療にACC適用。旅行保険も別途必要",
+    "lat": -36.85974,
+    "lng": 174.77048,
+    "coordinateSourceUrl": "https://mapcarta.com/W32868818",
+    "mapPlaceId": "ChIJS_Xn2eBHDW0RYT4ASzgM6F4"
   },
   {
     "id": "266",
@@ -6263,7 +6933,11 @@
     "japaneseSupportDetails": "緊急時は111番。TIS通訳（0508 083 199）で日本語可。在NZ日本大使館（ウェリントン）が徒歩圏内",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "在NZ大使館: 04-473-1540（ウェリントン）/ 医療相談は大使館領事部へ"
+    "notes": "在NZ大使館: 04-473-1540（ウェリントン）/ 医療相談は大使館領事部へ",
+    "lat": -41.30892,
+    "lng": 174.78041,
+    "coordinateSourceUrl": "https://mapcarta.com/W72437397",
+    "mapPlaceId": "ChIJG0TrLuSvOG0RcPGbJGLvAA8"
   },
   {
     "id": "267",
@@ -6286,7 +6960,11 @@
     "japaneseSupportDetails": "緊急時は111番。TIS通訳（0508 083 199）で日本語可。在クライストチャーチ領事事務所あり",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "在クライストチャーチ領事事務所: 03-366-0615"
+    "notes": "在クライストチャーチ領事事務所: 03-366-0615",
+    "lat": -43.5344,
+    "lng": 172.6255,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Christchurch_Hospital",
+    "mapPlaceId": "ChIJ9f_SHUCKMW0RGEt5dZwtTYQ"
   },
   {
     "id": "268",
@@ -6312,7 +6990,8 @@
     "japaneseSupportDetails": "◎ 完全対応 ── 日本人内科医・産婦人科医・精神科医在籍。日本語専用番号あり。",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "中東唯一の日本語医科歯科クリニック。Dubai Healthcare City Authority Awards 2018 第1位（一般クリニック部門）受賞。キッズコーナー完備。 ドバイで最も歴史のある日系クリニック。健康診断・各種証明書発行も対応。法人契約・企業健康管理プログラムあり。 患者の8〜9割が在UAE日本人または周辺諸国在住日本人。デポジット不要で予約可能。救急対応なし（救急はCity Hospital・American Hospitalを推奨）。 多国籍専門医が集まるマルチスペシャリティクリニック。日本語でのカウンセリング・精神科サポートも充実。在UAE日本人コミュニティで高評価。"
+    "notes": "中東唯一の日本語医科歯科クリニック。Dubai Healthcare City Authority Awards 2018 第1位（一般クリニック部門）受賞。キッズコーナー完備。 ドバイで最も歴史のある日系クリニック。健康診断・各種証明書発行も対応。法人契約・企業健康管理プログラムあり。 患者の8〜9割が在UAE日本人または周辺諸国在住日本人。デポジット不要で予約可能。救急対応なし（救急はCity Hospital・American Hospitalを推奨）。 多国籍専門医が集まるマルチスペシャリティクリニック。日本語でのカウンセリング・精神科サポートも充実。在UAE日本人コミュニティで高評価。",
+    "mapPlaceId": "ChIJIyaPNzZdXz4RdDwmeUhC2Rs"
   },
   {
     "id": "269",
@@ -6370,7 +7049,8 @@
         "13:00"
       ],
       "sun": []
-    }
+    },
+    "mapPlaceId": "ChIJs8YokLAZ2jERVqbPwkAaGr8"
   },
   {
     "id": "270",
@@ -6438,7 +7118,8 @@
         "13:00"
       ],
       "sun": []
-    }
+    },
+    "mapPlaceId": "ChIJA8j_XakQ2jERssVIyg8UgjQ"
   },
   {
     "id": "271",
@@ -6468,7 +7149,8 @@
     "sourceName": "samsunghospital.com",
     "timeZone": "Asia/Seoul",
     "lat": 37.4882,
-    "lng": 127.0856
+    "lng": 127.0856,
+    "mapPlaceId": "ChIJWSd9_dKlfDUREf10HHfyN_4"
   },
   {
     "id": "272",
@@ -6498,7 +7180,8 @@
     "sourceName": "amc.seoul.kr",
     "timeZone": "Asia/Seoul",
     "lat": 37.5265,
-    "lng": 127.1083
+    "lng": 127.1083,
+    "mapPlaceId": "ChIJjxdcP2qlfDURKnMvpY3ilG8"
   },
   {
     "id": "273",
@@ -6528,7 +7211,8 @@
     "sourceName": "severance.healthcare",
     "timeZone": "Asia/Seoul",
     "lat": 37.5623,
-    "lng": 126.9408
+    "lng": 126.9408,
+    "mapPlaceId": "ChIJM2EIuI-YfDURljZvEJg_DXY"
   },
   {
     "id": "274",
@@ -6538,27 +7222,30 @@
     "country": "韓国",
     "city": "ソウル",
     "address": "101 Daehak-ro, Jongno-gu, Seoul",
-    "phone": "02-2072-2114",
-    "phoneClean": "+82220722114",
+    "phone": "02-2072-0505（国際診療センター）",
+    "phoneClean": "+82220720505",
     "supportLevel": "support",
-    "website": "https://www.snuh.org/",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Seoul%20National%20University%20Hospital",
+    "website": "https://www.snuh.org/global/en/find/findDeptView.do?dp_code=IHC&hsp_cd=",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Seoul%20National%20University%20Hospital%20101%20Daehak-ro%2C%20Jongno-gu%2C%20Seoul%20%E9%9F%93%E5%9B%BD",
     "specialties": [
       "総合病院",
       "内科",
       "外科",
       "救急"
     ],
-    "hoursDescription": "要予約。救急は24時間",
     "japaneseSupportDetails": "外国人向け診療窓口あり。日本語対応は事前確認を推奨。",
     "emergencyAvailable": true,
     "cashlessAvailable": false,
-    "notes": "出典: 病院公式サイト / 在韓公館案内で言及される主要病院。",
-    "lastReviewedAt": "2026-08-16",
-    "sourceName": "snuh.org",
+    "notes": "",
+    "lastReviewedAt": "2026-12-23",
+    "sourceName": "施設公式サイト（連絡先）",
     "timeZone": "Asia/Seoul",
     "lat": 37.5796,
-    "lng": 126.999
+    "lng": 126.999,
+    "sourceUrl": "https://www.snuh.org/global/en/find/findDeptView.do?dp_code=IHC&hsp_cd=",
+    "hoursDescription": "診療時間は施設にご確認ください",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJIdLSTiijfDUR9r8b2H85orY"
   },
   {
     "id": "275",
@@ -6592,7 +7279,8 @@
     "sourceName": "tahsda.org.tw",
     "timeZone": "Asia/Taipei",
     "lat": 25.0482,
-    "lng": 121.5486
+    "lng": 121.5486,
+    "mapPlaceId": "ChIJ2_uJxNyrQjQR1GQnxU5cKtU"
   },
   {
     "id": "276",
@@ -6622,7 +7310,8 @@
     "sourceName": "cgh.org.tw",
     "timeZone": "Asia/Taipei",
     "lat": 25.0375,
-    "lng": 121.554
+    "lng": 121.554,
+    "mapPlaceId": "ChIJQcMiLMmrQjQRXlAjmNwIQNg"
   },
   {
     "id": "277",
@@ -6652,7 +7341,8 @@
     "sourceName": "queens.org",
     "timeZone": "Pacific/Honolulu",
     "lat": 21.3076,
-    "lng": -157.8553
+    "lng": -157.8553,
+    "mapPlaceId": "ChIJ1T1Hud9tAHwRWn1geeu7zPc"
   },
   {
     "id": "278",
@@ -6681,7 +7371,8 @@
     "sourceName": "kuakini.org",
     "timeZone": "Pacific/Honolulu",
     "lat": 21.3215,
-    "lng": -157.8578
+    "lng": -157.8578,
+    "mapPlaceId": "ChIJa4ZTJNZtAHwRJhVdzbRGy_w"
   },
   {
     "id": "279",
@@ -6711,7 +7402,8 @@
     "sourceName": "ahdubai.com",
     "timeZone": "Asia/Dubai",
     "lat": 25.2362,
-    "lng": 55.318
+    "lng": 55.318,
+    "mapPlaceId": "ChIJeS6fIc1CXz4R-9zayaSISek"
   },
   {
     "id": "280",
@@ -6743,7 +7435,8 @@
     "sourceName": "japan-green.com.sg",
     "timeZone": "Asia/Singapore",
     "lat": 1.3039,
-    "lng": 103.836
+    "lng": 103.836,
+    "mapPlaceId": "ChIJVQ5qMpIZ2jERCi22AL-w4mU"
   },
   {
     "id": "281",
@@ -6772,7 +7465,8 @@
     "sourceName": "japan-green.com.sg",
     "timeZone": "Asia/Singapore",
     "lat": 1.3039,
-    "lng": 103.836
+    "lng": 103.836,
+    "mapPlaceId": "ChIJ_9i9LpIZ2jERbO8dxXVYqns"
   },
   {
     "id": "282",
@@ -6803,7 +7497,8 @@
     "sourceName": "japanese.healthwaymedical.com",
     "timeZone": "Asia/Singapore",
     "lat": 1.3016,
-    "lng": 103.8398
+    "lng": 103.8398,
+    "mapPlaceId": "ChIJcWjD7pAZ2jERfTxt1jBSEUI"
   },
   {
     "id": "283",
@@ -6832,7 +7527,8 @@
     "sourceName": "japanese.healthwaymedical.com",
     "timeZone": "Asia/Singapore",
     "lat": 1.2764,
-    "lng": 103.849
+    "lng": 103.849,
+    "mapPlaceId": "ChIJX90V7sgZ2jERFnDTYmnFBOQ"
   },
   {
     "id": "284",
@@ -6861,7 +7557,8 @@
     "sourceName": "cotoviaclinic.sg",
     "timeZone": "Asia/Singapore",
     "lat": 1.2925,
-    "lng": 103.8436
+    "lng": 103.8436,
+    "mapPlaceId": "ChIJWda3h38Z2jERZMjaQ_KCKK8"
   },
   {
     "id": "285",
@@ -6890,7 +7587,8 @@
     "sourceName": "cotoviaclinic.sg",
     "timeZone": "Asia/Singapore",
     "lat": 1.3036,
-    "lng": 103.766
+    "lng": 103.766,
+    "mapPlaceId": "ChIJkXUcMg0b2jERJnxFsZF-kDU"
   },
   {
     "id": "286",
@@ -6924,7 +7622,8 @@
     "sourceName": "cmcseoul.or.kr",
     "timeZone": "Asia/Seoul",
     "lat": 37.5016,
-    "lng": 127.0047
+    "lng": 127.0047,
+    "mapPlaceId": "ChIJtScxWFShfDURTupVX5sUgKI"
   },
   {
     "id": "287",
@@ -6954,7 +7653,8 @@
     "sourceName": "severance.healthcare",
     "timeZone": "Asia/Seoul",
     "lat": 37.4928,
-    "lng": 127.0463
+    "lng": 127.0463,
+    "mapPlaceId": "ChIJt9Yn2PKnfDUR4ykssTuv9XI"
   },
   {
     "id": "288",
@@ -6984,7 +7684,8 @@
     "sourceName": "hyumc.com",
     "timeZone": "Asia/Seoul",
     "lat": 37.5595,
-    "lng": 127.044
+    "lng": 127.044,
+    "mapPlaceId": "ChIJlaxrQKakfDURwM3kL1L3lBk"
   },
   {
     "id": "289",
@@ -7014,7 +7715,8 @@
     "sourceName": "schmc.ac.kr",
     "timeZone": "Asia/Seoul",
     "lat": 37.5336,
-    "lng": 126.9965
+    "lng": 126.9965,
+    "mapPlaceId": "ChIJ4wGKzLajfDUReSlowXMu3ZY"
   },
   {
     "id": "290",
@@ -7044,7 +7746,8 @@
     "sourceName": "ntuh.gov.tw",
     "timeZone": "Asia/Taipei",
     "lat": 25.0408,
-    "lng": 121.5188
+    "lng": 121.5188,
+    "mapPlaceId": "ChIJlblYxnOpQjQR_7C_sDPc4P0"
   },
   {
     "id": "291",
@@ -7074,7 +7777,8 @@
     "sourceName": "vghtpe.gov.tw",
     "timeZone": "Asia/Taipei",
     "lat": 25.1196,
-    "lng": 121.5197
+    "lng": 121.5197,
+    "mapPlaceId": "ChIJq6q6AoquQjQRk27N2_Y8tWE"
   },
   {
     "id": "292",
@@ -7104,7 +7808,8 @@
     "sourceName": "mmh.org.tw",
     "timeZone": "Asia/Taipei",
     "lat": 25.0586,
-    "lng": 121.5223
+    "lng": 121.5223,
+    "mapPlaceId": "ChIJPZ12X0KpQjQRFQwmqOSdlRY"
   },
   {
     "id": "293",
@@ -7134,7 +7839,8 @@
     "sourceName": "skh.org.tw",
     "timeZone": "Asia/Taipei",
     "lat": 25.0962,
-    "lng": 121.5217
+    "lng": 121.5217,
+    "mapPlaceId": "ChIJ1Yr4GLyuQjQRN4-sESx_hGc"
   },
   {
     "id": "294",
@@ -7146,8 +7852,8 @@
     "address": "2155 Kalakaua Ave #308, Honolulu, HI 96815",
     "phone": "808-924-3399（日本語）",
     "phoneClean": "+18089243399",
-    "supportLevel": "medical",
-    "website": "https://www.waikikiclinic.org/j-top.htm",
+    "supportLevel": "support",
+    "website": "https://www.waikikiclinic.org/index-j.htm",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Urgent%20Care%20Clinic%20of%20Waikiki%202155%20Kalakaua%20Ave",
     "specialties": [
       "内科",
@@ -7155,16 +7861,18 @@
       "救急",
       "一般診療"
     ],
-    "hoursDescription": "月〜金 9:00-17:00、日曜 9:00-12:00（土曜休診の案内あり。公式で確認）",
-    "japaneseSupportDetails": "スタッフが日本語対応。予約なし受診可。海外旅行保険のキャッシュレス対応あり。",
+    "hoursDescription": "月〜金 9:00–17:00、日 9:00–12:00。土曜・祝祭日休診",
+    "japaneseSupportDetails": "日本人医師または日本人看護師による日本語対応。予約不要",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "バンク・オブ・ハワイ・ワイキキセンター3階。出典: 公式日本語ページ / ハワイ州観光局",
-    "lastReviewedAt": "2026-08-19",
-    "sourceName": "waikikiclinic.org",
+    "notes": "バンク・オブ・ハワイ・ワイキキセンター3階。",
+    "lastReviewedAt": "2026-12-22",
+    "sourceName": "ワイキキ緊急医療クリニック公式日本語案内",
     "timeZone": "Pacific/Honolulu",
     "lat": 21.2773,
-    "lng": -157.8276
+    "lng": -157.8276,
+    "sourceUrl": "https://www.waikikiclinic.org/index-j.htm",
+    "manualReviewOnly": true
   },
   {
     "id": "295",
@@ -7173,26 +7881,27 @@
     "continent": "North America",
     "country": "United States",
     "city": "ハワイ（ホノルル）",
-    "address": "ワイキキ（公式サイトで所在地を確認）",
+    "address": "2155 Kalākaua Ave #112, Honolulu, HI 96815, USA",
     "phone": "808-358-2182（日本語）",
     "phoneClean": "+18083582182",
     "supportLevel": "medical",
     "website": "https://drsoma.com/",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dr%20Soma%20Clinic%20Waikiki%20Honolulu",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=2155%20Kal%C4%81kaua%20Ave%20%23112%2C%20Honolulu%2C%20HI%2096815%2C%20USA",
     "specialties": [
       "内科",
       "一般診療"
     ],
-    "hoursDescription": "公式サイトまたは電話で確認",
-    "japaneseSupportDetails": "日本語を話す日本人スタッフが応対。旅行者の急病に対応。",
+    "hoursDescription": "毎日 8:30–18:00。臨時の変更は要確認",
+    "japaneseSupportDetails": "日本語での診療・電話対応あり。予約なしでも受診可能",
     "emergencyAvailable": false,
     "cashlessAvailable": true,
-    "notes": "出典: 公式サイト drsoma.com",
-    "lastReviewedAt": "2026-08-19",
-    "sourceName": "drsoma.com",
+    "notes": "バンク・オブ・ハワイ・ワイキキセンター1階。",
+    "lastReviewedAt": "2026-12-22",
+    "sourceName": "相馬クリニック公式サイト",
     "timeZone": "Pacific/Honolulu",
-    "lat": 21.2793,
-    "lng": -157.8294
+    "sourceUrl": "https://drsoma.com/",
+    "manualReviewOnly": true,
+    "mapPlaceId": "ChIJs0vBP4Nn8wER9n-Fhc1EUPo"
   },
   {
     "id": "296",
@@ -7243,7 +7952,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "グルガオン院公式",
     "sourceUrl": "https://premier-health-clinic.jp/gurgaon/",
-    "timeZone": "Asia/Kolkata"
+    "timeZone": "Asia/Kolkata",
+    "mapPlaceId": "ChIJd1oKPSYZDTkRFP-N5t67f4Y"
   },
   {
     "id": "298",
@@ -7270,7 +7980,11 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "Unicare Medical Center",
     "sourceUrl": "https://www.unicare.cz/jp/o-nas/",
-    "timeZone": "Europe/Prague"
+    "timeZone": "Europe/Prague",
+    "lat": 50.09651,
+    "lng": 14.36504,
+    "coordinateSourceUrl": "https://cleanwhale.cz/budovy/zdravotnictvi/unicare-medical-center-s-r-o-praha",
+    "mapPlaceId": "ChIJp2URU2iVC0cRBSu40EgBa4Y"
   },
   {
     "id": "299",
@@ -7294,7 +8008,11 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "パース日本語医療センター",
     "sourceUrl": "https://nihongoiryocentre.com.au/",
-    "timeZone": "Australia/Perth"
+    "timeZone": "Australia/Perth",
+    "lat": -31.95397,
+    "lng": 115.85763,
+    "coordinateSourceUrl": "https://openhousemagazine.net/biz/international-medical-services-perth",
+    "mapPlaceId": "ChIJf7IP0NW6MioRZFJhQw6tE8g"
   },
   {
     "id": "300",
@@ -7318,7 +8036,11 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "外務省「世界の医療事情」ネパール",
     "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/asia/nepal.html",
-    "timeZone": "Asia/Kathmandu"
+    "timeZone": "Asia/Kathmandu",
+    "lat": 27.75289,
+    "lng": 85.32578,
+    "coordinateSourceUrl": "https://nepal.worldplaces.me/hospitals-in-kathmandu/44201117-grande-international-hospital.html",
+    "mapPlaceId": "ChIJ98DoN80e6zkRTRu-tHvRZ3o"
   },
   {
     "id": "301",
@@ -7342,7 +8064,11 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "外務省「世界の医療事情」パラグアイ",
     "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/cs_ame/paraguay.html",
-    "timeZone": "America/Asuncion"
+    "timeZone": "America/Asuncion",
+    "lat": -25.2731,
+    "lng": -57.60718,
+    "coordinateSourceUrl": "https://map.grandparaguay.com/es/asuncion/lugares/salud/centro-medico-la-costa/",
+    "mapPlaceId": "ChIJw17NOcinXZQR5klfEWcqDfk"
   },
   {
     "id": "302",
@@ -7462,7 +8188,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "在上海日本国総領事館「上海市の医療機関」",
     "sourceUrl": "https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000945.html",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "mapPlaceId": "ChIJvzY0Hx1lsjUR3_Pp4U0xNOw"
   },
   {
     "id": "306",
@@ -7488,7 +8215,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "在上海日本国総領事館「上海市の医療機関」",
     "sourceUrl": "https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000945.html",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "mapPlaceId": "ChIJ2x9H1DVksjURJqmS0OGDfk4"
   },
   {
     "id": "307",
@@ -7602,7 +8330,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "在上海日本国総領事館「上海市の医療機関」",
     "sourceUrl": "https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000945.html",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "mapPlaceId": "ChIJL2slz-BwsjUREXMFBZQGT1g"
   },
   {
     "id": "311",
@@ -7767,7 +8496,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "在上海日本国総領事館「上海市の医療機関」",
     "sourceUrl": "https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000945.html",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "mapPlaceId": "ChIJ7XeKaVFlsjUR9kl15Fj2aPQ"
   },
   {
     "id": "317",
@@ -7820,7 +8550,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "在上海日本国総領事館「上海市の医療機関」",
     "sourceUrl": "https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000945.html",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "mapPlaceId": "ChIJbwkaMKplsjURECtS1NLqqIo"
   },
   {
     "id": "319",
@@ -7846,7 +8577,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "在上海日本国総領事館「上海市の医療機関」",
     "sourceUrl": "https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000945.html",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "mapPlaceId": "ChIJW-BmGqllsjURlvXTy7aqlag"
   },
   {
     "id": "320",
@@ -7870,7 +8602,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "在上海日本国総領事館「上海市の医療機関」",
     "sourceUrl": "https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000945.html",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "mapPlaceId": "ChIJO9-hh6xlsjURq3a3F4ASlzk"
   },
   {
     "id": "321",
@@ -7894,7 +8627,8 @@
     "lastReviewedAt": "2026-11-26",
     "sourceName": "在上海日本国総領事館「上海市の医療機関」",
     "sourceUrl": "https://www.shanghai.cn.emb-japan.go.jp/itpr_ja/00_000945.html",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "mapPlaceId": "ChIJFYG_NgZlsjURA9xi3UiOlO8"
   },
   {
     "id": "322",
@@ -8068,7 +8802,11 @@
     "sourceName": "在セブ日本国総領事館「緊急時の連絡・相談先」",
     "sourceUrl": "https://www.cebu.ph.emb-japan.go.jp/itpr_ja/11_000001_00654.html",
     "timeZone": "Asia/Manila",
-    "notes": "病院代表 (032) 255-5555。救急外来があります。"
+    "notes": "病院代表 (032) 255-5555。救急外来があります。",
+    "lat": 10.31449,
+    "lng": 123.89196,
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Cebu_Doctors%27_University_Hospital",
+    "mapPlaceId": "ChIJ55Q5ekmZqTMR7nLs2XqB7W0"
   },
   {
     "id": "329",
@@ -8097,7 +8835,11 @@
     "sourceName": "在セブ日本国総領事館「緊急時の連絡・相談先」",
     "sourceUrl": "https://www.cebu.ph.emb-japan.go.jp/itpr_ja/11_000001_00654.html",
     "timeZone": "Asia/Manila",
-    "notes": "病院代表 (032) 233-8000。救急外来があります。"
+    "notes": "病院代表 (032) 233-8000。救急外来があります。",
+    "lat": 10.32288,
+    "lng": 123.93154,
+    "coordinateSourceUrl": "https://philippines.worldplaces.me/hospitals-in-mandaue-city/42331088-chong-hua-hospital-mandaue-and-cancer-center.html",
+    "mapPlaceId": "ChIJUe2rB6iZqTMRCNpH6HAezwg"
   },
   {
     "id": "330",
@@ -8151,6 +8893,38 @@
     "sourceName": "外務省「世界の医療事情」ボリビア",
     "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/cs_ame/bolivia.html",
     "timeZone": "America/La_Paz",
-    "notes": "日本語での外来診察は担当医にご確認ください。"
+    "notes": "日本語での外来診察は担当医にご確認ください。",
+    "lat": -17.79062,
+    "lng": -63.18087,
+    "coordinateSourceUrl": "https://mapcarta.com/W440395466",
+    "mapPlaceId": "ChIJW7Xq-xLo8ZMRmO1F6xpJUwI"
+  },
+  {
+    "id": "332",
+    "nameJa": "カセムラート国際病院ビエンチャン",
+    "nameEn": "Kasemrad International Hospital Vientiane",
+    "country": "ラオス",
+    "continent": "Asia",
+    "city": "ビエンチャン",
+    "address": "999, 450 Years Road, Donnokkhoum Village, Sisattanak District, Vientiane",
+    "phone": "021-833333（病院代表）",
+    "phoneClean": "+85621833333",
+    "japaneseSupportDetails": "日本語の診療支援・通訳は有料です。Japanese Medical Desk（020-5402-4002）に対応時間と料金をご確認ください。",
+    "supportLevel": "support",
+    "specialties": [
+      "総合病院",
+      "救急",
+      "歯科"
+    ],
+    "emergencyAvailable": true,
+    "cashlessAvailable": false,
+    "sourceName": "外務省 世界の医療事情（ラオス）",
+    "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/asia/lao.html",
+    "website": "https://jmd.blue-assistance.co.th/en/laos",
+    "lastReviewedAt": "2026-12-23",
+    "manualReviewOnly": true,
+    "timeZone": "Asia/Vientiane",
+    "hoursDescription": "救急は24時間。日本語窓口・一般外来の時間は別です。",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kasemrad%20International%20Hospital%20Vientiane%20999%2C%20450%20Years%20Road%2C%20Donnokkhoum%20Village%2C%20Sisattanak%20District%2C%20Vientiane%20%E3%83%A9%E3%82%AA%E3%82%B9"
   }
 ]

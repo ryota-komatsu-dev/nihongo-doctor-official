@@ -8,10 +8,6 @@ const REPORT_PATH = path.join(__dirname, '..', 'analysis_output', 'clinic-contac
 
 const MANUAL_SYNC = {
     '1': { phone: '02-310-3000', phoneClean: '+6623103000' },
-    '5': { website: 'https://blez-clinic.com/en/' },
-    '6': { website: 'https://dymclinic.com/en/' },
-    '7': { website: 'https://cotovia.co.th/' },
-    '8': { website: 'https://www.sakuracross.jp/' },
     '9': { website: 'https://praram9.com/en' },
     '10': { website: 'https://www.bangkokhospital.com/' },
     '11': { website: 'https://www.kasemrad.co.th/en' },
@@ -20,7 +16,6 @@ const MANUAL_SYNC = {
     '14': { website: 'https://www.bangkokhospital.com/' },
     '15': { website: 'http://www.tokyo-clinic.tokyo/ja/' },
     '16': { website: 'https://www.hfh.com.vn/' },
-    '17': { website: 'https://rafflesmedical.vn/' },
     '18': { website: 'https://www.vietnammedicalpractice.com/' },
     '19': { website: 'https://sakurahanoi.com/' },
     '20': { website: 'https://t-matsuoka.com/en/' },
@@ -69,7 +64,6 @@ const MANUAL_SYNC = {
     '87': { website: 'https://www.royalangkorhospital.com/' },
     '92': { website: 'https://www.asiaroyalhospital.com/' },
     '93': { website: 'https://punhlainghospitals.com/' },
-    '94': { website: 'https://one-health.com/medical_centers/degla-medical-center-maadi/', phone: '15292', phoneClean: '+2015292' },
     '96': { website: 'https://www.cleopatrahospitals.com/' },
     '99': { website: 'http://grandforest.jp/dx/contact/', phone: '0722 579563', phoneClean: '+254722579563' },
     '100': { website: 'https://hospitals.aku.edu/nairobi/Pages/default.aspx' },
@@ -96,7 +90,6 @@ const MANUAL_SYNC = {
     '161': { website: 'https://www.ottawahospital.on.ca/en/' },
     '163': { website: 'https://www.jgh.ca/' },
     '164': { website: 'https://muhc.ca/' },
-    '178': { website: 'https://association-dai.fr/board_members?locale=ja', phone: '01 45 33 27 83', phoneClean: '+33145332783' },
     '181': { website: 'https://www.doctolib.fr/medecin-generaliste/paris/teiji-mimura' },
     '182': { website: 'https://www.doctolib.fr/pediatre/paris/akira-kanehisa' },
     '183': { website: 'https://www.doctolib.fr/chirurgien-dentiste/paris/remy-tanimura' },
@@ -114,11 +107,9 @@ const MANUAL_SYNC = {
     '202': { website: 'https://www.ziekenhuisamstelland.nl/' },
     '203': { website: 'https://www.kenkoshindan.eu/', phone: '03-3585-0282', phoneClean: '+81335850282' },
     '204': { website: 'https://www.pediatrie-geneve.ch/' },
-    '205': { website: 'https://www.doctolib.fr/chirurgien-dentiste/divonne-les-bains/philippe-nakamura' },
     '206': { website: 'https://www.doctolib.fr/medecin-generaliste/geneve/keiko-miyake' },
     '208': { website: 'https://www.hug.ch/en' },
     '209': { website: 'https://saludfamiliarasuka.my.canva.site/', phone: '+34 653 788 200', phoneClean: '+34653788200' },
-    '210': { website: 'https://www.yukikoshimoyama.com/', phone: '600 702 828', phoneClean: '+34600702828' },
     '211': { website: 'https://www.doctolib.it/medico-di-base/roma/yoshihiko-nakata' },
     '213': { website: 'https://www.salvatormundi.it/' },
     '216': { website: 'https://www.yamoto.at/' },
@@ -130,9 +121,7 @@ const MANUAL_SYNC = {
     '129': { phone: '650-962-4630', phoneClean: '+16509624630' },
     '146': { phone: '833-692-2784', phoneClean: '+18336922784' },
     '219': { phone: '11 3274-6555', phoneClean: '+551132746555' },
-    '251': { phone: '07 3211 4520', phoneClean: '+61732114520' },
     '247': { website: 'http://dentistsbrighton.com.au/' },
-    '248': { website: 'https://www.whereis.com/vic/south-yarra-3141/yellowId-1000002841502' },
     '249': { website: 'https://www.thedentalgroupdingley.com.au/contact-us-dingley' },
     '250': { website: 'https://www.everglow-dental.com.au/' },
     '252': { phone: '07 3438 9835', phoneClean: '+61734389835' },
@@ -460,6 +449,7 @@ async function main() {
     const reviewEntries = [];
 
     for (const clinic of clinics) {
+        if (clinic.manualReviewOnly) continue;
         const needsWebsite = !clinic.website || !String(clinic.website).trim();
         const needsPhone = !clinic.phone || !String(clinic.phone).trim();
         if (!needsWebsite && !needsPhone) {

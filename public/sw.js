@@ -1,8 +1,9 @@
-const CACHE_NAME = 'nihongo-doctor-offline-v3';
+const CACHE_NAME = 'nihongo-doctor-offline-v4';
 const PRECACHE_URLS = [
   '/',
   '/nearby',
   '/emergency',
+  '/embassy',
   '/phrases',
   '/offline.html',
   '/manifest.json',
@@ -19,7 +20,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key)))
+      Promise.all(keys.filter((key) => key.startsWith('nihongo-doctor-offline-') && key !== CACHE_NAME).map((key) => caches.delete(key)))
     ).then(() => self.clients.claim())
   );
 });
@@ -30,15 +31,18 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for every request so online users always see the latest
-  // content (critical for emergency numbers / phrases), with the cache as an
-  // offline fallback only.
+  // Cache only public offline essentials and immutable page assets. Do not
+  // keep searches, contact submissions or a persistent history of symptoms.
+  if (url.search || url.pathname.startsWith('/api/')) return;
+  const essential = PRECACHE_URLS.includes(url.pathname);
+  const asset = url.pathname.startsWith('/_next/static/');
+  if (!essential && !asset && event.request.destination !== 'document') return;
   event.respondWith(
     fetch(event.request)
       .then((response) => {
-        if (response.ok && event.request.destination === 'document') {
+        if (response.ok && (essential || asset) && !event.request.headers.has('RSC')) {
           const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {});
         }
         return response;
       })

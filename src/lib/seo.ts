@@ -2,6 +2,7 @@ import { emergencies } from '@/app/emergency/data';
 import { getOutpatientSchedule } from '@/lib/open-status';
 import { COUNTRY_JA_MAP } from '@/lib/constants';
 import {
+    displayClinicName,
     getCityDisplayName,
     getCityHref,
     getClinicHref,
@@ -14,6 +15,7 @@ export const SITE_URL = 'https://nihongo-doctor.com';
 const PRIORITY_SPECIALTIES = ['皮膚科', '歯科', '小児科', '内科', '産婦人科', '眼科', '耳鼻科', '救急'] as const;
 
 const COUNTRY_EMERGENCY_ALIASES: Record<string, string> = {
+    '中国（香港）': '香港',
     'United States': 'アメリカ',
     USA: 'アメリカ',
     アメリカ: 'アメリカ',
@@ -45,7 +47,8 @@ export function collectSpecialties(clinics: Clinic[]) {
     for (const clinic of clinics) {
         for (const raw of clinic.specialties || []) {
             for (const key of PRIORITY_SPECIALTIES) {
-                if (raw.includes(key.replace('科', '')) || raw.includes(key)) {
+                if (key === '内科' && !/^(一般|総合)?内科/.test(raw)) continue;
+                if (raw.includes(key) || (key === '耳鼻科' && raw.includes('耳鼻')) || (key === '歯科' && raw.includes('歯内療法'))) {
                     found.add(key);
                 }
             }
@@ -107,9 +110,21 @@ function specialtyPhrase(labels: string[]) {
     return `${labels.slice(0, 3).join('・')}など`;
 }
 
-export function directoryCopy(place: string) {
-    const title = `${place}で日本語が通じる病院・クリニック`;
-    return { title, description: `${place}の日本語対応医療機関の住所・電話番号・診療科を確認できます。` };
+export function directoryCopy(place: string, clinics: Clinic[]) {
+    const title = `${place}の日本語対応病院・クリニック`;
+    const countries = countryGroups(clinics);
+    const cities = cityGroups(clinics);
+    const names = countries.length > 1 ? countries.map(item => item.name)
+        : cities.length > 1 ? cities.map(item => item.name)
+        : clinics.map(displayClinicName).filter(item => item.length <= 25);
+    const example = names.slice(0, 2).join('、') + (names.length > 2 ? 'など' : '');
+    const specialties = specialtyPhrase(collectSpecialties(clinics));
+    const description = [
+        `${place}で日本語の診察やサポートがある医療機関${clinics.length}件を掲載。`,
+        example && (cities.length > 1 ? `${example}の施設を検索できます。` : `掲載施設は${example}です。`),
+        specialties ? `${specialties}の診療科や連絡先、日本語対応の内容を確認できます。` : '所在地や日本語対応の内容を確認できます。',
+    ].filter(Boolean).join('');
+    return { title, description };
 }
 
 export function breadcrumbJsonLd(items: { name: string; href?: string }[]) {
@@ -133,10 +148,10 @@ export function itemListJsonLd(name: string, description: string, path: string, 
         description,
         url: `${SITE_URL}${path}`,
         numberOfItems: clinics.length,
-        itemListElement: clinics.slice(0, 20).map((clinic, index) => ({
+        itemListElement: clinics.map((clinic, index) => ({
             '@type': 'ListItem',
             position: index + 1,
-            name: clinic.nameJa || clinic.nameEn,
+            name: displayClinicName(clinic),
             url: `${SITE_URL}${getClinicHref(clinic)}`,
         })),
     };
@@ -158,7 +173,7 @@ export function faqJsonLd(faqs: DirectoryFaq[]) {
 }
 
 export function medicalClinicJsonLd(clinic: Clinic, name: string, path: string) {
-    const isHospital = (clinic.specialties || []).some((item) => item.includes('総合病院') || item.includes('救急'));
+    const isHospital = /病院|\bhospital\b/i.test(name + ' ' + clinic.nameEn);
     const schedule = getOutpatientSchedule(clinic);
     const openingHours = schedule && Object.entries(schedule).flatMap(([day, times]) => {
         const entries: string[] = [];
@@ -174,21 +189,19 @@ export function medicalClinicJsonLd(clinic: Clinic, name: string, path: string) 
         name,
         alternateName: clinic.nameEn && clinic.nameEn !== name ? clinic.nameEn : undefined,
         url: `${SITE_URL}${path}`,
-        telephone: clinic.phoneClean || clinic.phone || undefined,
-        address: {
+        telephone: clinic.phone && !clinic.contactNeedsReview ? clinic.phoneClean || clinic.phone : undefined,
+        address: clinic.onlineOnly ? undefined : {
             '@type': 'PostalAddress',
             streetAddress: clinic.address,
-            addressLocality: getCityDisplayName(clinic.city),
-            addressCountry: countryLabel(clinic.country),
+            addressLocality: clinic.addressCity || getCityDisplayName(clinic.city),
+            addressCountry: countryLabel(clinic.addressCountry || clinic.country),
         },
         geo:
             clinic.lat && clinic.lng
                 ? { '@type': 'GeoCoordinates', latitude: clinic.lat, longitude: clinic.lng }
                 : undefined,
-        medicalSpecialty: clinic.specialties?.length ? clinic.specialties : undefined,
-        availableLanguage: ['Japanese', 'ja'],
         openingHours: openingHours?.length ? openingHours : undefined,
-        sameAs: clinic.website || undefined,
+        sameAs: !clinic.contactNeedsReview && !/\.pdf|blue-assistance|doctolib/i.test(clinic.website) ? clinic.website || undefined : undefined,
     };
 }
 
@@ -196,16 +209,18 @@ export function clinicPageCopy(clinic: Clinic, name: string) {
     const city = getCityDisplayName(clinic.city);
     const countryJa = countryLabel(clinic.country);
     const specialties = specialtyPhrase(collectSpecialties([clinic]));
-    const title = `${name}｜${city}の日本語対応病院`;
+    const location = clinic.addressCountry ? `${city}近郊` : clinic.addressCity || city;
+    const info = clinic.phone && clinic.address && !/未確認|要確認|サイトで確認/.test(clinic.address) ? '電話・アクセス' : '受診案内';
+    const title = `${name}（${location}）｜${info}`;
     const description = [
-        `${countryJa}・${city}の${name}。`,
+        `${clinic.addressCountry || countryJa}・${clinic.addressCity || city}の${name}。`,
+        clinic.phone && clinic.sourceUrl && clinic.lastReviewedAt ? `電話 ${clinic.phone}。` : '',
         clinic.japaneseSupportDetails ? `${clinic.japaneseSupportDetails.replace(/。$/, '')}。` : '日本語対応の医療機関です。',
-        specialties ? `${specialties}に対応。` : '',
-        clinic.phone ? `電話 ${clinic.phone}。` : '',
-        clinic.website ? '住所・診療時間・公式サイトを掲載しています。' : '住所と受診案内を掲載しています。',
+        specialties ? `掲載診療科は${specialties}です。` : '',
+        clinic.website ? '所在地と受診先のサイトも確認できます。' : '受診前に受付状況をご確認ください。',
     ]
         .filter(Boolean)
-        .join('');
+        .join('').replace(/\s+/g, ' ');
     return { title, description, city, countryJa };
 }
 

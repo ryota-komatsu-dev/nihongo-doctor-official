@@ -7,12 +7,22 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
-      {
+      ...(process.env.VERCEL_ENV === 'preview' ? [] : [{
         source: '/:path*',
-        has: [{ type: 'host', value: '(.*\\.vercel\\.app)' }],
+        has: [{ type: 'host' as const, value: '(.*\\.vercel\\.app)' }],
         destination: 'https://nihongo-doctor.com/:path*',
         permanent: true,
-      },
+      }]),
+      { source: '/asia/thailand/sriracha/kasemrad-sriracha-hospital-11', destination: '/asia/thailand/sriracha/samitivej-sriracha-hospital-11', permanent: true },
+      { source: '/asia/laos/vientiane/mahosot-hospital-international-clinic-90', destination: '/asia/laos/vientiane', permanent: false },
+      { source: '/asia/laos/vientiane/international-clinic-91', destination: '/asia/laos/vientiane/french-medical-center-91', permanent: true },
+      { source: '/oceania/australia/brisbane/nihongo-iryo-centre-257', destination: '/oceania/australia/gold-coast/nihongo-iryo-centre-257', permanent: true },
+      { source: '/oceania/australia/brisbane/surfers-health-medical-center-258', destination: '/oceania/australia/gold-coast/surfers-health-medical-center-258', permanent: true },
+      { source: '/oceania/new-zealand/auckland/health-point-japanese-gp-search-265', destination: '/oceania/new-zealand/auckland#gp-search', permanent: true },
+      { source: '/symptom/brisbane-dental', destination: '/oceania/australia/brisbane', permanent: false },
+      { source: '/symptom/santa-cruz-de-la-sierra-stomach', destination: '/latin-america/bolivia/santa-cruz-de-la-sierra', permanent: false },
+      { source: '/symptom/santa-cruz-de-la-sierra-injury', destination: '/latin-america/bolivia/santa-cruz-de-la-sierra', permanent: false },
+      { source: '/europe/spain/barcelona-interpreter/:path*', destination: '/europe/spain/barcelona#interpretation', permanent: true },
       { source: '/africa', destination: '/africa-middle-east', permanent: true },
       { source: '/africa/:path*', destination: '/africa-middle-east/:path*', permanent: true },
       { source: '/middle-east', destination: '/africa-middle-east', permanent: true },

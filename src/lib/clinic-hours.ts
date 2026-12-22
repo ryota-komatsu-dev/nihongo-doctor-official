@@ -31,6 +31,8 @@ export function getClinicHoursSync(clinicId: string) {
 }
 
 export function enrichClinicWithHoursSync(clinic: Clinic): Clinic {
+    // Hand-checked and disputed entries must not be overwritten by scraped snippets.
+    if (clinic.manualReviewOnly) return { ...clinic, timeZone: getClinicTimeZone(clinic) };
     const syncEntry = getClinicHoursSync(clinic.id);
     const contactEntry = contactSyncFile.clinics[clinic.id];
     if (!syncEntry) {
@@ -55,7 +57,7 @@ export function enrichClinicWithHoursSync(clinic: Clinic): Clinic {
         hoursSyncStatus: syncEntry.status,
         hoursSourceType: syncEntry.sourceType,
         hoursSourceUrl: syncEntry.sourceUrl,
-        hoursVerifiedAt: syncEntry.verifiedAt,
+        hoursVerifiedAt: syncEntry.status === 'verified' ? syncEntry.verifiedAt : undefined,
         hoursConfidence: syncEntry.confidence,
         timeZone: syncEntry.timeZone ?? getClinicTimeZone(clinic),
     };

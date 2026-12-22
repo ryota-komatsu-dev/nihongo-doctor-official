@@ -1,7 +1,6 @@
 "use client";
 
 import { useLanguage } from "@/contexts/LanguageContext";
-import { stringToColor } from "@/lib/utils";
 import { COUNTRY_JA_MAP } from "@/lib/constants";
 
 interface CountrySelectorProps {
@@ -11,7 +10,7 @@ interface CountrySelectorProps {
 }
 
 export function CountrySelector({ countries, onSelect, activeCountry }: CountrySelectorProps) {
-    const { t, language } = useLanguage();
+    const { language } = useLanguage();
 
     const translateCountry = (c: string) => {
         if (language === 'ja') {

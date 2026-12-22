@@ -1,22 +1,13 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { AlertTriangle, CheckCircle2, PhoneCall } from 'lucide-react';
 import { JsonLd } from '@/components/features/JsonLd';
-import { breadcrumbJsonLd, faqJsonLd, SITE_URL } from '@/lib/seo';
+import { breadcrumbJsonLd, faqJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-    title: '海外で病気・ケガをしたときの対処法｜まず何をするか手順で解説',
-    description:
-        '海外で病気やケガをしたとき、まずやるべきことを手順で解説。保険会社への連絡、日本語が通じる病院の探し方、支払いと請求の流れ、緊急時の連絡先まで。',
-    alternates: { canonical: '/guide/sick-abroad' },
-    openGraph: {
-        title: '海外で病気・ケガをしたときの対処法 | にほんごドクター.com',
-        description: '海外で病気やケガをしたとき、まずやるべきことを手順で解説。',
-        url: `${SITE_URL}/guide/sick-abroad`,
-        locale: 'ja_JP',
-        type: 'article',
-    },
-};
+export const metadata: Metadata = pageMetadata('/guide/sick-abroad',
+    '海外で病気・ケガをしたときの対処法｜まず何をするか手順で解説',
+    '海外で病気やケガをしたとき、まずやるべきことを手順で解説。保険会社への連絡、日本語が通じる病院の探し方、支払いと請求の流れ、緊急時の連絡先まで。', 'article');
 
 const faqs = [
     {

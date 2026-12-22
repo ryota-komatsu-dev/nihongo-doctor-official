@@ -31,11 +31,11 @@ export function getCountryFlag(countryName: string): string {
         "スリランカ": "🇱🇰", "Sri Lanka": "🇱🇰",
 
         // North America
-        "アメリカ合衆国": "🇺🇸", "USA": "🇺🇸",
+        "アメリカ合衆国": "🇺🇸", "USA": "🇺🇸", "United States": "🇺🇸", "アメリカ": "🇺🇸",
         "カナダ": "🇨🇦", "Canada": "🇨🇦",
 
         // Europe
-        "イギリス": "🇬🇧", "UK": "🇬🇧",
+        "イギリス": "🇬🇧", "UK": "🇬🇧", "英国": "🇬🇧",
         "フランス": "🇫🇷", "France": "🇫🇷",
         "ドイツ": "🇩🇪", "Germany": "🇩🇪",
         "イタリア": "🇮🇹", "Italy": "🇮🇹",
@@ -78,7 +78,10 @@ export function getCountryFlag(countryName: string): string {
         "カタール": "🇶🇦", "Qatar": "🇶🇦",
         "エジプト": "🇪🇬", "Egypt": "🇪🇬",
         "南アフリカ": "🇿🇦", "South Africa": "🇿🇦",
-        "ケニア": "🇰🇪", "Kenya": "🇰🇪"
+        "ケニア": "🇰🇪", "Kenya": "🇰🇪",
+        "エチオピア": "🇪🇹", "Ethiopia": "🇪🇹",
+        "ナイジェリア": "🇳🇬", "Nigeria": "🇳🇬",
+        "タンザニア": "🇹🇿", "Tanzania": "🇹🇿"
     };
 
     // return the flag or a generic globe if not found

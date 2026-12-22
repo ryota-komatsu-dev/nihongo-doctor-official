@@ -1,22 +1,13 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BookOpen, Luggage, Stethoscope } from 'lucide-react';
 import { JsonLd } from '@/components/features/JsonLd';
-import { breadcrumbJsonLd, SITE_URL } from '@/lib/seo';
+import { breadcrumbJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-    title: '海外の病気・ケガ対策ガイド',
-    description:
-        '海外で病気やケガをしたときの対処法、出発前に準備すべき保険・通信・クレジットカードをまとめたガイド。日本語が通じる病院の探し方とあわせて、旅のトラブルに備えられます。',
-    alternates: { canonical: '/guide' },
-    openGraph: {
-        title: '海外の病気・ケガ対策ガイド | にほんごドクター.com',
-        description: '海外で病気やケガをしたときの対処法と、出発前の準備をまとめたガイド。',
-        url: `${SITE_URL}/guide`,
-        locale: 'ja_JP',
-        type: 'website',
-    },
-};
+export const metadata: Metadata = pageMetadata('/guide',
+    '海外の病気・ケガ対策ガイド',
+    '海外で病気やケガをしたときの対処法、出発前に準備すべき保険・通信・クレジットカードをまとめたガイド。日本語が通じる病院の探し方とあわせて、旅のトラブルに備えられます。');
 
 const guides = [
     {

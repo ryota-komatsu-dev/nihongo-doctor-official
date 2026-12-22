@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/page-metadata';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ClinicDirectory, continentLabel } from '@/components/features/ClinicDirectory';
@@ -6,13 +7,24 @@ import {
     findCountry,
     getCountryClinics,
     getCountryParams,
-    getEmbassiesForCountry,
 } from '@/lib/catalog';
 import { CONTINENT_NAME_BY_SLUG, getCountryHref } from '@/lib/slugs';
-import { breadcrumbJsonLd, directoryCopy, cityGroups, countryLabel, emergencySummary, itemListJsonLd, SITE_URL } from '@/lib/seo';
+import { breadcrumbJsonLd, directoryCopy, cityGroups, countryLabel, itemListJsonLd } from '@/lib/seo';
 
 interface PageProps {
     params: Promise<{ continent: string; country: string }>;
+}
+
+function countryCopy(country: string, clinics: ReturnType<typeof getCountryClinics>) {
+    const label = countryLabel(country);
+    const copy = directoryCopy(label, clinics);
+    if (country === 'シンガポール') {
+        return {
+            title: 'シンガポールの受診ガイド｜日本語対応病院と緊急連絡先',
+            description: `シンガポールの救急・消防と警察の連絡先、在外公館の案内、日本語対応の医療機関${clinics.length}件をまとめました。診療科や日本語対応の方法で探せます。`,
+        };
+    }
+    return copy;
 }
 
 export function generateStaticParams() {
@@ -24,20 +36,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const continentName = CONTINENT_NAME_BY_SLUG[continent];
     const countryName = continentName ? findCountry(continentName, country) : null;
     if (!continentName || !countryName) return { title: 'ページが見つかりません' };
-    const copy = directoryCopy(countryLabel(countryName));
+    const copy = countryCopy(countryName, getCountryClinics(continentName, countryName));
     const path = getCountryHref(continentName, countryName);
-    return {
-        title: copy.title,
-        description: copy.description,
-        alternates: { canonical: path },
-        openGraph: {
-            title: `${copy.title} | にほんごドクター.com`,
-            description: copy.description,
-            url: `${SITE_URL}${path}`,
-            locale: 'ja_JP',
-            type: 'website',
-        },
-    };
+    return pageMetadata(path, copy.title, copy.description);
 }
 
 export default async function CountryPage({ params }: PageProps) {
@@ -48,8 +49,7 @@ export default async function CountryPage({ params }: PageProps) {
     if (!countryName) return notFound();
 
     const clinics = getCountryClinics(continentName, countryName);
-    const embassies = getEmbassiesForCountry(countryName);
-    const copy = directoryCopy(countryLabel(countryName));
+    const copy = countryCopy(countryName, clinics);
     const countryJa = countryLabel(countryName);
     const path = getCountryHref(continentName, countryName);
 
@@ -66,7 +66,7 @@ export default async function CountryPage({ params }: PageProps) {
             <ClinicDirectory
                 title={copy.title}
                 clinics={clinics}
-                embassies={embassies}
+                description={copy.description}
                 crumbs={[
                     { href: '/', label: 'トップ' },
                     { href: `/${continent}`, label: continentLabel(continentName) },
@@ -74,7 +74,7 @@ export default async function CountryPage({ params }: PageProps) {
                 ]}
                 links={cityGroups(clinics)}
                 linksLabel="都市から探す"
-                emergency={emergencySummary(countryName)}
+                local={{ country: countryName }}
             />
         </>
     );

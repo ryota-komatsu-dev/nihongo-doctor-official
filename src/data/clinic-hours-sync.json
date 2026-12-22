@@ -10,24 +10,6 @@
       "confidence": "low",
       "timeZone": "Asia/Bangkok"
     },
-    "2": {
-      "hoursDescription": "24時間",
-      "status": "needs_review",
-      "sourceType": "official_website",
-      "sourceUrl": "https://www.bnhhospital.com",
-      "verifiedAt": "2026-03-24",
-      "confidence": "low",
-      "timeZone": "Asia/Bangkok"
-    },
-    "3": {
-      "hoursDescription": "24時間",
-      "status": "needs_review",
-      "sourceType": "official_website",
-      "sourceUrl": "https://www.bumrungrad.com",
-      "verifiedAt": "2026-03-24",
-      "confidence": "low",
-      "timeZone": "Asia/Bangkok"
-    },
     "4": {
       "hoursDescription": "24時間",
       "status": "needs_review",
@@ -221,52 +203,6 @@
       "confidence": "low",
       "timeZone": "America/Los_Angeles"
     },
-    "127": {
-      "hoursDescription": "月水金 9:00-12:00 / 14:00-17:00、火木 9:00-12:00",
-      "status": "needs_review",
-      "sourceType": "official_website",
-      "sourceUrl": "https://gmail.com",
-      "verifiedAt": "2026-03-24",
-      "confidence": "low",
-      "timeZone": "America/Los_Angeles"
-    },
-    "128": {
-      "openingHours": {
-        "mon": [
-          "08:30",
-          "17:00"
-        ],
-        "tue": [
-          "08:30",
-          "17:00"
-        ],
-        "wed": [
-          "08:30",
-          "12:30"
-        ],
-        "thu": [
-          "08:30",
-          "17:00"
-        ],
-        "fri": [
-          "08:30",
-          "17:00"
-        ],
-        "sat": [
-          "08:30",
-          "12:30"
-        ],
-        "sun": []
-      },
-      "hoursDescription": "月〜火 08:30-17:00 / 水 08:30-12:30 / 木〜金 08:30-17:00 / 土 08:30-12:30 / 日 休診",
-      "status": "verified",
-      "sourceType": "official_website",
-      "sourceUrl": "http://www.nihon-bayclinic.com",
-      "verifiedAt": "2026-03-24",
-      "confidence": "medium",
-      "timeZone": "America/Los_Angeles",
-      "rawSnippet": "診療時間: 月火木金 8:30am-5:00pm\n\n         水土 8:30am-12:30pm\n\n  \t  MENU\n\n    \t\t   ホーム  Home\n\t\t\t\t   健康診断・人間ドックのおしらせ  Patient Registration Form\n\t\t\t\t   保険の取り扱いについて  Insurance Information\n                \t\t\t\t   English  英語\n\n\t\t\t 日本ベイクリニックへようこそ\n\n -->\n\n    \t 医師紹介\n\n               紀平 昌保\n きひら まさやす\n院長・医師・医学博士\n\n\t\t\t\t 名古"
-    },
     "129": {
       "hoursDescription": "要確認",
       "status": "needs_review",
@@ -328,15 +264,6 @@
       "sourceUrl": "https://www.kidsdentalcastle.com",
       "verifiedAt": "2026-03-24",
       "confidence": "high",
-      "timeZone": "America/New_York"
-    },
-    "139": {
-      "hoursDescription": "要確認",
-      "status": "needs_review",
-      "sourceType": "official_website",
-      "sourceUrl": "https://novaendo.com/",
-      "verifiedAt": "2026-03-24",
-      "confidence": "low",
       "timeZone": "America/New_York"
     },
     "140": {
@@ -445,42 +372,6 @@
       "sourceUrl": "https://www.dritoclinic.co.uk",
       "verifiedAt": "2026-03-24",
       "confidence": "low",
-      "timeZone": "Europe/London"
-    },
-    "173": {
-      "openingHours": {
-        "mon": [
-          "00:00",
-          "23:59"
-        ],
-        "tue": [
-          "00:00",
-          "23:59"
-        ],
-        "wed": [
-          "00:00",
-          "23:59"
-        ],
-        "thu": [
-          "00:00",
-          "23:59"
-        ],
-        "fri": [
-          "00:00",
-          "23:59"
-        ],
-        "sat": [
-          "00:00",
-          "23:59"
-        ],
-        "sun": []
-      },
-      "hoursDescription": "月〜土 00:00-23:59 / 日 休診",
-      "status": "verified",
-      "sourceType": "official_website",
-      "sourceUrl": "https://www.hje.org.uk",
-      "verifiedAt": "2026-03-24",
-      "confidence": "high",
       "timeZone": "Europe/London"
     },
     "174": {
@@ -805,24 +696,6 @@
       "confidence": "low",
       "timeZone": "Australia/Melbourne"
     },
-    "246": {
-      "hoursDescription": "要確認",
-      "status": "needs_review",
-      "sourceType": "official_website",
-      "sourceUrl": "https://womenshealthhub.com.au",
-      "verifiedAt": "2026-03-24",
-      "confidence": "low",
-      "timeZone": "Australia/Melbourne"
-    },
-    "251": {
-      "hoursDescription": "月〜土（要確認）",
-      "status": "needs_review",
-      "sourceType": "official_website",
-      "sourceUrl": "https://sakuraclinic.com.au/",
-      "verifiedAt": "2026-03-24",
-      "confidence": "low",
-      "timeZone": "Australia/Brisbane"
-    },
     "252": {
       "openingHours": {
         "mon": [
@@ -895,15 +768,6 @@
       "status": "needs_review",
       "sourceType": "official_website",
       "sourceUrl": "https://www.whitecross.co.nz/",
-      "verifiedAt": "2026-03-24",
-      "confidence": "low",
-      "timeZone": "Pacific/Auckland"
-    },
-    "265": {
-      "hoursDescription": "GP各診察：通常NZ$60〜70",
-      "status": "needs_review",
-      "sourceType": "official_website",
-      "sourceUrl": "https://www.healthpoint.co.nz/",
       "verifiedAt": "2026-03-24",
       "confidence": "low",
       "timeZone": "Pacific/Auckland"

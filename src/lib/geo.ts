@@ -76,6 +76,7 @@ const CITY_COORDINATES: Record<string, Coordinates> = {
     シドニー: { lat: -33.8688, lng: 151.2093 },
     NSW: { lat: -33.8688, lng: 151.2093 },
     VIC: { lat: -37.8136, lng: 144.9631 },
+    ゴールドコースト: { lat: -28.002, lng: 153.414 },
     QLD: { lat: -27.4698, lng: 153.0251 },
     ACT: { lat: -35.2809, lng: 149.13 },
     'Auckland Region': { lat: -36.8509, lng: 174.7645 },
@@ -110,6 +111,7 @@ export function getCityCoordinates(city: string): Coordinates | null {
 }
 
 export function getClinicCoordinates(clinic: Clinic): Coordinates | null {
+    if (clinic.onlineOnly) return null;
     if (typeof clinic.lat === 'number' && typeof clinic.lng === 'number') {
         return { lat: clinic.lat, lng: clinic.lng };
     }

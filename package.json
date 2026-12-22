@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test:directory": "node scripts/check-directory.cjs",
+    "test:html": "python3 scripts/check-render.py",
     "sync:clinic-hours": "node scripts/sync-clinic-hours.js",
     "sync:clinic-contact": "node scripts/sync-clinic-contact.js"
   },

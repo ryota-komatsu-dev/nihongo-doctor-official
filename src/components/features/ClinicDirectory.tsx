@@ -1,6 +1,7 @@
-import { Suspense, type ReactNode } from 'react';
+import { OfficialSources } from './OfficialSources';
+import { type ReactNode } from 'react';
 import Link from 'next/link';
-import { Clinic, Embassy } from '@/types';
+import { Clinic } from '@/types';
 import { ClinicList } from '@/components/features/ClinicList';
 import type { DirectoryLink } from '@/lib/seo';
 import { CONTINENT_JA } from '@/lib/slugs';
@@ -10,20 +11,20 @@ type Crumb = { href?: string; label: string };
 export function ClinicDirectory({
     title,
     clinics,
-    embassies,
+    description,
     crumbs,
     links,
     linksLabel,
-    emergency,
+    local,
     children,
 }: {
     title: string;
     clinics: Clinic[];
-    embassies: Embassy[];
+    description: string;
     crumbs: Crumb[];
     links?: DirectoryLink[];
     linksLabel?: string;
-    emergency?: string | null;
+    local?: { country: string; city?: string };
     children?: ReactNode;
 }) {
     return (
@@ -43,7 +44,8 @@ export function ClinicDirectory({
                 ))}
             </div>
 
-            <h1 className="mb-6 text-3xl font-bold break-keep">{title}</h1>
+            <h1 className="mb-3 text-2xl sm:text-3xl font-bold leading-snug break-words">{title}</h1>
+            <p className="mb-5 text-sm text-slate-600 leading-7">{description}</p>
             {links && links.length > 0 && (
                 <nav aria-label={linksLabel} className="mb-6 flex flex-wrap gap-2">
                     {links.map((link) => (
@@ -53,11 +55,8 @@ export function ClinicDirectory({
                     ))}
                 </nav>
             )}
-            {emergency && <p className="mb-6 text-sm">緊急番号　{emergency}</p>}
-
-            <Suspense fallback={<div className="h-40 rounded-2xl bg-slate-50 animate-pulse" />}>
-                <ClinicList clinics={clinics} embassies={embassies} />
-            </Suspense>
+            {local && <OfficialSources {...local} />}
+            <ClinicList clinics={clinics} />
             {children}
         </div>
     );
