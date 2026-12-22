@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Noto_Sans_JP } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
@@ -10,11 +9,7 @@ import { ServiceWorkerRegister } from "@/components/layout/ServiceWorkerRegister
 import { AdSenseScript } from "@/components/ads/AdSenseScript";
 import { ADSENSE_CLIENT_ID, isAdSenseEnabled } from "@/lib/adsense";
 import { homeTitle as siteTitle, homeDescription as siteDescription } from '@/lib/home-meta';
-const notoSansJp = Noto_Sans_JP({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  display: "swap",
-});
+
 const siteUrl = "https://nihongo-doctor.com";
 
 export const viewport = {
@@ -90,7 +85,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja" className="overflow-x-hidden">
-      <body className={notoSansJp.className}>
+      <body>
         <AdSenseScript />
         <div className="flex min-h-screen flex-col">
           <Providers>
