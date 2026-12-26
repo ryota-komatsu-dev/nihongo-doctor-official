@@ -97,7 +97,6 @@ const MANUAL_SYNC = {
     '185': { website: 'https://www.doctolib.fr/medecin-generaliste/le-vesinet/monica-miradolo-lopez-costa' },
     '186': { website: 'https://www.doctolib.fr/medecin-generaliste/paris/jean-marc-inazuma' },
     '187': { website: 'https://praxisuchida.com/' },
-    '188': { website: 'http://www.dr-shinoda.eu/' },
     '191': { website: 'https://www.sanfujinka-nakagawa.net/' },
     '192': { website: 'https://www.dock-nmc.de/', phone: '0211-159 839 22', phoneClean: '+4921115983922' },
     '195': { website: 'https://www.arzt-frankfurt.de/ja/dr-%E3%82%A8%E3%83%83%E3%82%AF%E3%83%8F%E3%83%BC%E3%83%88%EF%BC%86-dr-%E3%83%8A%E3%82%A4%E3%83%9E%E3%83%B3%E7%B7%8F%E5%90%88%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF/', phone: '0177 7611 122', phoneClean: '+491777611122' },

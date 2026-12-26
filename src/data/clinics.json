@@ -4987,25 +4987,26 @@
     "continent": "Europe",
     "country": "ドイツ",
     "city": "デュッセルドルフ",
-    "address": "Oststr. 84, 40210 Düsseldorf",
+    "address": "Venloer Str. 7a, 40477 Düsseldorf",
     "phone": "0211-161409",
     "phoneClean": "+49211161409",
     "supportLevel": "support",
-    "website": "",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AF%A0%E7%94%B0%E8%A8%BA%E7%99%82%E6%89%80%20Oststr.%2084%2C%2040210%20D%C3%BCsseldorf%20%E3%83%87%E3%83%A5%E3%83%83%E3%82%BB%E3%83%AB%E3%83%89%E3%83%AB%E3%83%95%20%E3%83%89%E3%82%A4%E3%83%84",
+    "website": "https://gesundheitszentrum-venloerstrasse.de/ja/%E9%80%A3%E7%B5%A1%E5%85%88",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Gesundheitszentrum%20Venloerstra%C3%9Fe%2C%20Venloer%20Str.%207a%2C%2040477%20D%C3%BCsseldorf%2C%20Germany",
     "specialties": [
       "内科",
-      "胃カメラ",
-      "心臓エコー",
-      "人間ドック",
-      "鍼"
+      "総合診療"
     ],
     "hoursDescription": "要問合せ",
-    "japaneseSupportDetails": "日本語直接診察・日本人スタッフ常勤",
+    "japaneseSupportDetails": "日本語直通電話・日本語診療（篠田医師）",
     "emergencyAvailable": false,
-    "cashlessAvailable": true,
-    "notes": "デュッセルドルフ大学臨床指導医",
-    "contactNeedsReview": true
+    "cashlessAvailable": false,
+    "notes": "篠田医師は2022年11月よりフェンローアー通り診療所に勤務。予約・保険の適用範囲・支払方法は受診前にご確認ください。",
+    "contactNeedsReview": false,
+    "manualReviewOnly": true,
+    "sourceUrl": "https://www.mofa.go.jp/mofaj/toko/medi/europe/germany.html",
+    "sourceName": "外務省「世界の医療事情」（ドイツ）",
+    "lastReviewedAt": "2026-12-26"
   },
   {
     "id": "189",

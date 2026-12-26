@@ -95,6 +95,16 @@ for (const [id, phone] of Object.entries({
     17: '+842439340666', 34: '', 94: '15292', 128: '+16505580337', 170: '+442082027272',
     205: '+33482849610', 251: '+61730030100',
 })) assert.equal(byId(id).phoneClean, phone, id);
+// ID 188: preserve the existing URL but point patients to Dr. Shinoda's current practice.
+const shinoda = byId('188');
+assert.equal(getClinicHref(shinoda), '/europe/germany/dusseldorf/shinoda-clinic-188');
+assert.equal(shinoda.address, 'Venloer Str. 7a, 40477 Düsseldorf');
+assert.match(new URL(shinoda.googleMapsUrl).searchParams.get('query'), /Venloer Str\. 7a, 40477 Düsseldorf/);
+assert.equal(shinoda.phoneClean, '+49211161409');
+assert.equal(new URL(shinoda.website).hostname, 'gesundheitszentrum-venloerstrasse.de');
+assert.equal(shinoda.cashlessAvailable, false);
+assert.equal(shinoda.manualReviewOnly, true);
+assert.equal(byId('192').website, 'https://www.dock-nmc.de/');
 assert.equal(byId('205').addressCountry, 'フランス');
 assert.ok(search('サンマテオ 内科').hits.some(x => x.clinic?.id === '128'));
 const geo = require('@/lib/geo');
